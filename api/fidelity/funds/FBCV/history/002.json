@@ -2,7 +2,7 @@
  "ticker": "FBCV",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1629,
+ "totalRows": 1630,
  "headers": [
   "Date",
   "Close",
@@ -3783,6 +3783,12 @@
    "Close": "43.514",
    "Adj Close": "43.51",
    "Volume": "5000"
+  },
+  {
+   "Date": "Nov 30 2026",
+   "Close": "43.330002",
+   "Adj Close": "43.33",
+   "Volume": "26700"
   }
  ]
 }

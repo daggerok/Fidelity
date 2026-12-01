@@ -2,7 +2,7 @@
  "ticker": "FLRG",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1556,
+ "totalRows": 1557,
  "headers": [
   "Date",
   "Close",
@@ -3345,6 +3345,12 @@
    "Close": "40.206001",
    "Adj Close": "40.21",
    "Volume": "7500"
+  },
+  {
+   "Date": "Nov 30 2026",
+   "Close": "40.259998",
+   "Adj Close": "40.26",
+   "Volume": "18500"
   }
  ]
 }

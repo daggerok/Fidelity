@@ -2,7 +2,7 @@
  "ticker": "FDEV",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1948,
+ "totalRows": 1949,
  "headers": [
   "Date",
   "Close",
@@ -5697,6 +5697,12 @@
    "Close": "36.258999",
    "Adj Close": "36.26",
    "Volume": "6900"
+  },
+  {
+   "Date": "Nov 30 2026",
+   "Close": "36.195",
+   "Adj Close": "36.19",
+   "Volume": "9100"
   }
  ]
 }
