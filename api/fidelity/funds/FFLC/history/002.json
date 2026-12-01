@@ -2,7 +2,7 @@
  "ticker": "FFLC",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1630,
+ "totalRows": 1631,
  "headers": [
   "Date",
   "Close",
@@ -3789,6 +3789,12 @@
    "Close": "56.400002",
    "Adj Close": "56.4",
    "Volume": "114800"
+  },
+  {
+   "Date": "Dec 01 2026",
+   "Close": "56.744999",
+   "Adj Close": "56.74",
+   "Volume": "31138"
   }
  ]
 }

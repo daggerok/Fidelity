@@ -2,7 +2,7 @@
  "ticker": "FSTA",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3294,
+ "totalRows": 3295,
  "headers": [
   "Date",
   "Close",
@@ -1773,6 +1773,12 @@
    "Close": "58.119999",
    "Adj Close": "58.12",
    "Volume": "481900"
+  },
+  {
+   "Date": "Dec 01 2026",
+   "Close": "57.650002",
+   "Adj Close": "57.65",
+   "Volume": "185258"
   }
  ]
 }

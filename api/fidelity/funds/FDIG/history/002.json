@@ -2,7 +2,7 @@
  "ticker": "FDIG",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1157,
+ "totalRows": 1158,
  "headers": [
   "Date",
   "Close",
@@ -951,6 +951,12 @@
    "Close": "29.549999",
    "Adj Close": "29.55",
    "Volume": "65600"
+  },
+  {
+   "Date": "Dec 01 2026",
+   "Close": "30.99",
+   "Adj Close": "30.99",
+   "Volume": "19496"
   }
  ]
 }
