@@ -2,7 +2,7 @@
  "ticker": "FQAL",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2565,
+ "totalRows": 2566,
  "headers": [
   "Date",
   "Close",
@@ -3399,6 +3399,12 @@
    "Close": "80.309998",
    "Adj Close": "80.31",
    "Volume": "665500"
+  },
+  {
+   "Date": "Dec 01 2026",
+   "Close": "81.559998",
+   "Adj Close": "81.56",
+   "Volume": "725000"
   }
  ]
 }

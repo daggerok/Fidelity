@@ -2,7 +2,7 @@
  "ticker": "FEAC",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 506,
+ "totalRows": 507,
  "headers": [
   "Date",
   "Close",
@@ -3045,6 +3045,12 @@
    "Close": "31.438",
    "Adj Close": "31.44",
    "Volume": "3200"
+  },
+  {
+   "Date": "Dec 01 2026",
+   "Close": "31.621",
+   "Adj Close": "31.62",
+   "Volume": "2100"
   }
  ]
 }

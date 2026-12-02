@@ -2,7 +2,7 @@
  "ticker": "FMDE",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 759,
+ "totalRows": 760,
  "headers": [
   "Date",
   "Close",
@@ -4563,6 +4563,12 @@
    "Close": "41.07",
    "Adj Close": "41.07",
    "Volume": "905200"
+  },
+  {
+   "Date": "Dec 01 2026",
+   "Close": "41.41",
+   "Adj Close": "41.41",
+   "Volume": "681400"
   }
  ]
 }
