@@ -2,7 +2,7 @@
  "ticker": "FDCF",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 872,
+ "totalRows": 873,
  "headers": [
   "Date",
   "Close",
@@ -5241,6 +5241,12 @@
    "Close": "49.793999",
    "Adj Close": "49.79",
    "Volume": "4400"
+  },
+  {
+   "Date": "Dec 02 2026",
+   "Close": "49.586601",
+   "Adj Close": "49.59",
+   "Volume": "4754"
   }
  ]
 }

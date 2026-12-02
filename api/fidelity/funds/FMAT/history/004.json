@@ -2,7 +2,7 @@
  "ticker": "FMAT",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3295,
+ "totalRows": 3296,
  "headers": [
   "Date",
   "Close",
@@ -1779,6 +1779,12 @@
    "Close": "57.709999",
    "Adj Close": "57.71",
    "Volume": "57800"
+  },
+  {
+   "Date": "Dec 02 2026",
+   "Close": "57.619999",
+   "Adj Close": "57.62",
+   "Volume": "24111"
   }
  ]
 }

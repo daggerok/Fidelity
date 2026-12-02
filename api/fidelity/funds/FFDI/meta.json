@@ -19,9 +19,9 @@
   "asOfDate": "—"
  },
  "marketPrice": {
-  "display": "$29.88",
-  "value": 29.8833,
-  "asOfDate": "Dec 01 2026"
+  "display": "$30.18",
+  "value": 30.1752,
+  "asOfDate": "Dec 02 2026"
  },
  "premiumDiscount": {
   "display": "—",
@@ -36,23 +36,23 @@
  "returns": {
   "derivedFrom": "adjusted market-price closes (Yahoo chart API), not official NAV returns",
   "monthEnd": {
-   "asOfDate": "Dec 01 2026",
-   "mo1": -2.29,
-   "mo1Text": "-2.29%",
-   "qtd": -5.14,
-   "qtdText": "-5.14%",
-   "ytd": 0.13,
-   "ytdText": "0.13%",
-   "yr1": 2.89,
-   "yr1Text": "2.89%",
+   "asOfDate": "Dec 02 2026",
+   "mo1": -1.31,
+   "mo1Text": "-1.31%",
+   "qtd": -4.19,
+   "qtdText": "-4.19%",
+   "ytd": 1.14,
+   "ytdText": "1.14%",
+   "yr1": 3.93,
+   "yr1Text": "3.93%",
    "yr3": null,
    "yr3Text": "—",
    "yr5": null,
    "yr5Text": "—",
    "yr10": null,
    "yr10Text": "—",
-   "sinceInception": 11.29,
-   "sinceInceptionText": "11.29%"
+   "sinceInception": 11.82,
+   "sinceInceptionText": "11.82%"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -133,8 +133,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 507,
-  "asOf": "Dec 01 2026"
+  "totalRows": 508,
+  "asOf": "Dec 02 2026"
  },
  "seed": {
   "seriesId": "S000087781",
