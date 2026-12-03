@@ -2,7 +2,7 @@
  "ticker": "FPFD",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1372,
+ "totalRows": 1373,
  "headers": [
   "Date",
   "Close",
@@ -2240,7 +2240,13 @@
    "Date": "Dec 02 2026",
    "Close": "20.379999",
    "Adj Close": "20.38",
-   "Volume": "11501"
+   "Volume": "11500"
+  },
+  {
+   "Date": "Dec 03 2026",
+   "Close": "20.334999",
+   "Adj Close": "20.33",
+   "Volume": "6269"
   }
  ]
 }
