@@ -2,7 +2,7 @@
  "ticker": "FEMG",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 151,
+ "totalRows": 152,
  "headers": [
   "Date",
   "Close",
@@ -912,9 +912,15 @@
   },
   {
    "Date": "Dec 03 2026",
-   "Close": "24.9643",
+   "Close": "24.959999",
    "Adj Close": "24.96",
-   "Volume": "1529"
+   "Volume": "1500"
+  },
+  {
+   "Date": "Dec 04 2026",
+   "Close": "24.806101",
+   "Adj Close": "24.81",
+   "Volume": "6026"
   }
  ]
 }

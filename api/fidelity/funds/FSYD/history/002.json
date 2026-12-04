@@ -2,7 +2,7 @@
  "ticker": "FSYD",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1202,
+ "totalRows": 1204,
  "headers": [
   "Date",
   "Close",
@@ -1221,6 +1221,18 @@
    "Close": "45.98",
    "Adj Close": "45.98",
    "Volume": "28200"
+  },
+  {
+   "Date": "Dec 03 2026",
+   "Close": "46.014999",
+   "Adj Close": "46.01",
+   "Volume": "19900"
+  },
+  {
+   "Date": "Dec 04 2026",
+   "Close": "45.5",
+   "Adj Close": "45.5",
+   "Volume": "36679"
   }
  ]
 }

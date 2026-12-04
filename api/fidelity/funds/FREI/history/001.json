@@ -2,7 +2,7 @@
  "ticker": "FREI",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 116,
+ "totalRows": 118,
  "headers": [
   "Date",
   "Close",
@@ -705,6 +705,18 @@
    "Close": "24.120001",
    "Adj Close": "24.12",
    "Volume": "20200"
+  },
+  {
+   "Date": "Dec 03 2026",
+   "Close": "24.139999",
+   "Adj Close": "24.14",
+   "Volume": "17600"
+  },
+  {
+   "Date": "Dec 04 2026",
+   "Close": "24.24",
+   "Adj Close": "24.24",
+   "Volume": "33673"
   }
  ]
 }

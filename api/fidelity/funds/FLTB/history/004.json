@@ -2,7 +2,7 @@
  "ticker": "FLTB",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3055,
+ "totalRows": 3057,
  "headers": [
   "Date",
   "Close",
@@ -339,6 +339,18 @@
    "Close": "49.099998",
    "Adj Close": "49.1",
    "Volume": "45200"
+  },
+  {
+   "Date": "Dec 03 2026",
+   "Close": "49.07",
+   "Adj Close": "49.07",
+   "Volume": "51400"
+  },
+  {
+   "Date": "Dec 04 2026",
+   "Close": "49.150002",
+   "Adj Close": "49.15",
+   "Volume": "62422"
   }
  ]
 }

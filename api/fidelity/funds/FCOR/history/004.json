@@ -2,7 +2,7 @@
  "ticker": "FCOR",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3055,
+ "totalRows": 3057,
  "headers": [
   "Date",
   "Close",
@@ -339,6 +339,18 @@
    "Close": "44.965",
    "Adj Close": "44.97",
    "Volume": "218700"
+  },
+  {
+   "Date": "Dec 03 2026",
+   "Close": "44.990002",
+   "Adj Close": "44.99",
+   "Volume": "156100"
+  },
+  {
+   "Date": "Dec 04 2026",
+   "Close": "45.200001",
+   "Adj Close": "45.2",
+   "Volume": "477176"
   }
  ]
 }

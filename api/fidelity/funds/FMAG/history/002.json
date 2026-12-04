@@ -2,7 +2,7 @@
  "ticker": "FMAG",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1464,
+ "totalRows": 1466,
  "headers": [
   "Date",
   "Close",
@@ -2793,6 +2793,18 @@
    "Close": "33.594002",
    "Adj Close": "33.59",
    "Volume": "13800"
+  },
+  {
+   "Date": "Dec 03 2026",
+   "Close": "33.625",
+   "Adj Close": "33.63",
+   "Volume": "5800"
+  },
+  {
+   "Date": "Dec 04 2026",
+   "Close": "32.925999",
+   "Adj Close": "32.93",
+   "Volume": "16073"
   }
  ]
 }

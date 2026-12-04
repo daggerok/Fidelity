@@ -2,7 +2,7 @@
  "ticker": "FELV",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 761,
+ "totalRows": 763,
  "headers": [
   "Date",
   "Close",
@@ -4575,6 +4575,18 @@
    "Close": "42.900002",
    "Adj Close": "42.9",
    "Volume": "255400"
+  },
+  {
+   "Date": "Dec 03 2026",
+   "Close": "42.73",
+   "Adj Close": "42.73",
+   "Volume": "1651300"
+  },
+  {
+   "Date": "Dec 04 2026",
+   "Close": "42.639999",
+   "Adj Close": "42.64",
+   "Volume": "221341"
   }
  ]
 }

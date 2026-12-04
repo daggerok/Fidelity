@@ -2,7 +2,7 @@
  "ticker": "FETH",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 594,
+ "totalRows": 596,
  "headers": [
   "Date",
   "Close",
@@ -3573,6 +3573,18 @@
    "Close": "16.67",
    "Adj Close": "16.67",
    "Volume": "797300"
+  },
+  {
+   "Date": "Dec 03 2026",
+   "Close": "16.07",
+   "Adj Close": "16.07",
+   "Volume": "5920300"
+  },
+  {
+   "Date": "Dec 04 2026",
+   "Close": "15.31",
+   "Adj Close": "15.31",
+   "Volume": "3284061"
   }
  ]
 }

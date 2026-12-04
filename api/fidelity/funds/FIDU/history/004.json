@@ -2,7 +2,7 @@
  "ticker": "FIDU",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3296,
+ "totalRows": 3298,
  "headers": [
   "Date",
   "Close",
@@ -1785,6 +1785,18 @@
    "Close": "90.589996",
    "Adj Close": "90.59",
    "Volume": "111000"
+  },
+  {
+   "Date": "Dec 03 2026",
+   "Close": "91.459999",
+   "Adj Close": "91.46",
+   "Volume": "127000"
+  },
+  {
+   "Date": "Dec 04 2026",
+   "Close": "90.610001",
+   "Adj Close": "90.61",
+   "Volume": "91825"
   }
  ]
 }

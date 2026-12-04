@@ -2,7 +2,7 @@
  "ticker": "FIGB",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1445,
+ "totalRows": 1447,
  "headers": [
   "Date",
   "Close",
@@ -2679,6 +2679,18 @@
    "Close": "41.240002",
    "Adj Close": "41.24",
    "Volume": "79700"
+  },
+  {
+   "Date": "Dec 03 2026",
+   "Close": "41.279999",
+   "Adj Close": "41.28",
+   "Volume": "80800"
+  },
+  {
+   "Date": "Dec 04 2026",
+   "Close": "41.459999",
+   "Adj Close": "41.46",
+   "Volume": "74204"
   }
  ]
 }
