@@ -2,7 +2,7 @@
  "ticker": "FLDR",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2128,
+ "totalRows": 2127,
  "headers": [
   "Date",
   "Close",
@@ -771,12 +771,6 @@
    "Close": "49.790001",
    "Adj Close": "49.79",
    "Volume": "145200"
-  },
-  {
-   "Date": "Dec 03 2026",
-   "Close": "49.826199",
-   "Adj Close": "49.83",
-   "Volume": "55501"
   }
  ]
 }
