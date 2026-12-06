@@ -69,16 +69,20 @@
         <div class="am-bar ui-panel max-lg:mb-6 flex flex-wrap items-center gap-2.5">
 
           <!-- One full-text search input. It filters ETFs, fund sheets or watchlist rows case-insensitively. -->
-          <div class="am-row w-full lg:w-auto shrink-0">
-            <div class="relative lg:w-96">
+          <div class="am-row w-full lg:w-auto lg:flex-1 lg:min-w-[8rem] lg:max-w-sm">
+            <div class="relative flex items-center">
               <input
                 type="text"
                 id="search-input"
-                placeholder="Search ETFs, fund names, holdings, tickers, CUSIPs, ISINs..."
+                placeholder="Search ETFs..." aria-label="Search ETFs" aria-describedby="search-help" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"
                 disabled
                 class="ui-input w-full pr-8 shrink-0"
               />
               <button id="search-clear-btn" type="button" aria-label="Clear current tab search" title="Clear current tab search" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 ui-x">✕</button>
+              <!-- ui-std search hint: start (search-hint.html, ported by search-hint.ts): the description of the search and its hint panel, filled by the search hint block of main.tsx -->
+              <span id="search-help" class="sr-only"></span>
+              <div id="search-hint" class="sh-panel ui-pop" hidden><div id="search-hint-list" role="listbox" aria-label="Search examples"></div></div>
+              <!-- ui-std search hint: end -->
             </div>
           </div>
 
