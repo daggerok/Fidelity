@@ -798,6 +798,10 @@ describe('pipeline', () => {
       const index = readJson(root, 'index.json');
       expect(index.funds.map((f: any) => f.ticker)).toEqual(['FBCG', 'FBCV', 'FBND']);
       expect(readdirSync(join(root, 'funds')).sort()).toEqual(['FBCG', 'FBCV', 'FBND']);
+      // ranges.json (shared price-ranges block) from the same Yahoo daily chart request: nine windows, one entry per fund of the first run
+      const ranges = readJson(root, 'ranges.json');
+      expect([ranges.windows, ranges.counts, Object.keys(ranges.ranges)]).toEqual([['1W', '1M', '1Q', '6M', '1Y', '2Y', '3Y', '5Y', '10Y'], { symbols: 3 }, ['FBCG', 'FBCV', 'FBND']]);
+      expect(ranges.ranges.FBND).toEqual({ asOf: '2026-03-27', close: 28.98, since: '2025-01-02', low: [28.84, 28.42, 27.18, 25.36, 21.68, null, null, null, null], high: [28.98, 28.98, 28.98, 28.98, 28.98, null, null, null, null] });
       const keySets = new Set(index.funds.map((f: any) => Object.keys(f.metrics).sort().join(',')));
       expect(keySets.size).toBe(1);
       // the 52-week keys are in every row, computed from its history pages (range-52w block)
