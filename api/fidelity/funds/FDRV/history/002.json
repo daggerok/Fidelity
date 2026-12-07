@@ -2,7 +2,7 @@
  "ticker": "FDRV",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1296,
+ "totalRows": 1297,
  "headers": [
   "Date",
   "Close",
@@ -1785,6 +1785,12 @@
    "Close": "13.854",
    "Adj Close": "13.85",
    "Volume": "1800"
+  },
+  {
+   "Date": "Dec 07 2026",
+   "Close": "13.48",
+   "Adj Close": "13.48",
+   "Volume": "4161"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "ticker": "FCPI",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1778,
+ "totalRows": 1779,
  "headers": [
   "Date",
   "Close",
@@ -4677,6 +4677,12 @@
    "Close": "53.450001",
    "Adj Close": "53.45",
    "Volume": "10200"
+  },
+  {
+   "Date": "Dec 07 2026",
+   "Close": "52.759998",
+   "Adj Close": "52.76",
+   "Volume": "13483"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "ticker": "FMUB",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 419,
+ "totalRows": 420,
  "headers": [
   "Date",
   "Close",
@@ -2523,6 +2523,12 @@
    "Close": "49.883999",
    "Adj Close": "49.88",
    "Volume": "430000"
+  },
+  {
+   "Date": "Dec 07 2026",
+   "Close": "49.825001",
+   "Adj Close": "49.83",
+   "Volume": "178217"
   }
  ]
 }

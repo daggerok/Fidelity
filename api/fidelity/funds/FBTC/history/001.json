@@ -2,7 +2,7 @@
  "ticker": "FBTC",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 728,
+ "totalRows": 729,
  "headers": [
   "Date",
   "Close",
@@ -4377,6 +4377,12 @@
    "Close": "42.34",
    "Adj Close": "42.34",
    "Volume": "14493300"
+  },
+  {
+   "Date": "Dec 07 2026",
+   "Close": "41.48",
+   "Adj Close": "41.48",
+   "Volume": "18617159"
   }
  ]
 }

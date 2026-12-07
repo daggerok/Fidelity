@@ -2,7 +2,7 @@
  "ticker": "FDEM",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1953,
+ "totalRows": 1954,
  "headers": [
   "Date",
   "Close",
@@ -5727,6 +5727,12 @@
    "Close": "32.310001",
    "Adj Close": "32.31",
    "Volume": "53700"
+  },
+  {
+   "Date": "Dec 07 2026",
+   "Close": "31.969999",
+   "Adj Close": "31.97",
+   "Volume": "39911"
   }
  ]
 }
