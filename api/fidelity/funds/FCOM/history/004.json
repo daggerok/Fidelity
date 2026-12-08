@@ -2,7 +2,7 @@
  "ticker": "FCOM",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3299,
+ "totalRows": 3300,
  "headers": [
   "Date",
   "Close",
@@ -1803,6 +1803,12 @@
    "Close": "69.989998",
    "Adj Close": "69.99",
    "Volume": "205100"
+  },
+  {
+   "Date": "Dec 08 2026",
+   "Close": "70.925003",
+   "Adj Close": "70.93",
+   "Volume": "16296"
   }
  ]
 }

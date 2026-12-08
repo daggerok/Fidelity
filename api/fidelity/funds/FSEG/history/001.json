@@ -2,7 +2,7 @@
  "ticker": "FSEG",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 153,
+ "totalRows": 154,
  "headers": [
   "Date",
   "Close",
@@ -924,9 +924,15 @@
   },
   {
    "Date": "Dec 07 2026",
+   "Close": "25.66",
+   "Adj Close": "25.66",
+   "Volume": "5000"
+  },
+  {
+   "Date": "Dec 08 2026",
    "Close": "25.657",
    "Adj Close": "25.66",
-   "Volume": "4955"
+   "Volume": "26"
   }
  ]
 }
