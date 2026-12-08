@@ -802,6 +802,10 @@ describe('pipeline', () => {
       const ranges = readJson(root, 'ranges.json');
       expect([ranges.windows, ranges.counts, Object.keys(ranges.ranges)]).toEqual([['1W', '1M', '1Q', '6M', '1Y', '2Y', '3Y', '5Y', '10Y'], { symbols: 3 }, ['FBCG', 'FBCV', 'FBND']]);
       expect(ranges.ranges.FBND).toEqual({ asOf: '2026-03-27', close: 28.98, since: '2025-01-02', low: [28.84, 28.42, 27.18, 25.36, 21.68, null, null, null, null], high: [28.98, 28.98, 28.98, 28.98, 28.98, null, null, null, null] });
+      const candles = readJson(root, 'candles.json');
+      expect([candles.timeframes, candles.counts, Object.keys(candles.candles)]).toEqual([['D', 'W', 'M', 'Q', 'Y'], { symbols: 3 }, ['FBCG', 'FBCV', 'FBND']]);
+      // one close a calendar day rising 0.02 from 20 on 2025-01-02: every candle's low is its first bar and its high and close its last, W starts on Mondays, Y 2024 has no bars, ath is the close of 01-31 and 02-28
+      expect(candles.candles.FBND).toEqual({ asOf: '2026-03-27', close: 28.98, since: '2025-01-02', D: [['2026-03-25', 28.94, 28.94, 28.94], ['2026-03-26', 28.96, 28.96, 28.96], ['2026-03-27', 28.98, 28.98, 28.98]], W: [['2026-03-09', 28.62, 28.74, 28.74], ['2026-03-16', 28.76, 28.88, 28.88], ['2026-03-23', 28.9, 28.98, 28.98]], M: [['2026-01-01', 27.28, 27.88, 27.88], ['2026-02-01', 27.9, 28.44, 28.44], ['2026-03-01', 28.46, 28.98, 28.98]], Q: [['2025-07-01', 23.6, 25.42, 25.42], ['2025-10-01', 25.44, 27.26, 27.26], ['2026-01-01', 27.28, 28.98, 28.98]], Y: [null, ['2025-01-01', 20, 27.26, 27.26], ['2026-01-01', 27.28, 28.98, 28.98]], ath: [[27.88, '2026-01-31'], [28.44, '2026-02-28']] });
       const keySets = new Set(index.funds.map((f: any) => Object.keys(f.metrics).sort().join(',')));
       expect(keySets.size).toBe(1);
       // the 52-week keys are in every row, computed from its history pages (range-52w block)
