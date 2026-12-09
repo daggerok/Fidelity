@@ -2,7 +2,7 @@
  "ticker": "FTEC",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3300,
+ "totalRows": 3299,
  "headers": [
   "Date",
   "Close",
@@ -1803,12 +1803,6 @@
    "Close": "245.770004",
    "Adj Close": "245.77",
    "Volume": "304500"
-  },
-  {
-   "Date": "Dec 08 2026",
-   "Close": "249.289993",
-   "Adj Close": "249.29",
-   "Volume": "219869"
   }
  ]
 }
