@@ -44,7 +44,7 @@ bun scripts/update-data.ts
 
 Run `bun scripts/update-data.ts --help` to print every control with its default and usage examples.
 
-Defaults live in `scripts/update-data.config.json` (a flat object with one string value per control). Precedence, lowest to highest: file defaults < `advanced` JSON < nonblank workflow inputs < protected Actions variable or environment variable. The **Update Fidelity ETF data** GitHub Actions workflow exposes the most common controls as manual inputs; any other control (for example `SEC_UA` or `VERBOSE`) is reachable through the `advanced` JSON input, e.g. `{"VERBOSE":"true"}`. Blank inputs inherit the file value, and the weekly scheduled run uses the file defaults as-is. The CLI and the workflow share the same `resolveControls` function. All supplied filters use **AND** logic.
+Defaults live in `scripts/update-data.config.json` (a flat object with one string value per control). Precedence, lowest to highest: file defaults < `advanced` JSON < nonblank workflow inputs < environment variable (`SEC_UA`: the repository secret in the workflow). The **Update Fidelity ETF data** GitHub Actions workflow exposes the most common controls as manual inputs; any other control (for example `SEC_UA` or `VERBOSE`) is reachable through the `advanced` JSON input, e.g. `{"VERBOSE":"true"}`. Blank inputs inherit the file value, and the weekly scheduled run uses the file defaults as-is. The CLI and the workflow share the same `resolveControls` function. All supplied filters use **AND** logic.
 
 ### Data sources
 
@@ -139,7 +139,7 @@ Caveats:
 | `STORE_RAW_DOWNLOADS` | `false` | Store the source N-PORT XML under `api/fidelity/raw` (`1`/`true`/`yes`/`on`). |
 | `MAX_RETRIES` | `2` | Retries after the initial request (integer >= 1). Only network errors and HTTP 403/408/425/429/5xx are retried with exponential backoff. |
 | `HISTORY_RANGE` | `max` | Yahoo chart range for history rows: `max` or `<N>y`; a window keeps the older published history (rescaled by the overlapping days), and a window that does not join it keeps the fund's history and returns as published. |
-| `SEC_UA` | `daggerok ETF feed daggerok@gmail.com` | Override the SEC User-Agent; SEC policy requires automated tools to declare a contact. In CI the protected `SEC_UA` repository variable wins when nonblank. |
+| `SEC_UA` | the line of `~/.config/daggerok/sec-ua` | SEC User-Agent with your contact (`<your name> <your email>`); SEC policy requires automated tools to declare one. Never in a repo file. Order: the environment variable `SEC_UA` (your shell; in the workflow the repository secret `SEC_UA`, masked, passed only to the updater step, never a workflow input), else the one line of `~/.config/daggerok/sec-ua` (outside every repo: the first run of `investments/scripts/update-data.sh` asks for it once and saves it there), else blank: no request reaches SEC EDGAR, the EDGAR fallback is skipped with one `[ notice   ]` line and the published data is kept. Redacted in logs |
 | `SKIP_YAHOO` | `false` | Skip Yahoo Finance requests (EDGAR holdings only, previous history is kept). |
 | `REFRESH_CATALOG` | `1` | Look up each series' newest N-PORT-P filing on EDGAR (its filing feed and the trust's submissions) and use it for holdings and net assets when its report period is strictly newer than the published holdings; `0` asks EDGAR nothing and keeps holdings, net assets and filing links as published. |
 | `VERBOSE` | `false` | Print per-fund retry and fallback notices. |
