@@ -359,7 +359,7 @@ describe('controls', () => {
     const file = JSON.parse(read('scripts/update-data.config.json'));
     expect(Object.keys(file).sort()).toEqual([...CONTROL_NAMES].sort());
     for (const value of Object.values(file)) expect(typeof value).toBe('string');
-    expect(file.SEC_UA).toBe('daggerok ETF feed daggerok@gmail.com');
+    expect(file.SEC_UA).toBe('');
     expect(file.USE_SYSTEM_CA).toBe('auto');
     const scheduled = resolveControls(file, {}, {}, {});
     expect(scheduled).toEqual(file);
@@ -370,7 +370,7 @@ describe('controls', () => {
     expect([config.storeRawDownloads, config.skipYahoo, config.refreshCatalog]).toEqual([false, false, true]);
     expect(config.aumRange).toBeUndefined();
     expect(config.performanceRanges).toEqual({});
-    expect(config.secUa).toBe('daggerok ETF feed daggerok@gmail.com');
+    expect(config.secUa).toBe('');
     expect(await runtimeControls({})).toEqual(scheduled);
     expect((await runtimeControls({ TICKERS: 'FTEC' })).TICKERS).toBe('FTEC');
   });
