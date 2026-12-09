@@ -1361,6 +1361,45 @@ describe('pipeline 5', () => {
       expect(Object.keys(snapshot(root)).filter((name) => name.endsWith('.tmp'))).toEqual([]);
     });
   });
+
+  test('a chart that does not join is asked once more from the last published day minus 10 days: not joined twice keeps the history and updates the fund', async () => {
+    setSystemTime(new Date('2026-04-15T12:00:00Z'));
+    await inWorld(async (root) => {
+      await quiet(() => main(env({ TICKERS: 'FBND' })));
+      const historyPath = join(root, 'funds/FBND/history/001.json');
+      const published = readFileSync(historyPath, 'utf8');
+      const meta = readFileSync(join(root, 'funds/FBND/meta.json'), 'utf8');
+      // Yahoo answers ONE bar 13 days after the last published day, the retry too: no overlap twice
+      const start = Date.UTC(2025, 0, 2) / 1000;
+      const last = start + 449 * day;
+      const upstream = globalThis.fetch;
+      const urls: string[] = [];
+      globalThis.fetch = (async (input: RequestInfo | URL, init?: RequestInit) => {
+        const url = String(input);
+        urls.push(url);
+        if (url.includes('finance/chart/') && !url.includes('includePrePost=false')) {
+          return new Response(JSON.stringify(chartFixture({ days: [{ t: last + 13 * day, close: 31, adj: 31, volume: 1 }], meta: { dataGranularity: '1d', firstTradeDate: start, regularMarketTime: last + 13 * day, regularMarketPrice: 31 } })));
+        }
+        return upstream(input, init);
+      }) as unknown as typeof fetch;
+      const warned: string[] = [];
+      const warn = console.warn;
+      console.warn = (...args: unknown[]) => { warned.push(args.join(' ')); };
+      process.exitCode = 0;
+      try {
+        await quiet(() => main(env({ TICKERS: 'FBND' })));
+      } finally {
+        console.warn = warn;
+      }
+      expect(process.exitCode ?? 0).toBe(0);
+      expect(readFileSync(historyPath, 'utf8')).toBe(published);
+      expect(readFileSync(join(root, 'funds/FBND/meta.json'), 'utf8')).not.toBe(meta);
+      expect(urls.some((url) => url.includes('finance/chart/FBND?') && url.includes(`period1=${last - 10 * day}&`))).toBe(true);
+      const lines = warned.filter((line) => line.startsWith('[ chart    ] FBND:'));
+      expect(lines).toHaveLength(1);
+      expect(lines[0]).toContain('kept the published history');
+    });
+  });
 });
 
 // ---------------------------------------------------------------------------
