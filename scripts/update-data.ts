@@ -226,6 +226,8 @@ export const FIDELITY_TRUSTS: Record<string, string> = {
   '0001852317': 'Fidelity Wise Origin Bitcoin Fund',
   '0002000046': 'Fidelity Ethereum Fund',
   '0000754510': 'Fidelity Securities Fund',
+  '0000205323': 'Fidelity Commonwealth Trust',
+  '0001898391': 'Fidelity Greenwood Street Trust',
 };
 
 export type FidelitySeedFund = {
@@ -327,6 +329,10 @@ export const FIDELITY_FUNDS: FidelitySeedFund[] = [
     { ticker: 'FTEC', name: 'Fidelity MSCI Information Technology Index ETF', seriesId: 'S000042577', trustCik: '0000945908', category: 'Sector', accession: '0001410368-26-063885', filed: '2026-06-23', repPdDate: '2026-04-30', inception: '2013-10-24', exchange: 'NYSEArca', ter: 0.084, fundPage: 'https://digital.fidelity.com/prgw/digital/research/quote?stocks=FTEC' },
     { ticker: 'FUTY', name: 'Fidelity MSCI Utilities Index ETF', seriesId: 'S000042571', trustCik: '0000945908', category: 'Sector', accession: '0001410368-26-063880', filed: '2026-06-23', repPdDate: '2026-04-30', inception: '2013-10-24', exchange: 'NYSEArca', ter: 0.084, fundPage: 'https://digital.fidelity.com/prgw/digital/research/quote?stocks=FUTY' },
     { ticker: 'FVAL', name: 'Fidelity Value Factor ETF', seriesId: 'S000054754', trustCik: '0000945908', category: 'Factor', accession: '0000035402-26-004222', filed: '2026-06-26', repPdDate: '2026-04-30', inception: '2016-09-15', exchange: 'NYSEArca', ter: 0.15, fundPage: 'https://digital.fidelity.com/prgw/digital/research/quote?stocks=FVAL' },
+    // Series S000084305 of Fidelity Greenwood Street Trust (SEC company_tickers_mf.json, class C000248606); TER not verified yet, so null.
+    { ticker: 'FYEE', name: 'Fidelity Yield Enhanced Equity ETF', seriesId: 'S000084305', trustCik: '0001898391', category: 'US Equity', accession: '0000035402-26-006306', filed: '2026-09-23', repPdDate: '2026-07-31', inception: '2024-04-11', exchange: 'Cboe US', ter: null, fundPage: 'https://digital.fidelity.com/prgw/digital/research/quote?stocks=FYEE' },
+    // Series S000006011 of Fidelity Commonwealth Trust (SEC company_tickers_mf.json, class C000016527); inception is the first trade date on Yahoo, TER not verified yet, so null.
+    { ticker: 'ONEQ', name: 'Fidelity Nasdaq Composite Index ETF', seriesId: 'S000006011', trustCik: '0000205323', category: 'US Equity', accession: '0000035402-26-006808', filed: '2026-10-26', repPdDate: '2026-08-31', inception: '2003-10-01', exchange: 'NasdaqGM', ter: null, fundPage: 'https://digital.fidelity.com/prgw/digital/research/quote?stocks=ONEQ' },
 ];
 
 // ---------------------------------------------------------------------------

@@ -52,6 +52,7 @@ import {
   CLOSED_FUNDS,
   closedFund,
   FIDELITY_FUNDS,
+  FIDELITY_TRUSTS,
   catalogOnlyRow,
   configureRequestLanes,
   paceRequests,
@@ -449,6 +450,10 @@ describe('parsing', () => {
     const map = parseSecFundTickers({ fields: ['cik', 'seriesId', 'classId', 'symbol'], data: [[945908, 'S000070235', 'C000223346', 'FPRO'], [754510, 'S000007192', 'C000276225', 'FREI']] });
     expect(map.get('FPRO')).toEqual({ cik: '0000945908', seriesId: 'S000070235', classId: 'C000223346' });
     expect(map.get('FREI')).toEqual({ cik: '0000754510', seriesId: 'S000007192', classId: 'C000276225' });
+    // ONEQ and FYEE were missing: the seed carries both with the registrant CIK of SEC company_tickers_mf.json, and the trusts are known
+    const seeded = (ticker: string) => FIDELITY_FUNDS.find((fund) => fund.ticker === ticker);
+    expect([seeded('ONEQ')?.trustCik, seeded('ONEQ')?.seriesId, seeded('FYEE')?.trustCik, seeded('FYEE')?.seriesId]).toEqual(['0000205323', 'S000006011', '0001898391', 'S000084305']);
+    expect([FIDELITY_TRUSTS['0000205323'], FIDELITY_TRUSTS['0001898391']]).toEqual(['Fidelity Commonwealth Trust', 'Fidelity Greenwood Street Trust']);
     // an HTML page parses to no series and no positions: the reader never takes it for the fund's filing
     const html = parseNportFiling('<html><head><title>SEC.gov | Request Rate Threshold Exceeded</title></head><body><h1>Your request has been blocked</h1></body></html>');
     expect([html.seriesId, html.seriesName, html.positions.length]).toEqual(['', '', 0]);
