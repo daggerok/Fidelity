@@ -1,0 +1,6014 @@
+{
+ "ticker": "ONEQ",
+ "page": 5,
+ "pageSize": 1000,
+ "totalRows": 5837,
+ "headers": [
+  "Date",
+  "Close",
+  "Adj Close",
+  "Volume"
+ ],
+ "rows": [
+  {
+   "Date": "Aug 22 2019",
+   "Close": "31.452999",
+   "Adj Close": "29.52",
+   "Volume": "228000"
+  },
+  {
+   "Date": "Aug 23 2019",
+   "Close": "30.509001",
+   "Adj Close": "28.64",
+   "Volume": "739000"
+  },
+  {
+   "Date": "Aug 26 2019",
+   "Close": "30.879",
+   "Adj Close": "28.98",
+   "Volume": "396000"
+  },
+  {
+   "Date": "Aug 27 2019",
+   "Close": "30.813999",
+   "Adj Close": "28.92",
+   "Volume": "361000"
+  },
+  {
+   "Date": "Aug 28 2019",
+   "Close": "30.9",
+   "Adj Close": "29",
+   "Volume": "196000"
+  },
+  {
+   "Date": "Aug 29 2019",
+   "Close": "31.349001",
+   "Adj Close": "29.43",
+   "Volume": "386000"
+  },
+  {
+   "Date": "Aug 30 2019",
+   "Close": "31.334999",
+   "Adj Close": "29.41",
+   "Volume": "248000"
+  },
+  {
+   "Date": "Sep 03 2019",
+   "Close": "30.965",
+   "Adj Close": "29.07",
+   "Volume": "306000"
+  },
+  {
+   "Date": "Sep 04 2019",
+   "Close": "31.4",
+   "Adj Close": "29.47",
+   "Volume": "304000"
+  },
+  {
+   "Date": "Sep 05 2019",
+   "Close": "31.948999",
+   "Adj Close": "29.99",
+   "Volume": "568000"
+  },
+  {
+   "Date": "Sep 06 2019",
+   "Close": "31.889999",
+   "Adj Close": "29.93",
+   "Volume": "308000"
+  },
+  {
+   "Date": "Sep 09 2019",
+   "Close": "31.801001",
+   "Adj Close": "29.85",
+   "Volume": "256000"
+  },
+  {
+   "Date": "Sep 10 2019",
+   "Close": "31.797001",
+   "Adj Close": "29.85",
+   "Volume": "270000"
+  },
+  {
+   "Date": "Sep 11 2019",
+   "Close": "32.136002",
+   "Adj Close": "30.16",
+   "Volume": "392000"
+  },
+  {
+   "Date": "Sep 12 2019",
+   "Close": "32.25",
+   "Adj Close": "30.27",
+   "Volume": "339000"
+  },
+  {
+   "Date": "Sep 13 2019",
+   "Close": "32.228001",
+   "Adj Close": "30.25",
+   "Volume": "252000"
+  },
+  {
+   "Date": "Sep 16 2019",
+   "Close": "32.153",
+   "Adj Close": "30.18",
+   "Volume": "178000"
+  },
+  {
+   "Date": "Sep 17 2019",
+   "Close": "32.259998",
+   "Adj Close": "30.28",
+   "Volume": "279000"
+  },
+  {
+   "Date": "Sep 18 2019",
+   "Close": "32.18",
+   "Adj Close": "30.21",
+   "Volume": "265000"
+  },
+  {
+   "Date": "Sep 19 2019",
+   "Close": "32.198002",
+   "Adj Close": "30.22",
+   "Volume": "199000"
+  },
+  {
+   "Date": "Sep 20 2019",
+   "Close": "31.851999",
+   "Adj Close": "29.99",
+   "Volume": "203000"
+  },
+  {
+   "Date": "Sep 23 2019",
+   "Close": "31.837",
+   "Adj Close": "29.97",
+   "Volume": "156000"
+  },
+  {
+   "Date": "Sep 24 2019",
+   "Close": "31.403",
+   "Adj Close": "29.56",
+   "Volume": "413000"
+  },
+  {
+   "Date": "Sep 25 2019",
+   "Close": "31.75",
+   "Adj Close": "29.89",
+   "Volume": "332000"
+  },
+  {
+   "Date": "Sep 26 2019",
+   "Close": "31.589001",
+   "Adj Close": "29.74",
+   "Volume": "263000"
+  },
+  {
+   "Date": "Sep 27 2019",
+   "Close": "31.191",
+   "Adj Close": "29.36",
+   "Volume": "318000"
+  },
+  {
+   "Date": "Sep 30 2019",
+   "Close": "31.400999",
+   "Adj Close": "29.56",
+   "Volume": "250000"
+  },
+  {
+   "Date": "Oct 01 2019",
+   "Close": "31.056",
+   "Adj Close": "29.24",
+   "Volume": "329000"
+  },
+  {
+   "Date": "Oct 02 2019",
+   "Close": "30.634001",
+   "Adj Close": "28.84",
+   "Volume": "711000"
+  },
+  {
+   "Date": "Oct 03 2019",
+   "Close": "30.91",
+   "Adj Close": "29.1",
+   "Volume": "449000"
+  },
+  {
+   "Date": "Oct 04 2019",
+   "Close": "31.330999",
+   "Adj Close": "29.5",
+   "Volume": "315000"
+  },
+  {
+   "Date": "Oct 07 2019",
+   "Close": "31.263",
+   "Adj Close": "29.43",
+   "Volume": "280000"
+  },
+  {
+   "Date": "Oct 08 2019",
+   "Close": "30.745001",
+   "Adj Close": "28.94",
+   "Volume": "330000"
+  },
+  {
+   "Date": "Oct 09 2019",
+   "Close": "31.040001",
+   "Adj Close": "29.22",
+   "Volume": "211000"
+  },
+  {
+   "Date": "Oct 10 2019",
+   "Close": "31.285",
+   "Adj Close": "29.45",
+   "Volume": "347000"
+  },
+  {
+   "Date": "Oct 11 2019",
+   "Close": "31.709999",
+   "Adj Close": "29.85",
+   "Volume": "656000"
+  },
+  {
+   "Date": "Oct 14 2019",
+   "Close": "31.667999",
+   "Adj Close": "29.81",
+   "Volume": "314000"
+  },
+  {
+   "Date": "Oct 15 2019",
+   "Close": "32.075001",
+   "Adj Close": "30.2",
+   "Volume": "376000"
+  },
+  {
+   "Date": "Oct 16 2019",
+   "Close": "31.959999",
+   "Adj Close": "30.09",
+   "Volume": "297000"
+  },
+  {
+   "Date": "Oct 17 2019",
+   "Close": "32.132999",
+   "Adj Close": "30.25",
+   "Volume": "294000"
+  },
+  {
+   "Date": "Oct 18 2019",
+   "Close": "31.85",
+   "Adj Close": "29.98",
+   "Volume": "221000"
+  },
+  {
+   "Date": "Oct 21 2019",
+   "Close": "32.083",
+   "Adj Close": "30.2",
+   "Volume": "211000"
+  },
+  {
+   "Date": "Oct 22 2019",
+   "Close": "31.972",
+   "Adj Close": "30.1",
+   "Volume": "199000"
+  },
+  {
+   "Date": "Oct 23 2019",
+   "Close": "31.907",
+   "Adj Close": "30.04",
+   "Volume": "135000"
+  },
+  {
+   "Date": "Oct 24 2019",
+   "Close": "32.181",
+   "Adj Close": "30.3",
+   "Volume": "214000"
+  },
+  {
+   "Date": "Oct 25 2019",
+   "Close": "32.428001",
+   "Adj Close": "30.53",
+   "Volume": "359000"
+  },
+  {
+   "Date": "Oct 28 2019",
+   "Close": "32.773998",
+   "Adj Close": "30.85",
+   "Volume": "525000"
+  },
+  {
+   "Date": "Oct 29 2019",
+   "Close": "32.558998",
+   "Adj Close": "30.65",
+   "Volume": "263000"
+  },
+  {
+   "Date": "Oct 30 2019",
+   "Close": "32.648998",
+   "Adj Close": "30.74",
+   "Volume": "181000"
+  },
+  {
+   "Date": "Oct 31 2019",
+   "Close": "32.581001",
+   "Adj Close": "30.67",
+   "Volume": "244000"
+  },
+  {
+   "Date": "Nov 01 2019",
+   "Close": "32.966999",
+   "Adj Close": "31.04",
+   "Volume": "346000"
+  },
+  {
+   "Date": "Nov 04 2019",
+   "Close": "33.140999",
+   "Adj Close": "31.2",
+   "Volume": "295000"
+  },
+  {
+   "Date": "Nov 05 2019",
+   "Close": "33.235001",
+   "Adj Close": "31.29",
+   "Volume": "314000"
+  },
+  {
+   "Date": "Nov 06 2019",
+   "Close": "33.099998",
+   "Adj Close": "31.16",
+   "Volume": "305000"
+  },
+  {
+   "Date": "Nov 07 2019",
+   "Close": "33.200001",
+   "Adj Close": "31.25",
+   "Volume": "298000"
+  },
+  {
+   "Date": "Nov 08 2019",
+   "Close": "33.362",
+   "Adj Close": "31.41",
+   "Volume": "284000"
+  },
+  {
+   "Date": "Nov 11 2019",
+   "Close": "33.339001",
+   "Adj Close": "31.39",
+   "Volume": "397000"
+  },
+  {
+   "Date": "Nov 12 2019",
+   "Close": "33.433998",
+   "Adj Close": "31.48",
+   "Volume": "530000"
+  },
+  {
+   "Date": "Nov 13 2019",
+   "Close": "33.400002",
+   "Adj Close": "31.44",
+   "Volume": "421000"
+  },
+  {
+   "Date": "Nov 14 2019",
+   "Close": "33.394001",
+   "Adj Close": "31.44",
+   "Volume": "207000"
+  },
+  {
+   "Date": "Nov 15 2019",
+   "Close": "33.583",
+   "Adj Close": "31.62",
+   "Volume": "205000"
+  },
+  {
+   "Date": "Nov 18 2019",
+   "Close": "33.633999",
+   "Adj Close": "31.66",
+   "Volume": "212000"
+  },
+  {
+   "Date": "Nov 19 2019",
+   "Close": "33.729",
+   "Adj Close": "31.75",
+   "Volume": "148000"
+  },
+  {
+   "Date": "Nov 20 2019",
+   "Close": "33.518002",
+   "Adj Close": "31.55",
+   "Volume": "331000"
+  },
+  {
+   "Date": "Nov 21 2019",
+   "Close": "33.518002",
+   "Adj Close": "31.55",
+   "Volume": "172000"
+  },
+  {
+   "Date": "Nov 22 2019",
+   "Close": "33.567001",
+   "Adj Close": "31.6",
+   "Volume": "215000"
+  },
+  {
+   "Date": "Nov 25 2019",
+   "Close": "33.988998",
+   "Adj Close": "32",
+   "Volume": "220000"
+  },
+  {
+   "Date": "Nov 26 2019",
+   "Close": "34.055",
+   "Adj Close": "32.06",
+   "Volume": "239000"
+  },
+  {
+   "Date": "Nov 27 2019",
+   "Close": "34.269001",
+   "Adj Close": "32.26",
+   "Volume": "206000"
+  },
+  {
+   "Date": "Nov 29 2019",
+   "Close": "34.089001",
+   "Adj Close": "32.09",
+   "Volume": "173000"
+  },
+  {
+   "Date": "Dec 02 2019",
+   "Close": "33.787998",
+   "Adj Close": "31.81",
+   "Volume": "461000"
+  },
+  {
+   "Date": "Dec 03 2019",
+   "Close": "33.543999",
+   "Adj Close": "31.58",
+   "Volume": "587000"
+  },
+  {
+   "Date": "Dec 04 2019",
+   "Close": "33.652",
+   "Adj Close": "31.68",
+   "Volume": "263000"
+  },
+  {
+   "Date": "Dec 05 2019",
+   "Close": "33.702",
+   "Adj Close": "31.73",
+   "Volume": "164000"
+  },
+  {
+   "Date": "Dec 06 2019",
+   "Close": "34.035999",
+   "Adj Close": "32.04",
+   "Volume": "256000"
+  },
+  {
+   "Date": "Dec 09 2019",
+   "Close": "33.908001",
+   "Adj Close": "31.92",
+   "Volume": "289000"
+  },
+  {
+   "Date": "Dec 10 2019",
+   "Close": "33.894001",
+   "Adj Close": "31.91",
+   "Volume": "160000"
+  },
+  {
+   "Date": "Dec 11 2019",
+   "Close": "34.098999",
+   "Adj Close": "32.1",
+   "Volume": "226000"
+  },
+  {
+   "Date": "Dec 12 2019",
+   "Close": "34.355999",
+   "Adj Close": "32.34",
+   "Volume": "252000"
+  },
+  {
+   "Date": "Dec 13 2019",
+   "Close": "34.431999",
+   "Adj Close": "32.41",
+   "Volume": "332000"
+  },
+  {
+   "Date": "Dec 16 2019",
+   "Close": "34.798",
+   "Adj Close": "32.76",
+   "Volume": "441000"
+  },
+  {
+   "Date": "Dec 17 2019",
+   "Close": "34.741001",
+   "Adj Close": "32.71",
+   "Volume": "285000"
+  },
+  {
+   "Date": "Dec 18 2019",
+   "Close": "34.873001",
+   "Adj Close": "32.83",
+   "Volume": "242000"
+  },
+  {
+   "Date": "Dec 19 2019",
+   "Close": "35.014",
+   "Adj Close": "32.96",
+   "Volume": "256000"
+  },
+  {
+   "Date": "Dec 20 2019",
+   "Close": "34.766998",
+   "Adj Close": "33.11",
+   "Volume": "333000"
+  },
+  {
+   "Date": "Dec 23 2019",
+   "Close": "34.810001",
+   "Adj Close": "33.15",
+   "Volume": "246000"
+  },
+  {
+   "Date": "Dec 24 2019",
+   "Close": "34.860001",
+   "Adj Close": "33.2",
+   "Volume": "302000"
+  },
+  {
+   "Date": "Dec 26 2019",
+   "Close": "35.131001",
+   "Adj Close": "33.46",
+   "Volume": "298000"
+  },
+  {
+   "Date": "Dec 27 2019",
+   "Close": "35.046001",
+   "Adj Close": "33.38",
+   "Volume": "540000"
+  },
+  {
+   "Date": "Dec 30 2019",
+   "Close": "34.798",
+   "Adj Close": "33.14",
+   "Volume": "461000"
+  },
+  {
+   "Date": "Dec 31 2019",
+   "Close": "34.955002",
+   "Adj Close": "33.29",
+   "Volume": "341000"
+  },
+  {
+   "Date": "Jan 02 2020",
+   "Close": "35.380001",
+   "Adj Close": "33.69",
+   "Volume": "1003000"
+  },
+  {
+   "Date": "Jan 03 2020",
+   "Close": "35.200001",
+   "Adj Close": "33.52",
+   "Volume": "520000"
+  },
+  {
+   "Date": "Jan 06 2020",
+   "Close": "35.310001",
+   "Adj Close": "33.63",
+   "Volume": "411000"
+  },
+  {
+   "Date": "Jan 07 2020",
+   "Close": "35.300999",
+   "Adj Close": "33.62",
+   "Volume": "403000"
+  },
+  {
+   "Date": "Jan 08 2020",
+   "Close": "35.500999",
+   "Adj Close": "33.81",
+   "Volume": "431000"
+  },
+  {
+   "Date": "Jan 09 2020",
+   "Close": "35.898998",
+   "Adj Close": "34.19",
+   "Volume": "499000"
+  },
+  {
+   "Date": "Jan 10 2020",
+   "Close": "35.763",
+   "Adj Close": "34.06",
+   "Volume": "417000"
+  },
+  {
+   "Date": "Jan 13 2020",
+   "Close": "36.139999",
+   "Adj Close": "34.42",
+   "Volume": "445000"
+  },
+  {
+   "Date": "Jan 14 2020",
+   "Close": "36.035999",
+   "Adj Close": "34.32",
+   "Volume": "368000"
+  },
+  {
+   "Date": "Jan 15 2020",
+   "Close": "36.139999",
+   "Adj Close": "34.42",
+   "Volume": "499000"
+  },
+  {
+   "Date": "Jan 16 2020",
+   "Close": "36.414001",
+   "Adj Close": "34.68",
+   "Volume": "285000"
+  },
+  {
+   "Date": "Jan 17 2020",
+   "Close": "36.525002",
+   "Adj Close": "34.78",
+   "Volume": "535000"
+  },
+  {
+   "Date": "Jan 21 2020",
+   "Close": "36.486",
+   "Adj Close": "34.75",
+   "Volume": "511000"
+  },
+  {
+   "Date": "Jan 22 2020",
+   "Close": "36.612",
+   "Adj Close": "34.87",
+   "Volume": "591000"
+  },
+  {
+   "Date": "Jan 23 2020",
+   "Close": "36.609001",
+   "Adj Close": "34.86",
+   "Volume": "358000"
+  },
+  {
+   "Date": "Jan 24 2020",
+   "Close": "36.368999",
+   "Adj Close": "34.64",
+   "Volume": "441000"
+  },
+  {
+   "Date": "Jan 27 2020",
+   "Close": "35.597",
+   "Adj Close": "33.9",
+   "Volume": "1028000"
+  },
+  {
+   "Date": "Jan 28 2020",
+   "Close": "36.078999",
+   "Adj Close": "34.36",
+   "Volume": "382000"
+  },
+  {
+   "Date": "Jan 29 2020",
+   "Close": "36.056",
+   "Adj Close": "34.34",
+   "Volume": "360000"
+  },
+  {
+   "Date": "Jan 30 2020",
+   "Close": "36.193001",
+   "Adj Close": "34.47",
+   "Volume": "371000"
+  },
+  {
+   "Date": "Jan 31 2020",
+   "Close": "35.578999",
+   "Adj Close": "33.88",
+   "Volume": "678000"
+  },
+  {
+   "Date": "Feb 03 2020",
+   "Close": "36.025002",
+   "Adj Close": "34.31",
+   "Volume": "473000"
+  },
+  {
+   "Date": "Feb 04 2020",
+   "Close": "36.877998",
+   "Adj Close": "35.12",
+   "Volume": "469000"
+  },
+  {
+   "Date": "Feb 05 2020",
+   "Close": "37.042",
+   "Adj Close": "35.28",
+   "Volume": "443000"
+  },
+  {
+   "Date": "Feb 06 2020",
+   "Close": "37.32",
+   "Adj Close": "35.54",
+   "Volume": "318000"
+  },
+  {
+   "Date": "Feb 07 2020",
+   "Close": "37.054001",
+   "Adj Close": "35.29",
+   "Volume": "312000"
+  },
+  {
+   "Date": "Feb 10 2020",
+   "Close": "37.449001",
+   "Adj Close": "35.66",
+   "Volume": "300000"
+  },
+  {
+   "Date": "Feb 11 2020",
+   "Close": "37.528999",
+   "Adj Close": "35.74",
+   "Volume": "440000"
+  },
+  {
+   "Date": "Feb 12 2020",
+   "Close": "37.939999",
+   "Adj Close": "36.13",
+   "Volume": "411000"
+  },
+  {
+   "Date": "Feb 13 2020",
+   "Close": "37.921001",
+   "Adj Close": "36.11",
+   "Volume": "385000"
+  },
+  {
+   "Date": "Feb 14 2020",
+   "Close": "37.889999",
+   "Adj Close": "36.08",
+   "Volume": "338000"
+  },
+  {
+   "Date": "Feb 18 2020",
+   "Close": "37.93",
+   "Adj Close": "36.12",
+   "Volume": "328000"
+  },
+  {
+   "Date": "Feb 19 2020",
+   "Close": "38.245998",
+   "Adj Close": "36.42",
+   "Volume": "291000"
+  },
+  {
+   "Date": "Feb 20 2020",
+   "Close": "38.014",
+   "Adj Close": "36.2",
+   "Volume": "489000"
+  },
+  {
+   "Date": "Feb 21 2020",
+   "Close": "37.251999",
+   "Adj Close": "35.48",
+   "Volume": "634000"
+  },
+  {
+   "Date": "Feb 24 2020",
+   "Close": "36.115002",
+   "Adj Close": "34.39",
+   "Volume": "1555000"
+  },
+  {
+   "Date": "Feb 25 2020",
+   "Close": "34.869999",
+   "Adj Close": "33.21",
+   "Volume": "1638000"
+  },
+  {
+   "Date": "Feb 26 2020",
+   "Close": "34.950001",
+   "Adj Close": "33.28",
+   "Volume": "975000"
+  },
+  {
+   "Date": "Feb 27 2020",
+   "Close": "33.300999",
+   "Adj Close": "31.71",
+   "Volume": "1946000"
+  },
+  {
+   "Date": "Feb 28 2020",
+   "Close": "33.400002",
+   "Adj Close": "31.81",
+   "Volume": "3002000"
+  },
+  {
+   "Date": "Mar 02 2020",
+   "Close": "34.805",
+   "Adj Close": "33.15",
+   "Volume": "1725000"
+  },
+  {
+   "Date": "Mar 03 2020",
+   "Close": "33.790001",
+   "Adj Close": "32.18",
+   "Volume": "1678000"
+  },
+  {
+   "Date": "Mar 04 2020",
+   "Close": "35.150002",
+   "Adj Close": "33.47",
+   "Volume": "670000"
+  },
+  {
+   "Date": "Mar 05 2020",
+   "Close": "34.400002",
+   "Adj Close": "32.76",
+   "Volume": "922000"
+  },
+  {
+   "Date": "Mar 06 2020",
+   "Close": "33.446999",
+   "Adj Close": "31.85",
+   "Volume": "1220000"
+  },
+  {
+   "Date": "Mar 09 2020",
+   "Close": "31.1",
+   "Adj Close": "29.62",
+   "Volume": "1900000"
+  },
+  {
+   "Date": "Mar 10 2020",
+   "Close": "32.5",
+   "Adj Close": "30.95",
+   "Volume": "1192000"
+  },
+  {
+   "Date": "Mar 11 2020",
+   "Close": "31.021999",
+   "Adj Close": "29.54",
+   "Volume": "781000"
+  },
+  {
+   "Date": "Mar 12 2020",
+   "Close": "28.025",
+   "Adj Close": "26.69",
+   "Volume": "2231000"
+  },
+  {
+   "Date": "Mar 13 2020",
+   "Close": "30.645",
+   "Adj Close": "29.18",
+   "Volume": "1111000"
+  },
+  {
+   "Date": "Mar 16 2020",
+   "Close": "27",
+   "Adj Close": "25.71",
+   "Volume": "1588000"
+  },
+  {
+   "Date": "Mar 17 2020",
+   "Close": "28.531",
+   "Adj Close": "27.17",
+   "Volume": "1315000"
+  },
+  {
+   "Date": "Mar 18 2020",
+   "Close": "27.499001",
+   "Adj Close": "26.19",
+   "Volume": "1426000"
+  },
+  {
+   "Date": "Mar 19 2020",
+   "Close": "27.728001",
+   "Adj Close": "26.41",
+   "Volume": "1710000"
+  },
+  {
+   "Date": "Mar 20 2020",
+   "Close": "26.718",
+   "Adj Close": "25.53",
+   "Volume": "1211000"
+  },
+  {
+   "Date": "Mar 23 2020",
+   "Close": "26.622999",
+   "Adj Close": "25.44",
+   "Volume": "1704000"
+  },
+  {
+   "Date": "Mar 24 2020",
+   "Close": "28.804001",
+   "Adj Close": "27.52",
+   "Volume": "1748000"
+  },
+  {
+   "Date": "Mar 25 2020",
+   "Close": "28.752001",
+   "Adj Close": "27.47",
+   "Volume": "2226000"
+  },
+  {
+   "Date": "Mar 26 2020",
+   "Close": "30.5",
+   "Adj Close": "29.14",
+   "Volume": "1430000"
+  },
+  {
+   "Date": "Mar 27 2020",
+   "Close": "29.253",
+   "Adj Close": "27.95",
+   "Volume": "1106000"
+  },
+  {
+   "Date": "Mar 30 2020",
+   "Close": "30.156",
+   "Adj Close": "28.81",
+   "Volume": "759000"
+  },
+  {
+   "Date": "Mar 31 2020",
+   "Close": "29.858999",
+   "Adj Close": "28.53",
+   "Volume": "761000"
+  },
+  {
+   "Date": "Apr 01 2020",
+   "Close": "28.572001",
+   "Adj Close": "27.3",
+   "Volume": "771000"
+  },
+  {
+   "Date": "Apr 02 2020",
+   "Close": "29.065001",
+   "Adj Close": "27.77",
+   "Volume": "391000"
+  },
+  {
+   "Date": "Apr 03 2020",
+   "Close": "28.614",
+   "Adj Close": "27.34",
+   "Volume": "368000"
+  },
+  {
+   "Date": "Apr 06 2020",
+   "Close": "30.698999",
+   "Adj Close": "29.33",
+   "Volume": "826000"
+  },
+  {
+   "Date": "Apr 07 2020",
+   "Close": "30.791",
+   "Adj Close": "29.42",
+   "Volume": "1089000"
+  },
+  {
+   "Date": "Apr 08 2020",
+   "Close": "31.52",
+   "Adj Close": "30.12",
+   "Volume": "589000"
+  },
+  {
+   "Date": "Apr 09 2020",
+   "Close": "31.785",
+   "Adj Close": "30.37",
+   "Volume": "899000"
+  },
+  {
+   "Date": "Apr 13 2020",
+   "Close": "31.972",
+   "Adj Close": "30.55",
+   "Volume": "400000"
+  },
+  {
+   "Date": "Apr 14 2020",
+   "Close": "33.068001",
+   "Adj Close": "31.59",
+   "Volume": "1264000"
+  },
+  {
+   "Date": "Apr 15 2020",
+   "Close": "32.688999",
+   "Adj Close": "31.23",
+   "Volume": "560000"
+  },
+  {
+   "Date": "Apr 16 2020",
+   "Close": "33.297001",
+   "Adj Close": "31.81",
+   "Volume": "485000"
+  },
+  {
+   "Date": "Apr 17 2020",
+   "Close": "33.599998",
+   "Adj Close": "32.1",
+   "Volume": "814000"
+  },
+  {
+   "Date": "Apr 20 2020",
+   "Close": "33.299999",
+   "Adj Close": "31.82",
+   "Volume": "729000"
+  },
+  {
+   "Date": "Apr 21 2020",
+   "Close": "32.250999",
+   "Adj Close": "30.81",
+   "Volume": "1121000"
+  },
+  {
+   "Date": "Apr 22 2020",
+   "Close": "33.049999",
+   "Adj Close": "31.58",
+   "Volume": "446000"
+  },
+  {
+   "Date": "Apr 23 2020",
+   "Close": "33.141998",
+   "Adj Close": "31.67",
+   "Volume": "669000"
+  },
+  {
+   "Date": "Apr 24 2020",
+   "Close": "33.566002",
+   "Adj Close": "32.07",
+   "Volume": "579000"
+  },
+  {
+   "Date": "Apr 27 2020",
+   "Close": "34",
+   "Adj Close": "32.49",
+   "Volume": "836000"
+  },
+  {
+   "Date": "Apr 28 2020",
+   "Close": "33.582001",
+   "Adj Close": "32.09",
+   "Volume": "687000"
+  },
+  {
+   "Date": "Apr 29 2020",
+   "Close": "34.703999",
+   "Adj Close": "33.16",
+   "Volume": "559000"
+  },
+  {
+   "Date": "Apr 30 2020",
+   "Close": "34.597",
+   "Adj Close": "33.06",
+   "Volume": "502000"
+  },
+  {
+   "Date": "May 01 2020",
+   "Close": "33.512001",
+   "Adj Close": "32.02",
+   "Volume": "749000"
+  },
+  {
+   "Date": "May 04 2020",
+   "Close": "33.833",
+   "Adj Close": "32.33",
+   "Volume": "723000"
+  },
+  {
+   "Date": "May 05 2020",
+   "Close": "34.395",
+   "Adj Close": "32.86",
+   "Volume": "554000"
+  },
+  {
+   "Date": "May 06 2020",
+   "Close": "34.419998",
+   "Adj Close": "32.89",
+   "Volume": "472000"
+  },
+  {
+   "Date": "May 07 2020",
+   "Close": "35",
+   "Adj Close": "33.44",
+   "Volume": "683000"
+  },
+  {
+   "Date": "May 08 2020",
+   "Close": "35.599998",
+   "Adj Close": "34.01",
+   "Volume": "614000"
+  },
+  {
+   "Date": "May 11 2020",
+   "Close": "35.810001",
+   "Adj Close": "34.21",
+   "Volume": "639000"
+  },
+  {
+   "Date": "May 12 2020",
+   "Close": "35.175999",
+   "Adj Close": "33.61",
+   "Volume": "640000"
+  },
+  {
+   "Date": "May 13 2020",
+   "Close": "34.450001",
+   "Adj Close": "32.92",
+   "Volume": "1080000"
+  },
+  {
+   "Date": "May 14 2020",
+   "Close": "34.720001",
+   "Adj Close": "33.17",
+   "Volume": "582000"
+  },
+  {
+   "Date": "May 15 2020",
+   "Close": "35.021",
+   "Adj Close": "33.46",
+   "Volume": "403000"
+  },
+  {
+   "Date": "May 18 2020",
+   "Close": "35.983002",
+   "Adj Close": "34.38",
+   "Volume": "654000"
+  },
+  {
+   "Date": "May 19 2020",
+   "Close": "35.75",
+   "Adj Close": "34.16",
+   "Volume": "516000"
+  },
+  {
+   "Date": "May 20 2020",
+   "Close": "36.549999",
+   "Adj Close": "34.92",
+   "Volume": "451000"
+  },
+  {
+   "Date": "May 21 2020",
+   "Close": "36.257",
+   "Adj Close": "34.64",
+   "Volume": "310000"
+  },
+  {
+   "Date": "May 22 2020",
+   "Close": "36.320999",
+   "Adj Close": "34.7",
+   "Volume": "276000"
+  },
+  {
+   "Date": "May 26 2020",
+   "Close": "36.5",
+   "Adj Close": "34.87",
+   "Volume": "719000"
+  },
+  {
+   "Date": "May 27 2020",
+   "Close": "36.701",
+   "Adj Close": "35.07",
+   "Volume": "703000"
+  },
+  {
+   "Date": "May 28 2020",
+   "Close": "36.514999",
+   "Adj Close": "34.89",
+   "Volume": "488000"
+  },
+  {
+   "Date": "May 29 2020",
+   "Close": "36.948002",
+   "Adj Close": "35.3",
+   "Volume": "317000"
+  },
+  {
+   "Date": "Jun 01 2020",
+   "Close": "37.169998",
+   "Adj Close": "35.51",
+   "Volume": "499000"
+  },
+  {
+   "Date": "Jun 02 2020",
+   "Close": "37.400002",
+   "Adj Close": "35.73",
+   "Volume": "280000"
+  },
+  {
+   "Date": "Jun 03 2020",
+   "Close": "37.709999",
+   "Adj Close": "36.03",
+   "Volume": "358000"
+  },
+  {
+   "Date": "Jun 04 2020",
+   "Close": "37.426998",
+   "Adj Close": "35.76",
+   "Volume": "558000"
+  },
+  {
+   "Date": "Jun 05 2020",
+   "Close": "38.207001",
+   "Adj Close": "36.5",
+   "Volume": "642000"
+  },
+  {
+   "Date": "Jun 08 2020",
+   "Close": "38.678001",
+   "Adj Close": "36.95",
+   "Volume": "540000"
+  },
+  {
+   "Date": "Jun 09 2020",
+   "Close": "38.84",
+   "Adj Close": "37.11",
+   "Volume": "404000"
+  },
+  {
+   "Date": "Jun 10 2020",
+   "Close": "39.049999",
+   "Adj Close": "37.31",
+   "Volume": "460000"
+  },
+  {
+   "Date": "Jun 11 2020",
+   "Close": "37.028",
+   "Adj Close": "35.38",
+   "Volume": "1353000"
+  },
+  {
+   "Date": "Jun 12 2020",
+   "Close": "37.422001",
+   "Adj Close": "35.75",
+   "Volume": "655000"
+  },
+  {
+   "Date": "Jun 15 2020",
+   "Close": "37.764",
+   "Adj Close": "36.08",
+   "Volume": "496000"
+  },
+  {
+   "Date": "Jun 16 2020",
+   "Close": "38.419998",
+   "Adj Close": "36.71",
+   "Volume": "628000"
+  },
+  {
+   "Date": "Jun 17 2020",
+   "Close": "38.585999",
+   "Adj Close": "36.87",
+   "Volume": "863000"
+  },
+  {
+   "Date": "Jun 18 2020",
+   "Close": "38.791",
+   "Adj Close": "37.06",
+   "Volume": "559000"
+  },
+  {
+   "Date": "Jun 19 2020",
+   "Close": "38.568001",
+   "Adj Close": "36.92",
+   "Volume": "991000"
+  },
+  {
+   "Date": "Jun 22 2020",
+   "Close": "39.098999",
+   "Adj Close": "37.43",
+   "Volume": "350000"
+  },
+  {
+   "Date": "Jun 23 2020",
+   "Close": "39.431",
+   "Adj Close": "37.75",
+   "Volume": "563000"
+  },
+  {
+   "Date": "Jun 24 2020",
+   "Close": "38.551998",
+   "Adj Close": "36.9",
+   "Volume": "743000"
+  },
+  {
+   "Date": "Jun 25 2020",
+   "Close": "38.894001",
+   "Adj Close": "37.23",
+   "Volume": "503000"
+  },
+  {
+   "Date": "Jun 26 2020",
+   "Close": "37.992001",
+   "Adj Close": "36.37",
+   "Volume": "571000"
+  },
+  {
+   "Date": "Jun 29 2020",
+   "Close": "38.307999",
+   "Adj Close": "36.67",
+   "Volume": "457000"
+  },
+  {
+   "Date": "Jun 30 2020",
+   "Close": "39.117001",
+   "Adj Close": "37.44",
+   "Volume": "501000"
+  },
+  {
+   "Date": "Jul 01 2020",
+   "Close": "39.57",
+   "Adj Close": "37.88",
+   "Volume": "751000"
+  },
+  {
+   "Date": "Jul 02 2020",
+   "Close": "39.66",
+   "Adj Close": "37.96",
+   "Volume": "928000"
+  },
+  {
+   "Date": "Jul 06 2020",
+   "Close": "40.529999",
+   "Adj Close": "38.8",
+   "Volume": "546000"
+  },
+  {
+   "Date": "Jul 07 2020",
+   "Close": "40.296001",
+   "Adj Close": "38.57",
+   "Volume": "551000"
+  },
+  {
+   "Date": "Jul 08 2020",
+   "Close": "40.841",
+   "Adj Close": "39.1",
+   "Volume": "361000"
+  },
+  {
+   "Date": "Jul 09 2020",
+   "Close": "41.066002",
+   "Adj Close": "39.31",
+   "Volume": "506000"
+  },
+  {
+   "Date": "Jul 10 2020",
+   "Close": "41.261002",
+   "Adj Close": "39.5",
+   "Volume": "345000"
+  },
+  {
+   "Date": "Jul 13 2020",
+   "Close": "40.521",
+   "Adj Close": "38.79",
+   "Volume": "844000"
+  },
+  {
+   "Date": "Jul 14 2020",
+   "Close": "40.745998",
+   "Adj Close": "39",
+   "Volume": "863000"
+  },
+  {
+   "Date": "Jul 15 2020",
+   "Close": "41.097",
+   "Adj Close": "39.34",
+   "Volume": "570000"
+  },
+  {
+   "Date": "Jul 16 2020",
+   "Close": "40.689999",
+   "Adj Close": "38.95",
+   "Volume": "316000"
+  },
+  {
+   "Date": "Jul 17 2020",
+   "Close": "40.813",
+   "Adj Close": "39.07",
+   "Volume": "270000"
+  },
+  {
+   "Date": "Jul 20 2020",
+   "Close": "41.862",
+   "Adj Close": "40.07",
+   "Volume": "1246000"
+  },
+  {
+   "Date": "Jul 21 2020",
+   "Close": "41.583",
+   "Adj Close": "39.81",
+   "Volume": "446000"
+  },
+  {
+   "Date": "Jul 22 2020",
+   "Close": "41.616001",
+   "Adj Close": "39.84",
+   "Volume": "281000"
+  },
+  {
+   "Date": "Jul 23 2020",
+   "Close": "40.694",
+   "Adj Close": "38.95",
+   "Volume": "686000"
+  },
+  {
+   "Date": "Jul 24 2020",
+   "Close": "40.236",
+   "Adj Close": "38.52",
+   "Volume": "728000"
+  },
+  {
+   "Date": "Jul 27 2020",
+   "Close": "40.974998",
+   "Adj Close": "39.22",
+   "Volume": "421000"
+  },
+  {
+   "Date": "Jul 28 2020",
+   "Close": "40.587002",
+   "Adj Close": "38.85",
+   "Volume": "293000"
+  },
+  {
+   "Date": "Jul 29 2020",
+   "Close": "41.099998",
+   "Adj Close": "39.34",
+   "Volume": "275000"
+  },
+  {
+   "Date": "Jul 30 2020",
+   "Close": "41.194",
+   "Adj Close": "39.43",
+   "Volume": "378000"
+  },
+  {
+   "Date": "Jul 31 2020",
+   "Close": "41.713001",
+   "Adj Close": "39.93",
+   "Volume": "329000"
+  },
+  {
+   "Date": "Aug 03 2020",
+   "Close": "42.476002",
+   "Adj Close": "40.66",
+   "Volume": "420000"
+  },
+  {
+   "Date": "Aug 04 2020",
+   "Close": "42.493",
+   "Adj Close": "40.68",
+   "Volume": "268000"
+  },
+  {
+   "Date": "Aug 05 2020",
+   "Close": "42.841999",
+   "Adj Close": "41.01",
+   "Volume": "341000"
+  },
+  {
+   "Date": "Aug 06 2020",
+   "Close": "43.153999",
+   "Adj Close": "41.31",
+   "Volume": "360000"
+  },
+  {
+   "Date": "Aug 07 2020",
+   "Close": "42.887001",
+   "Adj Close": "41.05",
+   "Volume": "397000"
+  },
+  {
+   "Date": "Aug 10 2020",
+   "Close": "42.785999",
+   "Adj Close": "40.96",
+   "Volume": "306000"
+  },
+  {
+   "Date": "Aug 11 2020",
+   "Close": "42.098999",
+   "Adj Close": "40.3",
+   "Volume": "583000"
+  },
+  {
+   "Date": "Aug 12 2020",
+   "Close": "42.799",
+   "Adj Close": "40.97",
+   "Volume": "323000"
+  },
+  {
+   "Date": "Aug 13 2020",
+   "Close": "43.255001",
+   "Adj Close": "41.41",
+   "Volume": "381000"
+  },
+  {
+   "Date": "Aug 14 2020",
+   "Close": "42.98",
+   "Adj Close": "41.14",
+   "Volume": "294000"
+  },
+  {
+   "Date": "Aug 17 2020",
+   "Close": "43.404999",
+   "Adj Close": "41.55",
+   "Volume": "388000"
+  },
+  {
+   "Date": "Aug 18 2020",
+   "Close": "43.669998",
+   "Adj Close": "41.8",
+   "Volume": "658000"
+  },
+  {
+   "Date": "Aug 19 2020",
+   "Close": "43.431999",
+   "Adj Close": "41.58",
+   "Volume": "625000"
+  },
+  {
+   "Date": "Aug 20 2020",
+   "Close": "43.987999",
+   "Adj Close": "42.11",
+   "Volume": "198000"
+  },
+  {
+   "Date": "Aug 21 2020",
+   "Close": "44.241001",
+   "Adj Close": "42.35",
+   "Volume": "623000"
+  },
+  {
+   "Date": "Aug 24 2020",
+   "Close": "44.501999",
+   "Adj Close": "42.6",
+   "Volume": "371000"
+  },
+  {
+   "Date": "Aug 25 2020",
+   "Close": "44.797001",
+   "Adj Close": "42.88",
+   "Volume": "337000"
+  },
+  {
+   "Date": "Aug 26 2020",
+   "Close": "45.5",
+   "Adj Close": "43.55",
+   "Volume": "504000"
+  },
+  {
+   "Date": "Aug 27 2020",
+   "Close": "45.391998",
+   "Adj Close": "43.45",
+   "Volume": "369000"
+  },
+  {
+   "Date": "Aug 28 2020",
+   "Close": "45.688999",
+   "Adj Close": "43.74",
+   "Volume": "626000"
+  },
+  {
+   "Date": "Aug 31 2020",
+   "Close": "45.977001",
+   "Adj Close": "44.01",
+   "Volume": "599000"
+  },
+  {
+   "Date": "Sep 01 2020",
+   "Close": "46.654999",
+   "Adj Close": "44.66",
+   "Volume": "419000"
+  },
+  {
+   "Date": "Sep 02 2020",
+   "Close": "47.014",
+   "Adj Close": "45",
+   "Volume": "431000"
+  },
+  {
+   "Date": "Sep 03 2020",
+   "Close": "44.632999",
+   "Adj Close": "42.72",
+   "Volume": "1876000"
+  },
+  {
+   "Date": "Sep 04 2020",
+   "Close": "44.125",
+   "Adj Close": "42.24",
+   "Volume": "2290000"
+  },
+  {
+   "Date": "Sep 08 2020",
+   "Close": "42.316002",
+   "Adj Close": "40.51",
+   "Volume": "1060000"
+  },
+  {
+   "Date": "Sep 09 2020",
+   "Close": "43.435001",
+   "Adj Close": "41.58",
+   "Volume": "819000"
+  },
+  {
+   "Date": "Sep 10 2020",
+   "Close": "42.637001",
+   "Adj Close": "40.81",
+   "Volume": "560000"
+  },
+  {
+   "Date": "Sep 11 2020",
+   "Close": "42.213001",
+   "Adj Close": "40.41",
+   "Volume": "481000"
+  },
+  {
+   "Date": "Sep 14 2020",
+   "Close": "43.007999",
+   "Adj Close": "41.17",
+   "Volume": "607000"
+  },
+  {
+   "Date": "Sep 15 2020",
+   "Close": "43.632",
+   "Adj Close": "41.77",
+   "Volume": "368000"
+  },
+  {
+   "Date": "Sep 16 2020",
+   "Close": "43.098999",
+   "Adj Close": "41.26",
+   "Volume": "323000"
+  },
+  {
+   "Date": "Sep 17 2020",
+   "Close": "42.514",
+   "Adj Close": "40.7",
+   "Volume": "394000"
+  },
+  {
+   "Date": "Sep 18 2020",
+   "Close": "41.862",
+   "Adj Close": "40.16",
+   "Volume": "388000"
+  },
+  {
+   "Date": "Sep 21 2020",
+   "Close": "41.787998",
+   "Adj Close": "40.09",
+   "Volume": "1089000"
+  },
+  {
+   "Date": "Sep 22 2020",
+   "Close": "42.639999",
+   "Adj Close": "40.9",
+   "Volume": "325000"
+  },
+  {
+   "Date": "Sep 23 2020",
+   "Close": "41.299999",
+   "Adj Close": "39.62",
+   "Volume": "273000"
+  },
+  {
+   "Date": "Sep 24 2020",
+   "Close": "41.542999",
+   "Adj Close": "39.85",
+   "Volume": "308000"
+  },
+  {
+   "Date": "Sep 25 2020",
+   "Close": "42.462002",
+   "Adj Close": "40.73",
+   "Volume": "226000"
+  },
+  {
+   "Date": "Sep 28 2020",
+   "Close": "43.287998",
+   "Adj Close": "41.53",
+   "Volume": "462000"
+  },
+  {
+   "Date": "Sep 29 2020",
+   "Close": "43.081001",
+   "Adj Close": "41.33",
+   "Volume": "145000"
+  },
+  {
+   "Date": "Sep 30 2020",
+   "Close": "43.400002",
+   "Adj Close": "41.63",
+   "Volume": "266000"
+  },
+  {
+   "Date": "Oct 01 2020",
+   "Close": "43.950001",
+   "Adj Close": "42.16",
+   "Volume": "387000"
+  },
+  {
+   "Date": "Oct 02 2020",
+   "Close": "43.028",
+   "Adj Close": "41.28",
+   "Volume": "596000"
+  },
+  {
+   "Date": "Oct 05 2020",
+   "Close": "43.980999",
+   "Adj Close": "42.19",
+   "Volume": "279000"
+  },
+  {
+   "Date": "Oct 06 2020",
+   "Close": "43.424999",
+   "Adj Close": "41.66",
+   "Volume": "282000"
+  },
+  {
+   "Date": "Oct 07 2020",
+   "Close": "44.244999",
+   "Adj Close": "42.44",
+   "Volume": "239000"
+  },
+  {
+   "Date": "Oct 08 2020",
+   "Close": "44.389",
+   "Adj Close": "42.58",
+   "Volume": "221000"
+  },
+  {
+   "Date": "Oct 09 2020",
+   "Close": "44.984001",
+   "Adj Close": "43.15",
+   "Volume": "223000"
+  },
+  {
+   "Date": "Oct 12 2020",
+   "Close": "46.147999",
+   "Adj Close": "44.27",
+   "Volume": "470000"
+  },
+  {
+   "Date": "Oct 13 2020",
+   "Close": "46.198002",
+   "Adj Close": "44.32",
+   "Volume": "219000"
+  },
+  {
+   "Date": "Oct 14 2020",
+   "Close": "45.695999",
+   "Adj Close": "43.84",
+   "Volume": "265000"
+  },
+  {
+   "Date": "Oct 15 2020",
+   "Close": "45.477001",
+   "Adj Close": "43.63",
+   "Volume": "321000"
+  },
+  {
+   "Date": "Oct 16 2020",
+   "Close": "45.324001",
+   "Adj Close": "43.48",
+   "Volume": "226000"
+  },
+  {
+   "Date": "Oct 19 2020",
+   "Close": "44.549",
+   "Adj Close": "42.74",
+   "Volume": "451000"
+  },
+  {
+   "Date": "Oct 20 2020",
+   "Close": "44.743999",
+   "Adj Close": "42.92",
+   "Volume": "188000"
+  },
+  {
+   "Date": "Oct 21 2020",
+   "Close": "44.623001",
+   "Adj Close": "42.81",
+   "Volume": "151000"
+  },
+  {
+   "Date": "Oct 22 2020",
+   "Close": "44.792",
+   "Adj Close": "42.97",
+   "Volume": "208000"
+  },
+  {
+   "Date": "Oct 23 2020",
+   "Close": "44.868999",
+   "Adj Close": "43.04",
+   "Volume": "192000"
+  },
+  {
+   "Date": "Oct 26 2020",
+   "Close": "44.147999",
+   "Adj Close": "42.35",
+   "Volume": "457000"
+  },
+  {
+   "Date": "Oct 27 2020",
+   "Close": "44.401001",
+   "Adj Close": "42.59",
+   "Volume": "170000"
+  },
+  {
+   "Date": "Oct 28 2020",
+   "Close": "42.810001",
+   "Adj Close": "41.07",
+   "Volume": "712000"
+  },
+  {
+   "Date": "Oct 29 2020",
+   "Close": "43.441002",
+   "Adj Close": "41.67",
+   "Volume": "431000"
+  },
+  {
+   "Date": "Oct 30 2020",
+   "Close": "42.41",
+   "Adj Close": "40.68",
+   "Volume": "665000"
+  },
+  {
+   "Date": "Nov 02 2020",
+   "Close": "42.473",
+   "Adj Close": "40.74",
+   "Volume": "419000"
+  },
+  {
+   "Date": "Nov 03 2020",
+   "Close": "43.525002",
+   "Adj Close": "41.75",
+   "Volume": "369000"
+  },
+  {
+   "Date": "Nov 04 2020",
+   "Close": "45.165001",
+   "Adj Close": "43.33",
+   "Volume": "557000"
+  },
+  {
+   "Date": "Nov 05 2020",
+   "Close": "46.292",
+   "Adj Close": "44.41",
+   "Volume": "642000"
+  },
+  {
+   "Date": "Nov 06 2020",
+   "Close": "46.412998",
+   "Adj Close": "44.52",
+   "Volume": "551000"
+  },
+  {
+   "Date": "Nov 09 2020",
+   "Close": "45.688999",
+   "Adj Close": "43.83",
+   "Volume": "1256000"
+  },
+  {
+   "Date": "Nov 10 2020",
+   "Close": "44.922001",
+   "Adj Close": "43.09",
+   "Volume": "375000"
+  },
+  {
+   "Date": "Nov 11 2020",
+   "Close": "45.812",
+   "Adj Close": "43.95",
+   "Volume": "313000"
+  },
+  {
+   "Date": "Nov 12 2020",
+   "Close": "45.620998",
+   "Adj Close": "43.76",
+   "Volume": "292000"
+  },
+  {
+   "Date": "Nov 13 2020",
+   "Close": "45.973",
+   "Adj Close": "44.1",
+   "Volume": "261000"
+  },
+  {
+   "Date": "Nov 16 2020",
+   "Close": "46.428001",
+   "Adj Close": "44.54",
+   "Volume": "366000"
+  },
+  {
+   "Date": "Nov 17 2020",
+   "Close": "46.374001",
+   "Adj Close": "44.49",
+   "Volume": "215000"
+  },
+  {
+   "Date": "Nov 18 2020",
+   "Close": "46",
+   "Adj Close": "44.13",
+   "Volume": "231000"
+  },
+  {
+   "Date": "Nov 19 2020",
+   "Close": "46.304001",
+   "Adj Close": "44.42",
+   "Volume": "474000"
+  },
+  {
+   "Date": "Nov 20 2020",
+   "Close": "46.230999",
+   "Adj Close": "44.35",
+   "Volume": "142000"
+  },
+  {
+   "Date": "Nov 23 2020",
+   "Close": "46.191002",
+   "Adj Close": "44.31",
+   "Volume": "614000"
+  },
+  {
+   "Date": "Nov 24 2020",
+   "Close": "46.740002",
+   "Adj Close": "44.84",
+   "Volume": "274000"
+  },
+  {
+   "Date": "Nov 25 2020",
+   "Close": "47.076",
+   "Adj Close": "45.16",
+   "Volume": "252000"
+  },
+  {
+   "Date": "Nov 27 2020",
+   "Close": "47.493999",
+   "Adj Close": "45.56",
+   "Volume": "195000"
+  },
+  {
+   "Date": "Nov 30 2020",
+   "Close": "47.396",
+   "Adj Close": "45.47",
+   "Volume": "300000"
+  },
+  {
+   "Date": "Dec 01 2020",
+   "Close": "48.134998",
+   "Adj Close": "46.18",
+   "Volume": "305000"
+  },
+  {
+   "Date": "Dec 02 2020",
+   "Close": "48.103001",
+   "Adj Close": "46.15",
+   "Volume": "322000"
+  },
+  {
+   "Date": "Dec 03 2020",
+   "Close": "48.118999",
+   "Adj Close": "46.16",
+   "Volume": "203000"
+  },
+  {
+   "Date": "Dec 04 2020",
+   "Close": "48.473",
+   "Adj Close": "46.5",
+   "Volume": "271000"
+  },
+  {
+   "Date": "Dec 07 2020",
+   "Close": "48.646",
+   "Adj Close": "46.67",
+   "Volume": "463000"
+  },
+  {
+   "Date": "Dec 08 2020",
+   "Close": "49.035",
+   "Adj Close": "47.04",
+   "Volume": "219000"
+  },
+  {
+   "Date": "Dec 09 2020",
+   "Close": "48.054001",
+   "Adj Close": "46.1",
+   "Volume": "510000"
+  },
+  {
+   "Date": "Dec 10 2020",
+   "Close": "48.398998",
+   "Adj Close": "46.43",
+   "Volume": "243000"
+  },
+  {
+   "Date": "Dec 11 2020",
+   "Close": "48.188",
+   "Adj Close": "46.23",
+   "Volume": "184000"
+  },
+  {
+   "Date": "Dec 14 2020",
+   "Close": "48.422001",
+   "Adj Close": "46.45",
+   "Volume": "974000"
+  },
+  {
+   "Date": "Dec 15 2020",
+   "Close": "49",
+   "Adj Close": "47.01",
+   "Volume": "225000"
+  },
+  {
+   "Date": "Dec 16 2020",
+   "Close": "49.341",
+   "Adj Close": "47.33",
+   "Volume": "345000"
+  },
+  {
+   "Date": "Dec 17 2020",
+   "Close": "49.595001",
+   "Adj Close": "47.58",
+   "Volume": "232000"
+  },
+  {
+   "Date": "Dec 18 2020",
+   "Close": "49.481998",
+   "Adj Close": "47.57",
+   "Volume": "254000"
+  },
+  {
+   "Date": "Dec 21 2020",
+   "Close": "49.5",
+   "Adj Close": "47.59",
+   "Volume": "383000"
+  },
+  {
+   "Date": "Dec 22 2020",
+   "Close": "49.839001",
+   "Adj Close": "47.91",
+   "Volume": "298000"
+  },
+  {
+   "Date": "Dec 23 2020",
+   "Close": "49.705002",
+   "Adj Close": "47.78",
+   "Volume": "229000"
+  },
+  {
+   "Date": "Dec 24 2020",
+   "Close": "49.807999",
+   "Adj Close": "47.88",
+   "Volume": "193000"
+  },
+  {
+   "Date": "Dec 28 2020",
+   "Close": "50.193001",
+   "Adj Close": "48.25",
+   "Volume": "332000"
+  },
+  {
+   "Date": "Dec 29 2020",
+   "Close": "49.901001",
+   "Adj Close": "47.97",
+   "Volume": "287000"
+  },
+  {
+   "Date": "Dec 30 2020",
+   "Close": "50.082001",
+   "Adj Close": "48.14",
+   "Volume": "255000"
+  },
+  {
+   "Date": "Dec 31 2020",
+   "Close": "50.165001",
+   "Adj Close": "48.22",
+   "Volume": "248000"
+  },
+  {
+   "Date": "Jan 04 2021",
+   "Close": "49.400002",
+   "Adj Close": "47.49",
+   "Volume": "1323000"
+  },
+  {
+   "Date": "Jan 05 2021",
+   "Close": "49.807999",
+   "Adj Close": "47.88",
+   "Volume": "339000"
+  },
+  {
+   "Date": "Jan 06 2021",
+   "Close": "49.472",
+   "Adj Close": "47.56",
+   "Volume": "580000"
+  },
+  {
+   "Date": "Jan 07 2021",
+   "Close": "50.693001",
+   "Adj Close": "48.73",
+   "Volume": "455000"
+  },
+  {
+   "Date": "Jan 08 2021",
+   "Close": "51.220001",
+   "Adj Close": "49.24",
+   "Volume": "394000"
+  },
+  {
+   "Date": "Jan 11 2021",
+   "Close": "50.599998",
+   "Adj Close": "48.64",
+   "Volume": "325000"
+  },
+  {
+   "Date": "Jan 12 2021",
+   "Close": "50.799",
+   "Adj Close": "48.83",
+   "Volume": "294000"
+  },
+  {
+   "Date": "Jan 13 2021",
+   "Close": "51.055",
+   "Adj Close": "49.08",
+   "Volume": "251000"
+  },
+  {
+   "Date": "Jan 14 2021",
+   "Close": "51.012001",
+   "Adj Close": "49.04",
+   "Volume": "239000"
+  },
+  {
+   "Date": "Jan 15 2021",
+   "Close": "50.48",
+   "Adj Close": "48.53",
+   "Volume": "270000"
+  },
+  {
+   "Date": "Jan 19 2021",
+   "Close": "51.287998",
+   "Adj Close": "49.3",
+   "Volume": "385000"
+  },
+  {
+   "Date": "Jan 20 2021",
+   "Close": "52.229",
+   "Adj Close": "50.21",
+   "Volume": "362000"
+  },
+  {
+   "Date": "Jan 21 2021",
+   "Close": "52.5",
+   "Adj Close": "50.47",
+   "Volume": "397000"
+  },
+  {
+   "Date": "Jan 22 2021",
+   "Close": "52.650002",
+   "Adj Close": "50.61",
+   "Volume": "245000"
+  },
+  {
+   "Date": "Jan 25 2021",
+   "Close": "52.979",
+   "Adj Close": "50.93",
+   "Volume": "655000"
+  },
+  {
+   "Date": "Jan 26 2021",
+   "Close": "52.882",
+   "Adj Close": "50.84",
+   "Volume": "883000"
+  },
+  {
+   "Date": "Jan 27 2021",
+   "Close": "51.568001",
+   "Adj Close": "49.57",
+   "Volume": "1129000"
+  },
+  {
+   "Date": "Jan 28 2021",
+   "Close": "51.659",
+   "Adj Close": "49.66",
+   "Volume": "484000"
+  },
+  {
+   "Date": "Jan 29 2021",
+   "Close": "50.599998",
+   "Adj Close": "48.64",
+   "Volume": "797000"
+  },
+  {
+   "Date": "Feb 01 2021",
+   "Close": "51.952999",
+   "Adj Close": "49.94",
+   "Volume": "353000"
+  },
+  {
+   "Date": "Feb 02 2021",
+   "Close": "52.852001",
+   "Adj Close": "50.81",
+   "Volume": "403000"
+  },
+  {
+   "Date": "Feb 03 2021",
+   "Close": "52.799999",
+   "Adj Close": "50.76",
+   "Volume": "384000"
+  },
+  {
+   "Date": "Feb 04 2021",
+   "Close": "53.384998",
+   "Adj Close": "51.32",
+   "Volume": "267000"
+  },
+  {
+   "Date": "Feb 05 2021",
+   "Close": "53.792999",
+   "Adj Close": "51.71",
+   "Volume": "430000"
+  },
+  {
+   "Date": "Feb 08 2021",
+   "Close": "54.254002",
+   "Adj Close": "52.16",
+   "Volume": "509000"
+  },
+  {
+   "Date": "Feb 09 2021",
+   "Close": "54.354",
+   "Adj Close": "52.25",
+   "Volume": "288000"
+  },
+  {
+   "Date": "Feb 10 2021",
+   "Close": "54.118",
+   "Adj Close": "52.02",
+   "Volume": "489000"
+  },
+  {
+   "Date": "Feb 11 2021",
+   "Close": "54.358002",
+   "Adj Close": "52.26",
+   "Volume": "314000"
+  },
+  {
+   "Date": "Feb 12 2021",
+   "Close": "54.582001",
+   "Adj Close": "52.47",
+   "Volume": "249000"
+  },
+  {
+   "Date": "Feb 16 2021",
+   "Close": "54.480999",
+   "Adj Close": "52.37",
+   "Volume": "331000"
+  },
+  {
+   "Date": "Feb 17 2021",
+   "Close": "54.117001",
+   "Adj Close": "52.02",
+   "Volume": "402000"
+  },
+  {
+   "Date": "Feb 18 2021",
+   "Close": "53.634998",
+   "Adj Close": "51.56",
+   "Volume": "249000"
+  },
+  {
+   "Date": "Feb 19 2021",
+   "Close": "53.792",
+   "Adj Close": "51.71",
+   "Volume": "254000"
+  },
+  {
+   "Date": "Feb 22 2021",
+   "Close": "52.52",
+   "Adj Close": "50.49",
+   "Volume": "697000"
+  },
+  {
+   "Date": "Feb 23 2021",
+   "Close": "52.159",
+   "Adj Close": "50.14",
+   "Volume": "802000"
+  },
+  {
+   "Date": "Feb 24 2021",
+   "Close": "52.715",
+   "Adj Close": "50.68",
+   "Volume": "328000"
+  },
+  {
+   "Date": "Feb 25 2021",
+   "Close": "50.980999",
+   "Adj Close": "49.01",
+   "Volume": "773000"
+  },
+  {
+   "Date": "Feb 26 2021",
+   "Close": "51.210999",
+   "Adj Close": "49.23",
+   "Volume": "422000"
+  },
+  {
+   "Date": "Mar 01 2021",
+   "Close": "52.731998",
+   "Adj Close": "50.69",
+   "Volume": "1192000"
+  },
+  {
+   "Date": "Mar 02 2021",
+   "Close": "51.799999",
+   "Adj Close": "49.8",
+   "Volume": "249000"
+  },
+  {
+   "Date": "Mar 03 2021",
+   "Close": "50.553001",
+   "Adj Close": "48.6",
+   "Volume": "577000"
+  },
+  {
+   "Date": "Mar 04 2021",
+   "Close": "49.342999",
+   "Adj Close": "47.43",
+   "Volume": "1558000"
+  },
+  {
+   "Date": "Mar 05 2021",
+   "Close": "50.139999",
+   "Adj Close": "48.2",
+   "Volume": "672000"
+  },
+  {
+   "Date": "Mar 08 2021",
+   "Close": "48.967999",
+   "Adj Close": "47.07",
+   "Volume": "711000"
+  },
+  {
+   "Date": "Mar 09 2021",
+   "Close": "50.714001",
+   "Adj Close": "48.75",
+   "Volume": "608000"
+  },
+  {
+   "Date": "Mar 10 2021",
+   "Close": "50.743",
+   "Adj Close": "48.78",
+   "Volume": "413000"
+  },
+  {
+   "Date": "Mar 11 2021",
+   "Close": "52.007999",
+   "Adj Close": "50",
+   "Volume": "621000"
+  },
+  {
+   "Date": "Mar 12 2021",
+   "Close": "51.623001",
+   "Adj Close": "49.63",
+   "Volume": "369000"
+  },
+  {
+   "Date": "Mar 15 2021",
+   "Close": "52.120998",
+   "Adj Close": "50.1",
+   "Volume": "457000"
+  },
+  {
+   "Date": "Mar 16 2021",
+   "Close": "52.303001",
+   "Adj Close": "50.28",
+   "Volume": "570000"
+  },
+  {
+   "Date": "Mar 17 2021",
+   "Close": "52.41",
+   "Adj Close": "50.38",
+   "Volume": "240000"
+  },
+  {
+   "Date": "Mar 18 2021",
+   "Close": "50.936001",
+   "Adj Close": "48.97",
+   "Volume": "1043000"
+  },
+  {
+   "Date": "Mar 19 2021",
+   "Close": "51.092999",
+   "Adj Close": "49.18",
+   "Volume": "241000"
+  },
+  {
+   "Date": "Mar 22 2021",
+   "Close": "51.786999",
+   "Adj Close": "49.84",
+   "Volume": "265000"
+  },
+  {
+   "Date": "Mar 23 2021",
+   "Close": "51.233002",
+   "Adj Close": "49.31",
+   "Volume": "180000"
+  },
+  {
+   "Date": "Mar 24 2021",
+   "Close": "50.328999",
+   "Adj Close": "48.44",
+   "Volume": "284000"
+  },
+  {
+   "Date": "Mar 25 2021",
+   "Close": "50.286999",
+   "Adj Close": "48.4",
+   "Volume": "331000"
+  },
+  {
+   "Date": "Mar 26 2021",
+   "Close": "50.981998",
+   "Adj Close": "49.07",
+   "Volume": "196000"
+  },
+  {
+   "Date": "Mar 29 2021",
+   "Close": "50.619999",
+   "Adj Close": "48.72",
+   "Volume": "316000"
+  },
+  {
+   "Date": "Mar 30 2021",
+   "Close": "50.564999",
+   "Adj Close": "48.67",
+   "Volume": "186000"
+  },
+  {
+   "Date": "Mar 31 2021",
+   "Close": "51.355",
+   "Adj Close": "49.43",
+   "Volume": "228000"
+  },
+  {
+   "Date": "Apr 01 2021",
+   "Close": "52.289001",
+   "Adj Close": "50.33",
+   "Volume": "302000"
+  },
+  {
+   "Date": "Apr 05 2021",
+   "Close": "53.201",
+   "Adj Close": "51.21",
+   "Volume": "535000"
+  },
+  {
+   "Date": "Apr 06 2021",
+   "Close": "53.115002",
+   "Adj Close": "51.12",
+   "Volume": "371000"
+  },
+  {
+   "Date": "Apr 07 2021",
+   "Close": "53.138",
+   "Adj Close": "51.14",
+   "Volume": "570000"
+  },
+  {
+   "Date": "Apr 08 2021",
+   "Close": "53.720001",
+   "Adj Close": "51.71",
+   "Volume": "500200"
+  },
+  {
+   "Date": "Apr 09 2021",
+   "Close": "53.970001",
+   "Adj Close": "51.95",
+   "Volume": "266700"
+  },
+  {
+   "Date": "Apr 12 2021",
+   "Close": "53.830002",
+   "Adj Close": "51.81",
+   "Volume": "239800"
+  },
+  {
+   "Date": "Apr 13 2021",
+   "Close": "54.369999",
+   "Adj Close": "52.33",
+   "Volume": "344600"
+  },
+  {
+   "Date": "Apr 14 2021",
+   "Close": "53.810001",
+   "Adj Close": "51.79",
+   "Volume": "344800"
+  },
+  {
+   "Date": "Apr 15 2021",
+   "Close": "54.52",
+   "Adj Close": "52.48",
+   "Volume": "434800"
+  },
+  {
+   "Date": "Apr 16 2021",
+   "Close": "54.630001",
+   "Adj Close": "52.58",
+   "Volume": "253400"
+  },
+  {
+   "Date": "Apr 19 2021",
+   "Close": "54.16",
+   "Adj Close": "52.13",
+   "Volume": "366600"
+  },
+  {
+   "Date": "Apr 20 2021",
+   "Close": "53.66",
+   "Adj Close": "51.65",
+   "Volume": "310300"
+  },
+  {
+   "Date": "Apr 21 2021",
+   "Close": "54.200001",
+   "Adj Close": "52.17",
+   "Volume": "220400"
+  },
+  {
+   "Date": "Apr 22 2021",
+   "Close": "53.700001",
+   "Adj Close": "51.69",
+   "Volume": "223000"
+  },
+  {
+   "Date": "Apr 23 2021",
+   "Close": "54.490002",
+   "Adj Close": "52.45",
+   "Volume": "378400"
+  },
+  {
+   "Date": "Apr 26 2021",
+   "Close": "54.880001",
+   "Adj Close": "52.82",
+   "Volume": "231900"
+  },
+  {
+   "Date": "Apr 27 2021",
+   "Close": "54.810001",
+   "Adj Close": "52.75",
+   "Volume": "270000"
+  },
+  {
+   "Date": "Apr 28 2021",
+   "Close": "54.610001",
+   "Adj Close": "52.56",
+   "Volume": "228600"
+  },
+  {
+   "Date": "Apr 29 2021",
+   "Close": "54.75",
+   "Adj Close": "52.7",
+   "Volume": "263700"
+  },
+  {
+   "Date": "Apr 30 2021",
+   "Close": "54.349998",
+   "Adj Close": "52.31",
+   "Volume": "200200"
+  },
+  {
+   "Date": "May 03 2021",
+   "Close": "53.990002",
+   "Adj Close": "51.96",
+   "Volume": "337000"
+  },
+  {
+   "Date": "May 04 2021",
+   "Close": "52.98",
+   "Adj Close": "50.99",
+   "Volume": "601600"
+  },
+  {
+   "Date": "May 05 2021",
+   "Close": "52.720001",
+   "Adj Close": "50.74",
+   "Volume": "302700"
+  },
+  {
+   "Date": "May 06 2021",
+   "Close": "52.869999",
+   "Adj Close": "50.89",
+   "Volume": "200700"
+  },
+  {
+   "Date": "May 07 2021",
+   "Close": "53.369999",
+   "Adj Close": "51.37",
+   "Volume": "196500"
+  },
+  {
+   "Date": "May 10 2021",
+   "Close": "52.139999",
+   "Adj Close": "50.18",
+   "Volume": "479400"
+  },
+  {
+   "Date": "May 11 2021",
+   "Close": "52",
+   "Adj Close": "50.05",
+   "Volume": "514800"
+  },
+  {
+   "Date": "May 12 2021",
+   "Close": "50.599998",
+   "Adj Close": "48.7",
+   "Volume": "485100"
+  },
+  {
+   "Date": "May 13 2021",
+   "Close": "51.040001",
+   "Adj Close": "49.13",
+   "Volume": "268000"
+  },
+  {
+   "Date": "May 14 2021",
+   "Close": "52.220001",
+   "Adj Close": "50.26",
+   "Volume": "249400"
+  },
+  {
+   "Date": "May 17 2021",
+   "Close": "51.959999",
+   "Adj Close": "50.01",
+   "Volume": "240900"
+  },
+  {
+   "Date": "May 18 2021",
+   "Close": "51.830002",
+   "Adj Close": "49.89",
+   "Volume": "144300"
+  },
+  {
+   "Date": "May 19 2021",
+   "Close": "51.599998",
+   "Adj Close": "49.66",
+   "Volume": "186800"
+  },
+  {
+   "Date": "May 20 2021",
+   "Close": "52.599998",
+   "Adj Close": "50.63",
+   "Volume": "221800"
+  },
+  {
+   "Date": "May 21 2021",
+   "Close": "52.32",
+   "Adj Close": "50.36",
+   "Volume": "148700"
+  },
+  {
+   "Date": "May 24 2021",
+   "Close": "53.119999",
+   "Adj Close": "51.13",
+   "Volume": "467500"
+  },
+  {
+   "Date": "May 25 2021",
+   "Close": "53",
+   "Adj Close": "51.01",
+   "Volume": "230300"
+  },
+  {
+   "Date": "May 26 2021",
+   "Close": "53.369999",
+   "Adj Close": "51.37",
+   "Volume": "179000"
+  },
+  {
+   "Date": "May 27 2021",
+   "Close": "53.439999",
+   "Adj Close": "51.44",
+   "Volume": "116000"
+  },
+  {
+   "Date": "May 28 2021",
+   "Close": "53.5",
+   "Adj Close": "51.49",
+   "Volume": "134200"
+  },
+  {
+   "Date": "Jun 01 2021",
+   "Close": "53.419998",
+   "Adj Close": "51.42",
+   "Volume": "274100"
+  },
+  {
+   "Date": "Jun 02 2021",
+   "Close": "53.41",
+   "Adj Close": "51.41",
+   "Volume": "133000"
+  },
+  {
+   "Date": "Jun 03 2021",
+   "Close": "52.950001",
+   "Adj Close": "50.96",
+   "Volume": "282100"
+  },
+  {
+   "Date": "Jun 04 2021",
+   "Close": "53.619999",
+   "Adj Close": "51.61",
+   "Volume": "437900"
+  },
+  {
+   "Date": "Jun 07 2021",
+   "Close": "53.91",
+   "Adj Close": "51.89",
+   "Volume": "175100"
+  },
+  {
+   "Date": "Jun 08 2021",
+   "Close": "54.16",
+   "Adj Close": "52.13",
+   "Volume": "205800"
+  },
+  {
+   "Date": "Jun 09 2021",
+   "Close": "54.110001",
+   "Adj Close": "52.08",
+   "Volume": "197600"
+  },
+  {
+   "Date": "Jun 10 2021",
+   "Close": "54.48",
+   "Adj Close": "52.44",
+   "Volume": "179700"
+  },
+  {
+   "Date": "Jun 11 2021",
+   "Close": "54.610001",
+   "Adj Close": "52.56",
+   "Volume": "347200"
+  },
+  {
+   "Date": "Jun 14 2021",
+   "Close": "55.049999",
+   "Adj Close": "52.99",
+   "Volume": "379300"
+  },
+  {
+   "Date": "Jun 15 2021",
+   "Close": "54.75",
+   "Adj Close": "52.7",
+   "Volume": "286900"
+  },
+  {
+   "Date": "Jun 16 2021",
+   "Close": "54.599998",
+   "Adj Close": "52.55",
+   "Volume": "185000"
+  },
+  {
+   "Date": "Jun 17 2021",
+   "Close": "55.09",
+   "Adj Close": "53.02",
+   "Volume": "212700"
+  },
+  {
+   "Date": "Jun 18 2021",
+   "Close": "54.529999",
+   "Adj Close": "52.55",
+   "Volume": "212600"
+  },
+  {
+   "Date": "Jun 21 2021",
+   "Close": "54.950001",
+   "Adj Close": "52.96",
+   "Volume": "217700"
+  },
+  {
+   "Date": "Jun 22 2021",
+   "Close": "55.400002",
+   "Adj Close": "53.39",
+   "Volume": "268700"
+  },
+  {
+   "Date": "Jun 23 2021",
+   "Close": "55.459999",
+   "Adj Close": "53.45",
+   "Volume": "179100"
+  },
+  {
+   "Date": "Jun 24 2021",
+   "Close": "55.830002",
+   "Adj Close": "53.81",
+   "Volume": "250600"
+  },
+  {
+   "Date": "Jun 25 2021",
+   "Close": "55.880001",
+   "Adj Close": "53.85",
+   "Volume": "170200"
+  },
+  {
+   "Date": "Jun 28 2021",
+   "Close": "56.32",
+   "Adj Close": "54.28",
+   "Volume": "447300"
+  },
+  {
+   "Date": "Jun 29 2021",
+   "Close": "56.470001",
+   "Adj Close": "54.42",
+   "Volume": "192500"
+  },
+  {
+   "Date": "Jun 30 2021",
+   "Close": "56.349998",
+   "Adj Close": "54.31",
+   "Volume": "174600"
+  },
+  {
+   "Date": "Jul 01 2021",
+   "Close": "56.349998",
+   "Adj Close": "54.31",
+   "Volume": "195400"
+  },
+  {
+   "Date": "Jul 02 2021",
+   "Close": "56.880001",
+   "Adj Close": "54.82",
+   "Volume": "185100"
+  },
+  {
+   "Date": "Jul 06 2021",
+   "Close": "57",
+   "Adj Close": "54.93",
+   "Volume": "307700"
+  },
+  {
+   "Date": "Jul 07 2021",
+   "Close": "57.009998",
+   "Adj Close": "54.94",
+   "Volume": "218100"
+  },
+  {
+   "Date": "Jul 08 2021",
+   "Close": "56.549999",
+   "Adj Close": "54.5",
+   "Volume": "279700"
+  },
+  {
+   "Date": "Jul 09 2021",
+   "Close": "57.09",
+   "Adj Close": "55.02",
+   "Volume": "126400"
+  },
+  {
+   "Date": "Jul 12 2021",
+   "Close": "57.259998",
+   "Adj Close": "55.18",
+   "Volume": "152100"
+  },
+  {
+   "Date": "Jul 13 2021",
+   "Close": "57.060001",
+   "Adj Close": "54.99",
+   "Volume": "269100"
+  },
+  {
+   "Date": "Jul 14 2021",
+   "Close": "56.959999",
+   "Adj Close": "54.89",
+   "Volume": "204400"
+  },
+  {
+   "Date": "Jul 15 2021",
+   "Close": "56.560001",
+   "Adj Close": "54.51",
+   "Volume": "307600"
+  },
+  {
+   "Date": "Jul 16 2021",
+   "Close": "56.009998",
+   "Adj Close": "53.98",
+   "Volume": "609000"
+  },
+  {
+   "Date": "Jul 19 2021",
+   "Close": "55.43",
+   "Adj Close": "53.42",
+   "Volume": "431600"
+  },
+  {
+   "Date": "Jul 20 2021",
+   "Close": "56.380001",
+   "Adj Close": "54.34",
+   "Volume": "203600"
+  },
+  {
+   "Date": "Jul 21 2021",
+   "Close": "56.75",
+   "Adj Close": "54.69",
+   "Volume": "413700"
+  },
+  {
+   "Date": "Jul 22 2021",
+   "Close": "57.02",
+   "Adj Close": "54.95",
+   "Volume": "144300"
+  },
+  {
+   "Date": "Jul 23 2021",
+   "Close": "57.599998",
+   "Adj Close": "55.51",
+   "Volume": "546200"
+  },
+  {
+   "Date": "Jul 26 2021",
+   "Close": "57.669998",
+   "Adj Close": "55.58",
+   "Volume": "233200"
+  },
+  {
+   "Date": "Jul 27 2021",
+   "Close": "56.919998",
+   "Adj Close": "54.86",
+   "Volume": "271400"
+  },
+  {
+   "Date": "Jul 28 2021",
+   "Close": "57.360001",
+   "Adj Close": "55.28",
+   "Volume": "163300"
+  },
+  {
+   "Date": "Jul 29 2021",
+   "Close": "57.470001",
+   "Adj Close": "55.39",
+   "Volume": "149900"
+  },
+  {
+   "Date": "Jul 30 2021",
+   "Close": "57.09",
+   "Adj Close": "55.02",
+   "Volume": "138700"
+  },
+  {
+   "Date": "Aug 02 2021",
+   "Close": "57.099998",
+   "Adj Close": "55.03",
+   "Volume": "222400"
+  },
+  {
+   "Date": "Aug 03 2021",
+   "Close": "57.330002",
+   "Adj Close": "55.25",
+   "Volume": "133600"
+  },
+  {
+   "Date": "Aug 04 2021",
+   "Close": "57.490002",
+   "Adj Close": "55.41",
+   "Volume": "114300"
+  },
+  {
+   "Date": "Aug 05 2021",
+   "Close": "57.799999",
+   "Adj Close": "55.7",
+   "Volume": "156700"
+  },
+  {
+   "Date": "Aug 06 2021",
+   "Close": "57.639999",
+   "Adj Close": "55.55",
+   "Volume": "146600"
+  },
+  {
+   "Date": "Aug 09 2021",
+   "Close": "57.779999",
+   "Adj Close": "55.68",
+   "Volume": "171800"
+  },
+  {
+   "Date": "Aug 10 2021",
+   "Close": "57.439999",
+   "Adj Close": "55.36",
+   "Volume": "144200"
+  },
+  {
+   "Date": "Aug 11 2021",
+   "Close": "57.389999",
+   "Adj Close": "55.31",
+   "Volume": "173700"
+  },
+  {
+   "Date": "Aug 12 2021",
+   "Close": "57.549999",
+   "Adj Close": "55.46",
+   "Volume": "154200"
+  },
+  {
+   "Date": "Aug 13 2021",
+   "Close": "57.560001",
+   "Adj Close": "55.47",
+   "Volume": "117200"
+  },
+  {
+   "Date": "Aug 16 2021",
+   "Close": "57.459999",
+   "Adj Close": "55.38",
+   "Volume": "223200"
+  },
+  {
+   "Date": "Aug 17 2021",
+   "Close": "56.990002",
+   "Adj Close": "54.92",
+   "Volume": "244900"
+  },
+  {
+   "Date": "Aug 18 2021",
+   "Close": "56.470001",
+   "Adj Close": "54.42",
+   "Volume": "168300"
+  },
+  {
+   "Date": "Aug 19 2021",
+   "Close": "56.580002",
+   "Adj Close": "54.53",
+   "Volume": "279600"
+  },
+  {
+   "Date": "Aug 20 2021",
+   "Close": "57.23",
+   "Adj Close": "55.15",
+   "Volume": "239600"
+  },
+  {
+   "Date": "Aug 23 2021",
+   "Close": "58.029999",
+   "Adj Close": "55.93",
+   "Volume": "271800"
+  },
+  {
+   "Date": "Aug 24 2021",
+   "Close": "58.349998",
+   "Adj Close": "56.23",
+   "Volume": "152400"
+  },
+  {
+   "Date": "Aug 25 2021",
+   "Close": "58.48",
+   "Adj Close": "56.36",
+   "Volume": "127500"
+  },
+  {
+   "Date": "Aug 26 2021",
+   "Close": "58.16",
+   "Adj Close": "56.05",
+   "Volume": "159800"
+  },
+  {
+   "Date": "Aug 27 2021",
+   "Close": "58.77",
+   "Adj Close": "56.64",
+   "Volume": "178200"
+  },
+  {
+   "Date": "Aug 30 2021",
+   "Close": "59.380001",
+   "Adj Close": "57.23",
+   "Volume": "228000"
+  },
+  {
+   "Date": "Aug 31 2021",
+   "Close": "59.369999",
+   "Adj Close": "57.22",
+   "Volume": "226200"
+  },
+  {
+   "Date": "Sep 01 2021",
+   "Close": "59.540001",
+   "Adj Close": "57.38",
+   "Volume": "325200"
+  },
+  {
+   "Date": "Sep 02 2021",
+   "Close": "59.560001",
+   "Adj Close": "57.4",
+   "Volume": "204500"
+  },
+  {
+   "Date": "Sep 03 2021",
+   "Close": "59.720001",
+   "Adj Close": "57.55",
+   "Volume": "176600"
+  },
+  {
+   "Date": "Sep 07 2021",
+   "Close": "59.790001",
+   "Adj Close": "57.62",
+   "Volume": "198300"
+  },
+  {
+   "Date": "Sep 08 2021",
+   "Close": "59.450001",
+   "Adj Close": "57.29",
+   "Volume": "175100"
+  },
+  {
+   "Date": "Sep 09 2021",
+   "Close": "59.32",
+   "Adj Close": "57.17",
+   "Volume": "218600"
+  },
+  {
+   "Date": "Sep 10 2021",
+   "Close": "58.82",
+   "Adj Close": "56.69",
+   "Volume": "164600"
+  },
+  {
+   "Date": "Sep 13 2021",
+   "Close": "58.779999",
+   "Adj Close": "56.65",
+   "Volume": "245700"
+  },
+  {
+   "Date": "Sep 14 2021",
+   "Close": "58.540001",
+   "Adj Close": "56.42",
+   "Volume": "179600"
+  },
+  {
+   "Date": "Sep 15 2021",
+   "Close": "58.98",
+   "Adj Close": "56.84",
+   "Volume": "173300"
+  },
+  {
+   "Date": "Sep 16 2021",
+   "Close": "59.049999",
+   "Adj Close": "56.91",
+   "Volume": "112100"
+  },
+  {
+   "Date": "Sep 17 2021",
+   "Close": "58.509998",
+   "Adj Close": "56.47",
+   "Volume": "174700"
+  },
+  {
+   "Date": "Sep 20 2021",
+   "Close": "57.23",
+   "Adj Close": "55.24",
+   "Volume": "749100"
+  },
+  {
+   "Date": "Sep 21 2021",
+   "Close": "57.32",
+   "Adj Close": "55.32",
+   "Volume": "276800"
+  },
+  {
+   "Date": "Sep 22 2021",
+   "Close": "57.900002",
+   "Adj Close": "55.88",
+   "Volume": "301800"
+  },
+  {
+   "Date": "Sep 23 2021",
+   "Close": "58.5",
+   "Adj Close": "56.46",
+   "Volume": "183800"
+  },
+  {
+   "Date": "Sep 24 2021",
+   "Close": "58.419998",
+   "Adj Close": "56.38",
+   "Volume": "143700"
+  },
+  {
+   "Date": "Sep 27 2021",
+   "Close": "58.209999",
+   "Adj Close": "56.18",
+   "Volume": "279300"
+  },
+  {
+   "Date": "Sep 28 2021",
+   "Close": "56.639999",
+   "Adj Close": "54.67",
+   "Volume": "450700"
+  },
+  {
+   "Date": "Sep 29 2021",
+   "Close": "56.43",
+   "Adj Close": "54.46",
+   "Volume": "239700"
+  },
+  {
+   "Date": "Sep 30 2021",
+   "Close": "56.18",
+   "Adj Close": "54.22",
+   "Volume": "392200"
+  },
+  {
+   "Date": "Oct 01 2021",
+   "Close": "56.630001",
+   "Adj Close": "54.66",
+   "Volume": "239700"
+  },
+  {
+   "Date": "Oct 04 2021",
+   "Close": "55.439999",
+   "Adj Close": "53.51",
+   "Volume": "562700"
+  },
+  {
+   "Date": "Oct 05 2021",
+   "Close": "56.099998",
+   "Adj Close": "54.15",
+   "Volume": "176500"
+  },
+  {
+   "Date": "Oct 06 2021",
+   "Close": "56.400002",
+   "Adj Close": "54.43",
+   "Volume": "190800"
+  },
+  {
+   "Date": "Oct 07 2021",
+   "Close": "56.91",
+   "Adj Close": "54.93",
+   "Volume": "257600"
+  },
+  {
+   "Date": "Oct 08 2021",
+   "Close": "56.66",
+   "Adj Close": "54.69",
+   "Volume": "227000"
+  },
+  {
+   "Date": "Oct 11 2021",
+   "Close": "56.330002",
+   "Adj Close": "54.37",
+   "Volume": "149600"
+  },
+  {
+   "Date": "Oct 12 2021",
+   "Close": "56.279999",
+   "Adj Close": "54.32",
+   "Volume": "144200"
+  },
+  {
+   "Date": "Oct 13 2021",
+   "Close": "56.66",
+   "Adj Close": "54.69",
+   "Volume": "134600"
+  },
+  {
+   "Date": "Oct 14 2021",
+   "Close": "57.57",
+   "Adj Close": "55.56",
+   "Volume": "262300"
+  },
+  {
+   "Date": "Oct 15 2021",
+   "Close": "57.93",
+   "Adj Close": "55.91",
+   "Volume": "213100"
+  },
+  {
+   "Date": "Oct 18 2021",
+   "Close": "58.400002",
+   "Adj Close": "56.37",
+   "Volume": "251300"
+  },
+  {
+   "Date": "Oct 19 2021",
+   "Close": "58.860001",
+   "Adj Close": "56.81",
+   "Volume": "236500"
+  },
+  {
+   "Date": "Oct 20 2021",
+   "Close": "58.779999",
+   "Adj Close": "56.73",
+   "Volume": "189100"
+  },
+  {
+   "Date": "Oct 21 2021",
+   "Close": "59.189999",
+   "Adj Close": "57.13",
+   "Volume": "173900"
+  },
+  {
+   "Date": "Oct 22 2021",
+   "Close": "58.720001",
+   "Adj Close": "56.67",
+   "Volume": "157300"
+  },
+  {
+   "Date": "Oct 25 2021",
+   "Close": "59.240002",
+   "Adj Close": "57.18",
+   "Volume": "391700"
+  },
+  {
+   "Date": "Oct 26 2021",
+   "Close": "59.259998",
+   "Adj Close": "57.2",
+   "Volume": "323500"
+  },
+  {
+   "Date": "Oct 27 2021",
+   "Close": "59.259998",
+   "Adj Close": "57.2",
+   "Volume": "162200"
+  },
+  {
+   "Date": "Oct 28 2021",
+   "Close": "59.950001",
+   "Adj Close": "57.86",
+   "Volume": "215900"
+  },
+  {
+   "Date": "Oct 29 2021",
+   "Close": "60.259998",
+   "Adj Close": "58.16",
+   "Volume": "195600"
+  },
+  {
+   "Date": "Nov 01 2021",
+   "Close": "60.59",
+   "Adj Close": "58.48",
+   "Volume": "240300"
+  },
+  {
+   "Date": "Nov 02 2021",
+   "Close": "60.849998",
+   "Adj Close": "58.73",
+   "Volume": "169300"
+  },
+  {
+   "Date": "Nov 03 2021",
+   "Close": "61.48",
+   "Adj Close": "59.34",
+   "Volume": "203000"
+  },
+  {
+   "Date": "Nov 04 2021",
+   "Close": "61.970001",
+   "Adj Close": "59.81",
+   "Volume": "295900"
+  },
+  {
+   "Date": "Nov 05 2021",
+   "Close": "62.16",
+   "Adj Close": "59.99",
+   "Volume": "233300"
+  },
+  {
+   "Date": "Nov 08 2021",
+   "Close": "62.130001",
+   "Adj Close": "59.97",
+   "Volume": "189400"
+  },
+  {
+   "Date": "Nov 09 2021",
+   "Close": "61.84",
+   "Adj Close": "59.69",
+   "Volume": "249500"
+  },
+  {
+   "Date": "Nov 10 2021",
+   "Close": "60.790001",
+   "Adj Close": "58.67",
+   "Volume": "276100"
+  },
+  {
+   "Date": "Nov 11 2021",
+   "Close": "61.099998",
+   "Adj Close": "58.97",
+   "Volume": "243200"
+  },
+  {
+   "Date": "Nov 12 2021",
+   "Close": "61.700001",
+   "Adj Close": "59.55",
+   "Volume": "179800"
+  },
+  {
+   "Date": "Nov 15 2021",
+   "Close": "61.720001",
+   "Adj Close": "59.57",
+   "Volume": "211400"
+  },
+  {
+   "Date": "Nov 16 2021",
+   "Close": "62.099998",
+   "Adj Close": "59.94",
+   "Volume": "187000"
+  },
+  {
+   "Date": "Nov 17 2021",
+   "Close": "61.98",
+   "Adj Close": "59.82",
+   "Volume": "132800"
+  },
+  {
+   "Date": "Nov 18 2021",
+   "Close": "62.27",
+   "Adj Close": "60.1",
+   "Volume": "160600"
+  },
+  {
+   "Date": "Nov 19 2021",
+   "Close": "62.459999",
+   "Adj Close": "60.28",
+   "Volume": "172000"
+  },
+  {
+   "Date": "Nov 22 2021",
+   "Close": "61.77",
+   "Adj Close": "59.62",
+   "Volume": "300700"
+  },
+  {
+   "Date": "Nov 23 2021",
+   "Close": "61.419998",
+   "Adj Close": "59.28",
+   "Volume": "602600"
+  },
+  {
+   "Date": "Nov 24 2021",
+   "Close": "61.740002",
+   "Adj Close": "59.59",
+   "Volume": "160900"
+  },
+  {
+   "Date": "Nov 26 2021",
+   "Close": "60.43",
+   "Adj Close": "58.32",
+   "Volume": "328700"
+  },
+  {
+   "Date": "Nov 29 2021",
+   "Close": "61.43",
+   "Adj Close": "59.29",
+   "Volume": "389800"
+  },
+  {
+   "Date": "Nov 30 2021",
+   "Close": "60.59",
+   "Adj Close": "58.48",
+   "Volume": "306700"
+  },
+  {
+   "Date": "Dec 01 2021",
+   "Close": "59.41",
+   "Adj Close": "57.34",
+   "Volume": "387400"
+  },
+  {
+   "Date": "Dec 02 2021",
+   "Close": "59.849998",
+   "Adj Close": "57.76",
+   "Volume": "283400"
+  },
+  {
+   "Date": "Dec 03 2021",
+   "Close": "58.790001",
+   "Adj Close": "56.74",
+   "Volume": "525700"
+  },
+  {
+   "Date": "Dec 06 2021",
+   "Close": "59.349998",
+   "Adj Close": "57.28",
+   "Volume": "385100"
+  },
+  {
+   "Date": "Dec 07 2021",
+   "Close": "61.099998",
+   "Adj Close": "58.97",
+   "Volume": "378100"
+  },
+  {
+   "Date": "Dec 08 2021",
+   "Close": "61.52",
+   "Adj Close": "59.38",
+   "Volume": "158000"
+  },
+  {
+   "Date": "Dec 09 2021",
+   "Close": "60.549999",
+   "Adj Close": "58.44",
+   "Volume": "200000"
+  },
+  {
+   "Date": "Dec 10 2021",
+   "Close": "60.93",
+   "Adj Close": "58.81",
+   "Volume": "121100"
+  },
+  {
+   "Date": "Dec 13 2021",
+   "Close": "60.099998",
+   "Adj Close": "58.01",
+   "Volume": "200000"
+  },
+  {
+   "Date": "Dec 14 2021",
+   "Close": "59.470001",
+   "Adj Close": "57.4",
+   "Volume": "411900"
+  },
+  {
+   "Date": "Dec 15 2021",
+   "Close": "60.689999",
+   "Adj Close": "58.58",
+   "Volume": "329700"
+  },
+  {
+   "Date": "Dec 16 2021",
+   "Close": "59.259998",
+   "Adj Close": "57.2",
+   "Volume": "350600"
+  },
+  {
+   "Date": "Dec 17 2021",
+   "Close": "59.029999",
+   "Adj Close": "57.08",
+   "Volume": "231800"
+  },
+  {
+   "Date": "Dec 20 2021",
+   "Close": "58.400002",
+   "Adj Close": "56.47",
+   "Volume": "439900"
+  },
+  {
+   "Date": "Dec 21 2021",
+   "Close": "59.740002",
+   "Adj Close": "57.76",
+   "Volume": "351800"
+  },
+  {
+   "Date": "Dec 22 2021",
+   "Close": "60.450001",
+   "Adj Close": "58.45",
+   "Volume": "397600"
+  },
+  {
+   "Date": "Dec 23 2021",
+   "Close": "60.970001",
+   "Adj Close": "58.95",
+   "Volume": "212000"
+  },
+  {
+   "Date": "Dec 27 2021",
+   "Close": "61.830002",
+   "Adj Close": "59.79",
+   "Volume": "281000"
+  },
+  {
+   "Date": "Dec 28 2021",
+   "Close": "61.5",
+   "Adj Close": "59.47",
+   "Volume": "246300"
+  },
+  {
+   "Date": "Dec 29 2021",
+   "Close": "61.400002",
+   "Adj Close": "59.37",
+   "Volume": "389500"
+  },
+  {
+   "Date": "Dec 30 2021",
+   "Close": "61.349998",
+   "Adj Close": "59.32",
+   "Volume": "195800"
+  },
+  {
+   "Date": "Dec 31 2021",
+   "Close": "60.900002",
+   "Adj Close": "58.89",
+   "Volume": "281600"
+  },
+  {
+   "Date": "Jan 03 2022",
+   "Close": "61.669998",
+   "Adj Close": "59.63",
+   "Volume": "371200"
+  },
+  {
+   "Date": "Jan 04 2022",
+   "Close": "60.880001",
+   "Adj Close": "58.87",
+   "Volume": "397800"
+  },
+  {
+   "Date": "Jan 05 2022",
+   "Close": "58.93",
+   "Adj Close": "56.98",
+   "Volume": "655800"
+  },
+  {
+   "Date": "Jan 06 2022",
+   "Close": "58.77",
+   "Adj Close": "56.83",
+   "Volume": "380900"
+  },
+  {
+   "Date": "Jan 07 2022",
+   "Close": "58.259998",
+   "Adj Close": "56.33",
+   "Volume": "382400"
+  },
+  {
+   "Date": "Jan 10 2022",
+   "Close": "58.27",
+   "Adj Close": "56.34",
+   "Volume": "657300"
+  },
+  {
+   "Date": "Jan 11 2022",
+   "Close": "59.029999",
+   "Adj Close": "57.08",
+   "Volume": "549000"
+  },
+  {
+   "Date": "Jan 12 2022",
+   "Close": "59.220001",
+   "Adj Close": "57.26",
+   "Volume": "257300"
+  },
+  {
+   "Date": "Jan 13 2022",
+   "Close": "57.759998",
+   "Adj Close": "55.85",
+   "Volume": "302400"
+  },
+  {
+   "Date": "Jan 14 2022",
+   "Close": "58.040001",
+   "Adj Close": "56.12",
+   "Volume": "366900"
+  },
+  {
+   "Date": "Jan 18 2022",
+   "Close": "56.66",
+   "Adj Close": "54.79",
+   "Volume": "551700"
+  },
+  {
+   "Date": "Jan 19 2022",
+   "Close": "55.939999",
+   "Adj Close": "54.09",
+   "Volume": "429100"
+  },
+  {
+   "Date": "Jan 20 2022",
+   "Close": "55.240002",
+   "Adj Close": "53.41",
+   "Volume": "429900"
+  },
+  {
+   "Date": "Jan 21 2022",
+   "Close": "53.720001",
+   "Adj Close": "51.94",
+   "Volume": "1029500"
+  },
+  {
+   "Date": "Jan 24 2022",
+   "Close": "54.040001",
+   "Adj Close": "52.25",
+   "Volume": "1643200"
+  },
+  {
+   "Date": "Jan 25 2022",
+   "Close": "52.810001",
+   "Adj Close": "51.06",
+   "Volume": "537200"
+  },
+  {
+   "Date": "Jan 26 2022",
+   "Close": "52.709999",
+   "Adj Close": "50.97",
+   "Volume": "796000"
+  },
+  {
+   "Date": "Jan 27 2022",
+   "Close": "52.060001",
+   "Adj Close": "50.34",
+   "Volume": "487100"
+  },
+  {
+   "Date": "Jan 28 2022",
+   "Close": "53.599998",
+   "Adj Close": "51.83",
+   "Volume": "349300"
+  },
+  {
+   "Date": "Jan 31 2022",
+   "Close": "55.540001",
+   "Adj Close": "53.7",
+   "Volume": "601600"
+  },
+  {
+   "Date": "Feb 01 2022",
+   "Close": "55.91",
+   "Adj Close": "54.06",
+   "Volume": "669700"
+  },
+  {
+   "Date": "Feb 02 2022",
+   "Close": "56.209999",
+   "Adj Close": "54.35",
+   "Volume": "621900"
+  },
+  {
+   "Date": "Feb 03 2022",
+   "Close": "54.23",
+   "Adj Close": "52.44",
+   "Volume": "532200"
+  },
+  {
+   "Date": "Feb 04 2022",
+   "Close": "55",
+   "Adj Close": "53.18",
+   "Volume": "423900"
+  },
+  {
+   "Date": "Feb 07 2022",
+   "Close": "54.639999",
+   "Adj Close": "52.83",
+   "Volume": "355500"
+  },
+  {
+   "Date": "Feb 08 2022",
+   "Close": "55.360001",
+   "Adj Close": "53.53",
+   "Volume": "232300"
+  },
+  {
+   "Date": "Feb 09 2022",
+   "Close": "56.470001",
+   "Adj Close": "54.6",
+   "Volume": "344000"
+  },
+  {
+   "Date": "Feb 10 2022",
+   "Close": "55.389999",
+   "Adj Close": "53.56",
+   "Volume": "294500"
+  },
+  {
+   "Date": "Feb 11 2022",
+   "Close": "53.799999",
+   "Adj Close": "52.02",
+   "Volume": "550300"
+  },
+  {
+   "Date": "Feb 14 2022",
+   "Close": "53.77",
+   "Adj Close": "51.99",
+   "Volume": "341000"
+  },
+  {
+   "Date": "Feb 15 2022",
+   "Close": "55.07",
+   "Adj Close": "53.25",
+   "Volume": "301500"
+  },
+  {
+   "Date": "Feb 16 2022",
+   "Close": "55.060001",
+   "Adj Close": "53.24",
+   "Volume": "265900"
+  },
+  {
+   "Date": "Feb 17 2022",
+   "Close": "53.540001",
+   "Adj Close": "51.77",
+   "Volume": "318000"
+  },
+  {
+   "Date": "Feb 18 2022",
+   "Close": "52.91",
+   "Adj Close": "51.16",
+   "Volume": "331600"
+  },
+  {
+   "Date": "Feb 22 2022",
+   "Close": "52.189999",
+   "Adj Close": "50.46",
+   "Volume": "639600"
+  },
+  {
+   "Date": "Feb 23 2022",
+   "Close": "50.860001",
+   "Adj Close": "49.18",
+   "Volume": "592700"
+  },
+  {
+   "Date": "Feb 24 2022",
+   "Close": "52.509998",
+   "Adj Close": "50.77",
+   "Volume": "1201800"
+  },
+  {
+   "Date": "Feb 25 2022",
+   "Close": "53.369999",
+   "Adj Close": "51.61",
+   "Volume": "398600"
+  },
+  {
+   "Date": "Feb 28 2022",
+   "Close": "53.68",
+   "Adj Close": "51.91",
+   "Volume": "539500"
+  },
+  {
+   "Date": "Mar 01 2022",
+   "Close": "52.860001",
+   "Adj Close": "51.11",
+   "Volume": "405700"
+  },
+  {
+   "Date": "Mar 02 2022",
+   "Close": "53.639999",
+   "Adj Close": "51.87",
+   "Volume": "317600"
+  },
+  {
+   "Date": "Mar 03 2022",
+   "Close": "52.799999",
+   "Adj Close": "51.05",
+   "Volume": "257300"
+  },
+  {
+   "Date": "Mar 04 2022",
+   "Close": "51.959999",
+   "Adj Close": "50.24",
+   "Volume": "346700"
+  },
+  {
+   "Date": "Mar 07 2022",
+   "Close": "50.110001",
+   "Adj Close": "48.45",
+   "Volume": "648300"
+  },
+  {
+   "Date": "Mar 08 2022",
+   "Close": "49.959999",
+   "Adj Close": "48.31",
+   "Volume": "562900"
+  },
+  {
+   "Date": "Mar 09 2022",
+   "Close": "51.66",
+   "Adj Close": "49.95",
+   "Volume": "303100"
+  },
+  {
+   "Date": "Mar 10 2022",
+   "Close": "51.27",
+   "Adj Close": "49.57",
+   "Volume": "231000"
+  },
+  {
+   "Date": "Mar 11 2022",
+   "Close": "50.209999",
+   "Adj Close": "48.55",
+   "Volume": "201300"
+  },
+  {
+   "Date": "Mar 14 2022",
+   "Close": "49.110001",
+   "Adj Close": "47.49",
+   "Volume": "395500"
+  },
+  {
+   "Date": "Mar 15 2022",
+   "Close": "50.509998",
+   "Adj Close": "48.84",
+   "Volume": "381300"
+  },
+  {
+   "Date": "Mar 16 2022",
+   "Close": "52.48",
+   "Adj Close": "50.74",
+   "Volume": "457100"
+  },
+  {
+   "Date": "Mar 17 2022",
+   "Close": "53.16",
+   "Adj Close": "51.4",
+   "Volume": "446500"
+  },
+  {
+   "Date": "Mar 18 2022",
+   "Close": "54.200001",
+   "Adj Close": "52.48",
+   "Volume": "377700"
+  },
+  {
+   "Date": "Mar 21 2022",
+   "Close": "54.009998",
+   "Adj Close": "52.29",
+   "Volume": "402200"
+  },
+  {
+   "Date": "Mar 22 2022",
+   "Close": "55.02",
+   "Adj Close": "53.27",
+   "Volume": "316900"
+  },
+  {
+   "Date": "Mar 23 2022",
+   "Close": "54.34",
+   "Adj Close": "52.61",
+   "Volume": "328100"
+  },
+  {
+   "Date": "Mar 24 2022",
+   "Close": "55.360001",
+   "Adj Close": "53.6",
+   "Volume": "246200"
+  },
+  {
+   "Date": "Mar 25 2022",
+   "Close": "55.290001",
+   "Adj Close": "53.53",
+   "Volume": "230900"
+  },
+  {
+   "Date": "Mar 28 2022",
+   "Close": "55.990002",
+   "Adj Close": "54.21",
+   "Volume": "428400"
+  },
+  {
+   "Date": "Mar 29 2022",
+   "Close": "57.049999",
+   "Adj Close": "55.24",
+   "Volume": "951800"
+  },
+  {
+   "Date": "Mar 30 2022",
+   "Close": "56.389999",
+   "Adj Close": "54.6",
+   "Volume": "521900"
+  },
+  {
+   "Date": "Mar 31 2022",
+   "Close": "55.560001",
+   "Adj Close": "53.79",
+   "Volume": "304500"
+  },
+  {
+   "Date": "Apr 01 2022",
+   "Close": "55.669998",
+   "Adj Close": "53.9",
+   "Volume": "231900"
+  },
+  {
+   "Date": "Apr 04 2022",
+   "Close": "56.669998",
+   "Adj Close": "54.87",
+   "Volume": "241900"
+  },
+  {
+   "Date": "Apr 05 2022",
+   "Close": "55.509998",
+   "Adj Close": "53.75",
+   "Volume": "415200"
+  },
+  {
+   "Date": "Apr 06 2022",
+   "Close": "54.279999",
+   "Adj Close": "52.55",
+   "Volume": "591700"
+  },
+  {
+   "Date": "Apr 07 2022",
+   "Close": "54.279999",
+   "Adj Close": "52.55",
+   "Volume": "304000"
+  },
+  {
+   "Date": "Apr 08 2022",
+   "Close": "53.619999",
+   "Adj Close": "51.92",
+   "Volume": "253600"
+  },
+  {
+   "Date": "Apr 11 2022",
+   "Close": "52.360001",
+   "Adj Close": "50.7",
+   "Volume": "450800"
+  },
+  {
+   "Date": "Apr 12 2022",
+   "Close": "52.189999",
+   "Adj Close": "50.53",
+   "Volume": "296400"
+  },
+  {
+   "Date": "Apr 13 2022",
+   "Close": "53.220001",
+   "Adj Close": "51.53",
+   "Volume": "341900"
+  },
+  {
+   "Date": "Apr 14 2022",
+   "Close": "52.169998",
+   "Adj Close": "50.51",
+   "Volume": "357500"
+  },
+  {
+   "Date": "Apr 18 2022",
+   "Close": "52.040001",
+   "Adj Close": "50.39",
+   "Volume": "368200"
+  },
+  {
+   "Date": "Apr 19 2022",
+   "Close": "53.150002",
+   "Adj Close": "51.46",
+   "Volume": "336500"
+  },
+  {
+   "Date": "Apr 20 2022",
+   "Close": "52.540001",
+   "Adj Close": "50.87",
+   "Volume": "250400"
+  },
+  {
+   "Date": "Apr 21 2022",
+   "Close": "51.439999",
+   "Adj Close": "49.8",
+   "Volume": "490900"
+  },
+  {
+   "Date": "Apr 22 2022",
+   "Close": "50.139999",
+   "Adj Close": "48.55",
+   "Volume": "491700"
+  },
+  {
+   "Date": "Apr 25 2022",
+   "Close": "50.759998",
+   "Adj Close": "49.15",
+   "Volume": "491700"
+  },
+  {
+   "Date": "Apr 26 2022",
+   "Close": "48.790001",
+   "Adj Close": "47.24",
+   "Volume": "491100"
+  },
+  {
+   "Date": "Apr 27 2022",
+   "Close": "48.75",
+   "Adj Close": "47.2",
+   "Volume": "651200"
+  },
+  {
+   "Date": "Apr 28 2022",
+   "Close": "50.23",
+   "Adj Close": "48.63",
+   "Volume": "382100"
+  },
+  {
+   "Date": "Apr 29 2022",
+   "Close": "48.18",
+   "Adj Close": "46.65",
+   "Volume": "516400"
+  },
+  {
+   "Date": "May 02 2022",
+   "Close": "48.889999",
+   "Adj Close": "47.34",
+   "Volume": "950600"
+  },
+  {
+   "Date": "May 03 2022",
+   "Close": "49.029999",
+   "Adj Close": "47.47",
+   "Volume": "533200"
+  },
+  {
+   "Date": "May 04 2022",
+   "Close": "50.639999",
+   "Adj Close": "49.03",
+   "Volume": "373300"
+  },
+  {
+   "Date": "May 05 2022",
+   "Close": "48.16",
+   "Adj Close": "46.63",
+   "Volume": "729100"
+  },
+  {
+   "Date": "May 06 2022",
+   "Close": "47.5",
+   "Adj Close": "45.99",
+   "Volume": "682000"
+  },
+  {
+   "Date": "May 09 2022",
+   "Close": "45.5",
+   "Adj Close": "44.05",
+   "Volume": "1142800"
+  },
+  {
+   "Date": "May 10 2022",
+   "Close": "45.900002",
+   "Adj Close": "44.44",
+   "Volume": "961900"
+  },
+  {
+   "Date": "May 11 2022",
+   "Close": "44.419998",
+   "Adj Close": "43.01",
+   "Volume": "816000"
+  },
+  {
+   "Date": "May 12 2022",
+   "Close": "44.439999",
+   "Adj Close": "43.03",
+   "Volume": "882600"
+  },
+  {
+   "Date": "May 13 2022",
+   "Close": "46.09",
+   "Adj Close": "44.62",
+   "Volume": "487200"
+  },
+  {
+   "Date": "May 16 2022",
+   "Close": "45.599998",
+   "Adj Close": "44.15",
+   "Volume": "775800"
+  },
+  {
+   "Date": "May 17 2022",
+   "Close": "46.82",
+   "Adj Close": "45.33",
+   "Volume": "317500"
+  },
+  {
+   "Date": "May 18 2022",
+   "Close": "44.66",
+   "Adj Close": "43.24",
+   "Volume": "462400"
+  },
+  {
+   "Date": "May 19 2022",
+   "Close": "44.52",
+   "Adj Close": "43.1",
+   "Volume": "618000"
+  },
+  {
+   "Date": "May 20 2022",
+   "Close": "44.380001",
+   "Adj Close": "42.97",
+   "Volume": "529000"
+  },
+  {
+   "Date": "May 23 2022",
+   "Close": "45.150002",
+   "Adj Close": "43.71",
+   "Volume": "291400"
+  },
+  {
+   "Date": "May 24 2022",
+   "Close": "44.080002",
+   "Adj Close": "42.68",
+   "Volume": "357200"
+  },
+  {
+   "Date": "May 25 2022",
+   "Close": "44.689999",
+   "Adj Close": "43.27",
+   "Volume": "279100"
+  },
+  {
+   "Date": "May 26 2022",
+   "Close": "45.950001",
+   "Adj Close": "44.49",
+   "Volume": "335300"
+  },
+  {
+   "Date": "May 27 2022",
+   "Close": "47.43",
+   "Adj Close": "45.92",
+   "Volume": "456200"
+  },
+  {
+   "Date": "May 31 2022",
+   "Close": "47.259998",
+   "Adj Close": "45.76",
+   "Volume": "838600"
+  },
+  {
+   "Date": "Jun 01 2022",
+   "Close": "46.959999",
+   "Adj Close": "45.47",
+   "Volume": "297100"
+  },
+  {
+   "Date": "Jun 02 2022",
+   "Close": "48.169998",
+   "Adj Close": "46.64",
+   "Volume": "243800"
+  },
+  {
+   "Date": "Jun 03 2022",
+   "Close": "47.049999",
+   "Adj Close": "45.55",
+   "Volume": "377800"
+  },
+  {
+   "Date": "Jun 06 2022",
+   "Close": "47.200001",
+   "Adj Close": "45.7",
+   "Volume": "244200"
+  },
+  {
+   "Date": "Jun 07 2022",
+   "Close": "47.68",
+   "Adj Close": "46.16",
+   "Volume": "220600"
+  },
+  {
+   "Date": "Jun 08 2022",
+   "Close": "47.310001",
+   "Adj Close": "45.81",
+   "Volume": "177700"
+  },
+  {
+   "Date": "Jun 09 2022",
+   "Close": "46.080002",
+   "Adj Close": "44.62",
+   "Volume": "202700"
+  },
+  {
+   "Date": "Jun 10 2022",
+   "Close": "44.48",
+   "Adj Close": "43.07",
+   "Volume": "609700"
+  },
+  {
+   "Date": "Jun 13 2022",
+   "Close": "42.419998",
+   "Adj Close": "41.07",
+   "Volume": "1068500"
+  },
+  {
+   "Date": "Jun 14 2022",
+   "Close": "42.459999",
+   "Adj Close": "41.11",
+   "Volume": "591200"
+  },
+  {
+   "Date": "Jun 15 2022",
+   "Close": "43.450001",
+   "Adj Close": "42.07",
+   "Volume": "435800"
+  },
+  {
+   "Date": "Jun 16 2022",
+   "Close": "41.77",
+   "Adj Close": "40.44",
+   "Volume": "1065900"
+  },
+  {
+   "Date": "Jun 17 2022",
+   "Close": "42.209999",
+   "Adj Close": "40.96",
+   "Volume": "461200"
+  },
+  {
+   "Date": "Jun 21 2022",
+   "Close": "43.259998",
+   "Adj Close": "41.98",
+   "Volume": "741200"
+  },
+  {
+   "Date": "Jun 22 2022",
+   "Close": "43.25",
+   "Adj Close": "41.97",
+   "Volume": "254600"
+  },
+  {
+   "Date": "Jun 23 2022",
+   "Close": "43.900002",
+   "Adj Close": "42.6",
+   "Volume": "426000"
+  },
+  {
+   "Date": "Jun 24 2022",
+   "Close": "45.389999",
+   "Adj Close": "44.04",
+   "Volume": "322000"
+  },
+  {
+   "Date": "Jun 27 2022",
+   "Close": "45.080002",
+   "Adj Close": "43.74",
+   "Volume": "391500"
+  },
+  {
+   "Date": "Jun 28 2022",
+   "Close": "43.790001",
+   "Adj Close": "42.49",
+   "Volume": "242100"
+  },
+  {
+   "Date": "Jun 29 2022",
+   "Close": "43.779999",
+   "Adj Close": "42.48",
+   "Volume": "211300"
+  },
+  {
+   "Date": "Jun 30 2022",
+   "Close": "43.150002",
+   "Adj Close": "41.87",
+   "Volume": "293300"
+  },
+  {
+   "Date": "Jul 01 2022",
+   "Close": "43.549999",
+   "Adj Close": "42.26",
+   "Volume": "295800"
+  },
+  {
+   "Date": "Jul 05 2022",
+   "Close": "44.330002",
+   "Adj Close": "43.01",
+   "Volume": "255800"
+  },
+  {
+   "Date": "Jul 06 2022",
+   "Close": "44.52",
+   "Adj Close": "43.2",
+   "Volume": "256500"
+  },
+  {
+   "Date": "Jul 07 2022",
+   "Close": "45.459999",
+   "Adj Close": "44.11",
+   "Volume": "334000"
+  },
+  {
+   "Date": "Jul 08 2022",
+   "Close": "45.549999",
+   "Adj Close": "44.2",
+   "Volume": "284800"
+  },
+  {
+   "Date": "Jul 11 2022",
+   "Close": "44.540001",
+   "Adj Close": "43.22",
+   "Volume": "220600"
+  },
+  {
+   "Date": "Jul 12 2022",
+   "Close": "44.119999",
+   "Adj Close": "42.81",
+   "Volume": "233500"
+  },
+  {
+   "Date": "Jul 13 2022",
+   "Close": "44.009998",
+   "Adj Close": "42.7",
+   "Volume": "211100"
+  },
+  {
+   "Date": "Jul 14 2022",
+   "Close": "44.009998",
+   "Adj Close": "42.7",
+   "Volume": "295100"
+  },
+  {
+   "Date": "Jul 15 2022",
+   "Close": "44.779999",
+   "Adj Close": "43.45",
+   "Volume": "352200"
+  },
+  {
+   "Date": "Jul 18 2022",
+   "Close": "44.470001",
+   "Adj Close": "43.15",
+   "Volume": "195200"
+  },
+  {
+   "Date": "Jul 19 2022",
+   "Close": "45.849998",
+   "Adj Close": "44.49",
+   "Volume": "213500"
+  },
+  {
+   "Date": "Jul 20 2022",
+   "Close": "46.59",
+   "Adj Close": "45.21",
+   "Volume": "438400"
+  },
+  {
+   "Date": "Jul 21 2022",
+   "Close": "47.240002",
+   "Adj Close": "45.84",
+   "Volume": "226900"
+  },
+  {
+   "Date": "Jul 22 2022",
+   "Close": "46.360001",
+   "Adj Close": "44.98",
+   "Volume": "193200"
+  },
+  {
+   "Date": "Jul 25 2022",
+   "Close": "46.16",
+   "Adj Close": "44.79",
+   "Volume": "296200"
+  },
+  {
+   "Date": "Jul 26 2022",
+   "Close": "45.290001",
+   "Adj Close": "43.94",
+   "Volume": "441500"
+  },
+  {
+   "Date": "Jul 27 2022",
+   "Close": "47.080002",
+   "Adj Close": "45.68",
+   "Volume": "279600"
+  },
+  {
+   "Date": "Jul 28 2022",
+   "Close": "47.610001",
+   "Adj Close": "46.2",
+   "Volume": "391400"
+  },
+  {
+   "Date": "Jul 29 2022",
+   "Close": "48.549999",
+   "Adj Close": "47.11",
+   "Volume": "484500"
+  },
+  {
+   "Date": "Aug 01 2022",
+   "Close": "48.459999",
+   "Adj Close": "47.02",
+   "Volume": "916000"
+  },
+  {
+   "Date": "Aug 02 2022",
+   "Close": "48.369999",
+   "Adj Close": "46.93",
+   "Volume": "369300"
+  },
+  {
+   "Date": "Aug 03 2022",
+   "Close": "49.599998",
+   "Adj Close": "48.13",
+   "Volume": "378700"
+  },
+  {
+   "Date": "Aug 04 2022",
+   "Close": "49.799999",
+   "Adj Close": "48.32",
+   "Volume": "392300"
+  },
+  {
+   "Date": "Aug 05 2022",
+   "Close": "49.59",
+   "Adj Close": "48.12",
+   "Volume": "279000"
+  },
+  {
+   "Date": "Aug 08 2022",
+   "Close": "49.549999",
+   "Adj Close": "48.08",
+   "Volume": "441800"
+  },
+  {
+   "Date": "Aug 09 2022",
+   "Close": "48.959999",
+   "Adj Close": "47.51",
+   "Volume": "252600"
+  },
+  {
+   "Date": "Aug 10 2022",
+   "Close": "50.299999",
+   "Adj Close": "48.81",
+   "Volume": "443200"
+  },
+  {
+   "Date": "Aug 11 2022",
+   "Close": "50.09",
+   "Adj Close": "48.6",
+   "Volume": "424000"
+  },
+  {
+   "Date": "Aug 12 2022",
+   "Close": "51.119999",
+   "Adj Close": "49.6",
+   "Volume": "545400"
+  },
+  {
+   "Date": "Aug 15 2022",
+   "Close": "51.43",
+   "Adj Close": "49.9",
+   "Volume": "575500"
+  },
+  {
+   "Date": "Aug 16 2022",
+   "Close": "51.360001",
+   "Adj Close": "49.83",
+   "Volume": "266600"
+  },
+  {
+   "Date": "Aug 17 2022",
+   "Close": "50.709999",
+   "Adj Close": "49.2",
+   "Volume": "360600"
+  },
+  {
+   "Date": "Aug 18 2022",
+   "Close": "50.84",
+   "Adj Close": "49.33",
+   "Volume": "379500"
+  },
+  {
+   "Date": "Aug 19 2022",
+   "Close": "49.810001",
+   "Adj Close": "48.33",
+   "Volume": "246200"
+  },
+  {
+   "Date": "Aug 22 2022",
+   "Close": "48.57",
+   "Adj Close": "47.13",
+   "Volume": "274700"
+  },
+  {
+   "Date": "Aug 23 2022",
+   "Close": "48.540001",
+   "Adj Close": "47.1",
+   "Volume": "152400"
+  },
+  {
+   "Date": "Aug 24 2022",
+   "Close": "48.68",
+   "Adj Close": "47.23",
+   "Volume": "180800"
+  },
+  {
+   "Date": "Aug 25 2022",
+   "Close": "49.509998",
+   "Adj Close": "48.04",
+   "Volume": "206100"
+  },
+  {
+   "Date": "Aug 26 2022",
+   "Close": "47.59",
+   "Adj Close": "46.18",
+   "Volume": "472300"
+  },
+  {
+   "Date": "Aug 29 2022",
+   "Close": "47.07",
+   "Adj Close": "45.67",
+   "Volume": "370600"
+  },
+  {
+   "Date": "Aug 30 2022",
+   "Close": "46.529999",
+   "Adj Close": "45.15",
+   "Volume": "294800"
+  },
+  {
+   "Date": "Aug 31 2022",
+   "Close": "46.32",
+   "Adj Close": "44.94",
+   "Volume": "195600"
+  },
+  {
+   "Date": "Sep 01 2022",
+   "Close": "46.209999",
+   "Adj Close": "44.84",
+   "Volume": "356600"
+  },
+  {
+   "Date": "Sep 02 2022",
+   "Close": "45.619999",
+   "Adj Close": "44.27",
+   "Volume": "285000"
+  },
+  {
+   "Date": "Sep 06 2022",
+   "Close": "45.27",
+   "Adj Close": "43.93",
+   "Volume": "209700"
+  },
+  {
+   "Date": "Sep 07 2022",
+   "Close": "46.23",
+   "Adj Close": "44.86",
+   "Volume": "216600"
+  },
+  {
+   "Date": "Sep 08 2022",
+   "Close": "46.52",
+   "Adj Close": "45.14",
+   "Volume": "310200"
+  },
+  {
+   "Date": "Sep 09 2022",
+   "Close": "47.560001",
+   "Adj Close": "46.15",
+   "Volume": "179700"
+  },
+  {
+   "Date": "Sep 12 2022",
+   "Close": "48.150002",
+   "Adj Close": "46.72",
+   "Volume": "233800"
+  },
+  {
+   "Date": "Sep 13 2022",
+   "Close": "45.619999",
+   "Adj Close": "44.27",
+   "Volume": "860300"
+  },
+  {
+   "Date": "Sep 14 2022",
+   "Close": "46.009998",
+   "Adj Close": "44.64",
+   "Volume": "183500"
+  },
+  {
+   "Date": "Sep 15 2022",
+   "Close": "45.400002",
+   "Adj Close": "44.05",
+   "Volume": "261200"
+  },
+  {
+   "Date": "Sep 16 2022",
+   "Close": "44.830002",
+   "Adj Close": "43.59",
+   "Volume": "432200"
+  },
+  {
+   "Date": "Sep 19 2022",
+   "Close": "45.200001",
+   "Adj Close": "43.95",
+   "Volume": "188000"
+  },
+  {
+   "Date": "Sep 20 2022",
+   "Close": "44.810001",
+   "Adj Close": "43.58",
+   "Volume": "709700"
+  },
+  {
+   "Date": "Sep 21 2022",
+   "Close": "43.950001",
+   "Adj Close": "42.74",
+   "Volume": "224200"
+  },
+  {
+   "Date": "Sep 22 2022",
+   "Close": "43.369999",
+   "Adj Close": "42.17",
+   "Volume": "444000"
+  },
+  {
+   "Date": "Sep 23 2022",
+   "Close": "42.57",
+   "Adj Close": "41.4",
+   "Volume": "793600"
+  },
+  {
+   "Date": "Sep 26 2022",
+   "Close": "42.349998",
+   "Adj Close": "41.18",
+   "Volume": "514800"
+  },
+  {
+   "Date": "Sep 27 2022",
+   "Close": "42.439999",
+   "Adj Close": "41.27",
+   "Volume": "396100"
+  },
+  {
+   "Date": "Sep 28 2022",
+   "Close": "43.279999",
+   "Adj Close": "42.09",
+   "Volume": "338200"
+  },
+  {
+   "Date": "Sep 29 2022",
+   "Close": "42.119999",
+   "Adj Close": "40.96",
+   "Volume": "479500"
+  },
+  {
+   "Date": "Sep 30 2022",
+   "Close": "41.439999",
+   "Adj Close": "40.3",
+   "Volume": "2578400"
+  },
+  {
+   "Date": "Oct 03 2022",
+   "Close": "42.41",
+   "Adj Close": "41.24",
+   "Volume": "414400"
+  },
+  {
+   "Date": "Oct 04 2022",
+   "Close": "43.759998",
+   "Adj Close": "42.55",
+   "Volume": "509700"
+  },
+  {
+   "Date": "Oct 05 2022",
+   "Close": "43.689999",
+   "Adj Close": "42.49",
+   "Volume": "285400"
+  },
+  {
+   "Date": "Oct 06 2022",
+   "Close": "43.450001",
+   "Adj Close": "42.25",
+   "Volume": "196400"
+  },
+  {
+   "Date": "Oct 07 2022",
+   "Close": "41.82",
+   "Adj Close": "40.67",
+   "Volume": "316700"
+  },
+  {
+   "Date": "Oct 10 2022",
+   "Close": "41.380001",
+   "Adj Close": "40.24",
+   "Volume": "406100"
+  },
+  {
+   "Date": "Oct 11 2022",
+   "Close": "40.889999",
+   "Adj Close": "39.76",
+   "Volume": "321500"
+  },
+  {
+   "Date": "Oct 12 2022",
+   "Close": "40.869999",
+   "Adj Close": "39.74",
+   "Volume": "309100"
+  },
+  {
+   "Date": "Oct 13 2022",
+   "Close": "41.77",
+   "Adj Close": "40.62",
+   "Volume": "508000"
+  },
+  {
+   "Date": "Oct 14 2022",
+   "Close": "40.540001",
+   "Adj Close": "39.42",
+   "Volume": "406700"
+  },
+  {
+   "Date": "Oct 17 2022",
+   "Close": "41.860001",
+   "Adj Close": "40.71",
+   "Volume": "249800"
+  },
+  {
+   "Date": "Oct 18 2022",
+   "Close": "42.23",
+   "Adj Close": "41.07",
+   "Volume": "214400"
+  },
+  {
+   "Date": "Oct 19 2022",
+   "Close": "41.869999",
+   "Adj Close": "40.72",
+   "Volume": "163300"
+  },
+  {
+   "Date": "Oct 20 2022",
+   "Close": "41.619999",
+   "Adj Close": "40.47",
+   "Volume": "174700"
+  },
+  {
+   "Date": "Oct 21 2022",
+   "Close": "42.580002",
+   "Adj Close": "41.41",
+   "Volume": "201600"
+  },
+  {
+   "Date": "Oct 24 2022",
+   "Close": "42.98",
+   "Adj Close": "41.8",
+   "Volume": "234900"
+  },
+  {
+   "Date": "Oct 25 2022",
+   "Close": "43.900002",
+   "Adj Close": "42.69",
+   "Volume": "369300"
+  },
+  {
+   "Date": "Oct 26 2022",
+   "Close": "43.049999",
+   "Adj Close": "41.86",
+   "Volume": "440800"
+  },
+  {
+   "Date": "Oct 27 2022",
+   "Close": "42.349998",
+   "Adj Close": "41.18",
+   "Volume": "354600"
+  },
+  {
+   "Date": "Oct 28 2022",
+   "Close": "43.540001",
+   "Adj Close": "42.34",
+   "Volume": "231400"
+  },
+  {
+   "Date": "Oct 31 2022",
+   "Close": "43.110001",
+   "Adj Close": "41.92",
+   "Volume": "266700"
+  },
+  {
+   "Date": "Nov 01 2022",
+   "Close": "42.75",
+   "Adj Close": "41.57",
+   "Volume": "158700"
+  },
+  {
+   "Date": "Nov 02 2022",
+   "Close": "41.310001",
+   "Adj Close": "40.17",
+   "Volume": "272500"
+  },
+  {
+   "Date": "Nov 03 2022",
+   "Close": "40.619999",
+   "Adj Close": "39.5",
+   "Volume": "686100"
+  },
+  {
+   "Date": "Nov 04 2022",
+   "Close": "41.130001",
+   "Adj Close": "40",
+   "Volume": "260200"
+  },
+  {
+   "Date": "Nov 07 2022",
+   "Close": "41.439999",
+   "Adj Close": "40.3",
+   "Volume": "281000"
+  },
+  {
+   "Date": "Nov 08 2022",
+   "Close": "41.73",
+   "Adj Close": "40.58",
+   "Volume": "301500"
+  },
+  {
+   "Date": "Nov 09 2022",
+   "Close": "40.720001",
+   "Adj Close": "39.6",
+   "Volume": "257900"
+  },
+  {
+   "Date": "Nov 10 2022",
+   "Close": "43.630001",
+   "Adj Close": "42.43",
+   "Volume": "477900"
+  },
+  {
+   "Date": "Nov 11 2022",
+   "Close": "44.470001",
+   "Adj Close": "43.24",
+   "Volume": "368700"
+  },
+  {
+   "Date": "Nov 14 2022",
+   "Close": "43.990002",
+   "Adj Close": "42.78",
+   "Volume": "219800"
+  },
+  {
+   "Date": "Nov 15 2022",
+   "Close": "44.610001",
+   "Adj Close": "43.38",
+   "Volume": "431000"
+  },
+  {
+   "Date": "Nov 16 2022",
+   "Close": "44.02",
+   "Adj Close": "42.81",
+   "Volume": "276100"
+  },
+  {
+   "Date": "Nov 17 2022",
+   "Close": "43.779999",
+   "Adj Close": "42.57",
+   "Volume": "151300"
+  },
+  {
+   "Date": "Nov 18 2022",
+   "Close": "43.77",
+   "Adj Close": "42.56",
+   "Volume": "131300"
+  },
+  {
+   "Date": "Nov 21 2022",
+   "Close": "43.380001",
+   "Adj Close": "42.18",
+   "Volume": "176600"
+  },
+  {
+   "Date": "Nov 22 2022",
+   "Close": "43.900002",
+   "Adj Close": "42.69",
+   "Volume": "143100"
+  },
+  {
+   "Date": "Nov 23 2022",
+   "Close": "44.41",
+   "Adj Close": "43.19",
+   "Volume": "231300"
+  },
+  {
+   "Date": "Nov 25 2022",
+   "Close": "44.18",
+   "Adj Close": "42.96",
+   "Volume": "96300"
+  },
+  {
+   "Date": "Nov 28 2022",
+   "Close": "43.48",
+   "Adj Close": "42.28",
+   "Volume": "320300"
+  },
+  {
+   "Date": "Nov 29 2022",
+   "Close": "43.220001",
+   "Adj Close": "42.03",
+   "Volume": "194300"
+  },
+  {
+   "Date": "Nov 30 2022",
+   "Close": "45.02",
+   "Adj Close": "43.78",
+   "Volume": "540000"
+  },
+  {
+   "Date": "Dec 01 2022",
+   "Close": "45.169998",
+   "Adj Close": "43.93",
+   "Volume": "499600"
+  },
+  {
+   "Date": "Dec 02 2022",
+   "Close": "45.09",
+   "Adj Close": "43.85",
+   "Volume": "315800"
+  },
+  {
+   "Date": "Dec 05 2022",
+   "Close": "44.220001",
+   "Adj Close": "43",
+   "Volume": "363900"
+  },
+  {
+   "Date": "Dec 06 2022",
+   "Close": "43.27",
+   "Adj Close": "42.08",
+   "Volume": "334600"
+  },
+  {
+   "Date": "Dec 07 2022",
+   "Close": "43.060001",
+   "Adj Close": "41.87",
+   "Volume": "399600"
+  },
+  {
+   "Date": "Dec 08 2022",
+   "Close": "43.509998",
+   "Adj Close": "42.31",
+   "Volume": "337400"
+  },
+  {
+   "Date": "Dec 09 2022",
+   "Close": "43.25",
+   "Adj Close": "42.06",
+   "Volume": "256900"
+  },
+  {
+   "Date": "Dec 12 2022",
+   "Close": "43.849998",
+   "Adj Close": "42.64",
+   "Volume": "403300"
+  },
+  {
+   "Date": "Dec 13 2022",
+   "Close": "44.27",
+   "Adj Close": "43.05",
+   "Volume": "593900"
+  },
+  {
+   "Date": "Dec 14 2022",
+   "Close": "43.919998",
+   "Adj Close": "42.71",
+   "Volume": "217200"
+  },
+  {
+   "Date": "Dec 15 2022",
+   "Close": "42.560001",
+   "Adj Close": "41.39",
+   "Volume": "392200"
+  },
+  {
+   "Date": "Dec 16 2022",
+   "Close": "41.959999",
+   "Adj Close": "40.94",
+   "Volume": "811000"
+  },
+  {
+   "Date": "Dec 19 2022",
+   "Close": "41.310001",
+   "Adj Close": "40.3",
+   "Volume": "407700"
+  },
+  {
+   "Date": "Dec 20 2022",
+   "Close": "41.349998",
+   "Adj Close": "40.34",
+   "Volume": "351700"
+  },
+  {
+   "Date": "Dec 21 2022",
+   "Close": "42",
+   "Adj Close": "40.98",
+   "Volume": "687300"
+  },
+  {
+   "Date": "Dec 22 2022",
+   "Close": "41.099998",
+   "Adj Close": "40.1",
+   "Volume": "594900"
+  },
+  {
+   "Date": "Dec 23 2022",
+   "Close": "41.09",
+   "Adj Close": "40.09",
+   "Volume": "265400"
+  },
+  {
+   "Date": "Dec 27 2022",
+   "Close": "40.560001",
+   "Adj Close": "39.57",
+   "Volume": "1330300"
+  },
+  {
+   "Date": "Dec 28 2022",
+   "Close": "40.02",
+   "Adj Close": "39.04",
+   "Volume": "614300"
+  },
+  {
+   "Date": "Dec 29 2022",
+   "Close": "41.09",
+   "Adj Close": "40.09",
+   "Volume": "554100"
+  },
+  {
+   "Date": "Dec 30 2022",
+   "Close": "40.970001",
+   "Adj Close": "39.97",
+   "Volume": "835500"
+  },
+  {
+   "Date": "Jan 03 2023",
+   "Close": "40.75",
+   "Adj Close": "39.76",
+   "Volume": "373400"
+  },
+  {
+   "Date": "Jan 04 2023",
+   "Close": "40.950001",
+   "Adj Close": "39.95",
+   "Volume": "194900"
+  },
+  {
+   "Date": "Jan 05 2023",
+   "Close": "40.41",
+   "Adj Close": "39.43",
+   "Volume": "209500"
+  },
+  {
+   "Date": "Jan 06 2023",
+   "Close": "41.439999",
+   "Adj Close": "40.43",
+   "Volume": "243300"
+  },
+  {
+   "Date": "Jan 09 2023",
+   "Close": "41.639999",
+   "Adj Close": "40.63",
+   "Volume": "397200"
+  },
+  {
+   "Date": "Jan 10 2023",
+   "Close": "42.049999",
+   "Adj Close": "41.03",
+   "Volume": "900200"
+  },
+  {
+   "Date": "Jan 11 2023",
+   "Close": "42.849998",
+   "Adj Close": "41.81",
+   "Volume": "306900"
+  },
+  {
+   "Date": "Jan 12 2023",
+   "Close": "43.060001",
+   "Adj Close": "42.01",
+   "Volume": "630500"
+  },
+  {
+   "Date": "Jan 13 2023",
+   "Close": "43.349998",
+   "Adj Close": "42.29",
+   "Volume": "234100"
+  },
+  {
+   "Date": "Jan 17 2023",
+   "Close": "43.5",
+   "Adj Close": "42.44",
+   "Volume": "266400"
+  },
+  {
+   "Date": "Jan 18 2023",
+   "Close": "42.919998",
+   "Adj Close": "41.87",
+   "Volume": "225300"
+  },
+  {
+   "Date": "Jan 19 2023",
+   "Close": "42.509998",
+   "Adj Close": "41.47",
+   "Volume": "156500"
+  },
+  {
+   "Date": "Jan 20 2023",
+   "Close": "43.610001",
+   "Adj Close": "42.55",
+   "Volume": "228200"
+  },
+  {
+   "Date": "Jan 23 2023",
+   "Close": "44.540001",
+   "Adj Close": "43.45",
+   "Volume": "467000"
+  },
+  {
+   "Date": "Jan 24 2023",
+   "Close": "44.43",
+   "Adj Close": "43.35",
+   "Volume": "416300"
+  },
+  {
+   "Date": "Jan 25 2023",
+   "Close": "44.360001",
+   "Adj Close": "43.28",
+   "Volume": "287500"
+  },
+  {
+   "Date": "Jan 26 2023",
+   "Close": "45.09",
+   "Adj Close": "43.99",
+   "Volume": "369800"
+  },
+  {
+   "Date": "Jan 27 2023",
+   "Close": "45.529999",
+   "Adj Close": "44.42",
+   "Volume": "317100"
+  },
+  {
+   "Date": "Jan 30 2023",
+   "Close": "44.66",
+   "Adj Close": "43.57",
+   "Volume": "371000"
+  },
+  {
+   "Date": "Jan 31 2023",
+   "Close": "45.380001",
+   "Adj Close": "44.27",
+   "Volume": "270600"
+  },
+  {
+   "Date": "Feb 01 2023",
+   "Close": "46.290001",
+   "Adj Close": "45.16",
+   "Volume": "252100"
+  },
+  {
+   "Date": "Feb 02 2023",
+   "Close": "47.810001",
+   "Adj Close": "46.64",
+   "Volume": "896700"
+  },
+  {
+   "Date": "Feb 03 2023",
+   "Close": "47.110001",
+   "Adj Close": "45.96",
+   "Volume": "557500"
+  },
+  {
+   "Date": "Feb 06 2023",
+   "Close": "46.59",
+   "Adj Close": "45.45",
+   "Volume": "403800"
+  },
+  {
+   "Date": "Feb 07 2023",
+   "Close": "47.490002",
+   "Adj Close": "46.33",
+   "Volume": "496500"
+  },
+  {
+   "Date": "Feb 08 2023",
+   "Close": "46.709999",
+   "Adj Close": "45.57",
+   "Volume": "208200"
+  },
+  {
+   "Date": "Feb 09 2023",
+   "Close": "46.290001",
+   "Adj Close": "45.16",
+   "Volume": "227100"
+  },
+  {
+   "Date": "Feb 10 2023",
+   "Close": "45.990002",
+   "Adj Close": "44.87",
+   "Volume": "215000"
+  },
+  {
+   "Date": "Feb 13 2023",
+   "Close": "46.650002",
+   "Adj Close": "45.51",
+   "Volume": "259300"
+  },
+  {
+   "Date": "Feb 14 2023",
+   "Close": "46.950001",
+   "Adj Close": "45.81",
+   "Volume": "207000"
+  },
+  {
+   "Date": "Feb 15 2023",
+   "Close": "47.299999",
+   "Adj Close": "46.15",
+   "Volume": "260700"
+  },
+  {
+   "Date": "Feb 16 2023",
+   "Close": "46.529999",
+   "Adj Close": "45.4",
+   "Volume": "187000"
+  },
+  {
+   "Date": "Feb 17 2023",
+   "Close": "46.259998",
+   "Adj Close": "45.13",
+   "Volume": "293300"
+  },
+  {
+   "Date": "Feb 21 2023",
+   "Close": "45.099998",
+   "Adj Close": "44",
+   "Volume": "248900"
+  },
+  {
+   "Date": "Feb 22 2023",
+   "Close": "45.09",
+   "Adj Close": "43.99",
+   "Volume": "152600"
+  },
+  {
+   "Date": "Feb 23 2023",
+   "Close": "45.419998",
+   "Adj Close": "44.31",
+   "Volume": "161700"
+  },
+  {
+   "Date": "Feb 24 2023",
+   "Close": "44.709999",
+   "Adj Close": "43.62",
+   "Volume": "957700"
+  },
+  {
+   "Date": "Feb 27 2023",
+   "Close": "44.939999",
+   "Adj Close": "43.84",
+   "Volume": "224900"
+  },
+  {
+   "Date": "Feb 28 2023",
+   "Close": "44.900002",
+   "Adj Close": "43.81",
+   "Volume": "101800"
+  },
+  {
+   "Date": "Mar 01 2023",
+   "Close": "44.669998",
+   "Adj Close": "43.58",
+   "Volume": "163600"
+  },
+  {
+   "Date": "Mar 02 2023",
+   "Close": "45.009998",
+   "Adj Close": "43.91",
+   "Volume": "122100"
+  },
+  {
+   "Date": "Mar 03 2023",
+   "Close": "45.900002",
+   "Adj Close": "44.78",
+   "Volume": "143000"
+  },
+  {
+   "Date": "Mar 06 2023",
+   "Close": "45.82",
+   "Adj Close": "44.7",
+   "Volume": "407800"
+  },
+  {
+   "Date": "Mar 07 2023",
+   "Close": "45.299999",
+   "Adj Close": "44.2",
+   "Volume": "137800"
+  },
+  {
+   "Date": "Mar 08 2023",
+   "Close": "45.400002",
+   "Adj Close": "44.29",
+   "Volume": "252500"
+  },
+  {
+   "Date": "Mar 09 2023",
+   "Close": "44.490002",
+   "Adj Close": "43.41",
+   "Volume": "250100"
+  },
+  {
+   "Date": "Mar 10 2023",
+   "Close": "43.799999",
+   "Adj Close": "42.73",
+   "Volume": "427000"
+  },
+  {
+   "Date": "Mar 13 2023",
+   "Close": "43.880001",
+   "Adj Close": "42.81",
+   "Volume": "412100"
+  },
+  {
+   "Date": "Mar 14 2023",
+   "Close": "44.799999",
+   "Adj Close": "43.71",
+   "Volume": "296200"
+  },
+  {
+   "Date": "Mar 15 2023",
+   "Close": "44.970001",
+   "Adj Close": "43.87",
+   "Volume": "192600"
+  },
+  {
+   "Date": "Mar 16 2023",
+   "Close": "46.029999",
+   "Adj Close": "44.91",
+   "Volume": "361100"
+  },
+  {
+   "Date": "Mar 17 2023",
+   "Close": "45.630001",
+   "Adj Close": "44.61",
+   "Volume": "320700"
+  },
+  {
+   "Date": "Mar 20 2023",
+   "Close": "45.799999",
+   "Adj Close": "44.78",
+   "Volume": "281200"
+  },
+  {
+   "Date": "Mar 21 2023",
+   "Close": "46.43",
+   "Adj Close": "45.4",
+   "Volume": "271600"
+  },
+  {
+   "Date": "Mar 22 2023",
+   "Close": "45.75",
+   "Adj Close": "44.73",
+   "Volume": "325900"
+  },
+  {
+   "Date": "Mar 23 2023",
+   "Close": "46.220001",
+   "Adj Close": "45.19",
+   "Volume": "318800"
+  },
+  {
+   "Date": "Mar 24 2023",
+   "Close": "46.400002",
+   "Adj Close": "45.37",
+   "Volume": "184500"
+  },
+  {
+   "Date": "Mar 27 2023",
+   "Close": "46.09",
+   "Adj Close": "45.06",
+   "Volume": "482600"
+  },
+  {
+   "Date": "Mar 28 2023",
+   "Close": "46",
+   "Adj Close": "44.98",
+   "Volume": "356600"
+  },
+  {
+   "Date": "Mar 29 2023",
+   "Close": "46.779999",
+   "Adj Close": "45.74",
+   "Volume": "220700"
+  },
+  {
+   "Date": "Mar 30 2023",
+   "Close": "47.139999",
+   "Adj Close": "46.09",
+   "Volume": "458700"
+  },
+  {
+   "Date": "Mar 31 2023",
+   "Close": "47.950001",
+   "Adj Close": "46.88",
+   "Volume": "358200"
+  },
+  {
+   "Date": "Apr 03 2023",
+   "Close": "47.849998",
+   "Adj Close": "46.79",
+   "Volume": "513100"
+  },
+  {
+   "Date": "Apr 04 2023",
+   "Close": "47.59",
+   "Adj Close": "46.53",
+   "Volume": "242900"
+  },
+  {
+   "Date": "Apr 05 2023",
+   "Close": "47.099998",
+   "Adj Close": "46.05",
+   "Volume": "207800"
+  },
+  {
+   "Date": "Apr 06 2023",
+   "Close": "47.419998",
+   "Adj Close": "46.37",
+   "Volume": "233000"
+  },
+  {
+   "Date": "Apr 10 2023",
+   "Close": "47.349998",
+   "Adj Close": "46.3",
+   "Volume": "272800"
+  },
+  {
+   "Date": "Apr 11 2023",
+   "Close": "47.18",
+   "Adj Close": "46.13",
+   "Volume": "172100"
+  },
+  {
+   "Date": "Apr 12 2023",
+   "Close": "46.849998",
+   "Adj Close": "45.81",
+   "Volume": "258800"
+  },
+  {
+   "Date": "Apr 13 2023",
+   "Close": "47.720001",
+   "Adj Close": "46.66",
+   "Volume": "200200"
+  },
+  {
+   "Date": "Apr 14 2023",
+   "Close": "47.619999",
+   "Adj Close": "46.56",
+   "Volume": "261400"
+  },
+  {
+   "Date": "Apr 17 2023",
+   "Close": "47.75",
+   "Adj Close": "46.69",
+   "Volume": "145500"
+  },
+  {
+   "Date": "Apr 18 2023",
+   "Close": "47.740002",
+   "Adj Close": "46.68",
+   "Volume": "400700"
+  },
+  {
+   "Date": "Apr 19 2023",
+   "Close": "47.669998",
+   "Adj Close": "46.61",
+   "Volume": "220200"
+  },
+  {
+   "Date": "Apr 20 2023",
+   "Close": "47.360001",
+   "Adj Close": "46.31",
+   "Volume": "141200"
+  },
+  {
+   "Date": "Apr 21 2023",
+   "Close": "47.349998",
+   "Adj Close": "46.3",
+   "Volume": "171400"
+  },
+  {
+   "Date": "Apr 24 2023",
+   "Close": "47.259998",
+   "Adj Close": "46.21",
+   "Volume": "265000"
+  },
+  {
+   "Date": "Apr 25 2023",
+   "Close": "46.32",
+   "Adj Close": "45.29",
+   "Volume": "436500"
+  },
+  {
+   "Date": "Apr 26 2023",
+   "Close": "46.48",
+   "Adj Close": "45.45",
+   "Volume": "150700"
+  },
+  {
+   "Date": "Apr 27 2023",
+   "Close": "47.580002",
+   "Adj Close": "46.52",
+   "Volume": "201500"
+  },
+  {
+   "Date": "Apr 28 2023",
+   "Close": "47.98",
+   "Adj Close": "46.91",
+   "Volume": "136700"
+  },
+  {
+   "Date": "May 01 2023",
+   "Close": "47.889999",
+   "Adj Close": "46.82",
+   "Volume": "238100"
+  },
+  {
+   "Date": "May 02 2023",
+   "Close": "47.400002",
+   "Adj Close": "46.35",
+   "Volume": "246200"
+  },
+  {
+   "Date": "May 03 2023",
+   "Close": "47.220001",
+   "Adj Close": "46.17",
+   "Volume": "131000"
+  },
+  {
+   "Date": "May 04 2023",
+   "Close": "46.939999",
+   "Adj Close": "45.9",
+   "Volume": "306500"
+  },
+  {
+   "Date": "May 05 2023",
+   "Close": "48.02",
+   "Adj Close": "46.95",
+   "Volume": "253900"
+  },
+  {
+   "Date": "May 08 2023",
+   "Close": "48.110001",
+   "Adj Close": "47.04",
+   "Volume": "288500"
+  },
+  {
+   "Date": "May 09 2023",
+   "Close": "47.830002",
+   "Adj Close": "46.77",
+   "Volume": "183500"
+  },
+  {
+   "Date": "May 10 2023",
+   "Close": "48.27",
+   "Adj Close": "47.2",
+   "Volume": "480100"
+  },
+  {
+   "Date": "May 11 2023",
+   "Close": "48.330002",
+   "Adj Close": "47.25",
+   "Volume": "155000"
+  },
+  {
+   "Date": "May 12 2023",
+   "Close": "48.169998",
+   "Adj Close": "47.1",
+   "Volume": "147100"
+  },
+  {
+   "Date": "May 15 2023",
+   "Close": "48.509998",
+   "Adj Close": "47.43",
+   "Volume": "329200"
+  },
+  {
+   "Date": "May 16 2023",
+   "Close": "48.470001",
+   "Adj Close": "47.39",
+   "Volume": "159800"
+  },
+  {
+   "Date": "May 17 2023",
+   "Close": "49.099998",
+   "Adj Close": "48.01",
+   "Volume": "174300"
+  },
+  {
+   "Date": "May 18 2023",
+   "Close": "49.849998",
+   "Adj Close": "48.74",
+   "Volume": "300900"
+  },
+  {
+   "Date": "May 19 2023",
+   "Close": "49.740002",
+   "Adj Close": "48.63",
+   "Volume": "219400"
+  },
+  {
+   "Date": "May 22 2023",
+   "Close": "49.970001",
+   "Adj Close": "48.86",
+   "Volume": "193000"
+  },
+  {
+   "Date": "May 23 2023",
+   "Close": "49.34",
+   "Adj Close": "48.24",
+   "Volume": "189400"
+  },
+  {
+   "Date": "May 24 2023",
+   "Close": "48.98",
+   "Adj Close": "47.89",
+   "Volume": "324000"
+  },
+  {
+   "Date": "May 25 2023",
+   "Close": "49.84",
+   "Adj Close": "48.73",
+   "Volume": "286800"
+  },
+  {
+   "Date": "May 26 2023",
+   "Close": "50.950001",
+   "Adj Close": "49.82",
+   "Volume": "283600"
+  },
+  {
+   "Date": "May 30 2023",
+   "Close": "51.150002",
+   "Adj Close": "50.01",
+   "Volume": "390000"
+  },
+  {
+   "Date": "May 31 2023",
+   "Close": "50.84",
+   "Adj Close": "49.71",
+   "Volume": "268100"
+  },
+  {
+   "Date": "Jun 01 2023",
+   "Close": "51.389999",
+   "Adj Close": "50.25",
+   "Volume": "329800"
+  },
+  {
+   "Date": "Jun 02 2023",
+   "Close": "51.970001",
+   "Adj Close": "50.81",
+   "Volume": "305900"
+  },
+  {
+   "Date": "Jun 05 2023",
+   "Close": "52",
+   "Adj Close": "50.84",
+   "Volume": "404200"
+  },
+  {
+   "Date": "Jun 06 2023",
+   "Close": "52.150002",
+   "Adj Close": "50.99",
+   "Volume": "213600"
+  },
+  {
+   "Date": "Jun 07 2023",
+   "Close": "51.52",
+   "Adj Close": "50.37",
+   "Volume": "400400"
+  },
+  {
+   "Date": "Jun 08 2023",
+   "Close": "51.959999",
+   "Adj Close": "50.8",
+   "Volume": "291600"
+  },
+  {
+   "Date": "Jun 09 2023",
+   "Close": "52.130001",
+   "Adj Close": "50.97",
+   "Volume": "251100"
+  },
+  {
+   "Date": "Jun 12 2023",
+   "Close": "52.900002",
+   "Adj Close": "51.72",
+   "Volume": "424900"
+  },
+  {
+   "Date": "Jun 13 2023",
+   "Close": "53.330002",
+   "Adj Close": "52.14",
+   "Volume": "311300"
+  },
+  {
+   "Date": "Jun 14 2023",
+   "Close": "53.610001",
+   "Adj Close": "52.42",
+   "Volume": "318200"
+  },
+  {
+   "Date": "Jun 15 2023",
+   "Close": "54.099998",
+   "Adj Close": "52.9",
+   "Volume": "253700"
+  },
+  {
+   "Date": "Jun 16 2023",
+   "Close": "53.740002",
+   "Adj Close": "52.63",
+   "Volume": "359400"
+  },
+  {
+   "Date": "Jun 20 2023",
+   "Close": "53.66",
+   "Adj Close": "52.55",
+   "Volume": "273500"
+  },
+  {
+   "Date": "Jun 21 2023",
+   "Close": "53",
+   "Adj Close": "51.91",
+   "Volume": "337900"
+  },
+  {
+   "Date": "Jun 22 2023",
+   "Close": "53.5",
+   "Adj Close": "52.4",
+   "Volume": "136200"
+  },
+  {
+   "Date": "Jun 23 2023",
+   "Close": "52.98",
+   "Adj Close": "51.89",
+   "Volume": "199200"
+  },
+  {
+   "Date": "Jun 26 2023",
+   "Close": "52.330002",
+   "Adj Close": "51.25",
+   "Volume": "199900"
+  },
+  {
+   "Date": "Jun 27 2023",
+   "Close": "53.169998",
+   "Adj Close": "52.07",
+   "Volume": "328200"
+  },
+  {
+   "Date": "Jun 28 2023",
+   "Close": "53.279999",
+   "Adj Close": "52.18",
+   "Volume": "173500"
+  },
+  {
+   "Date": "Jun 29 2023",
+   "Close": "53.389999",
+   "Adj Close": "52.29",
+   "Volume": "126500"
+  },
+  {
+   "Date": "Jun 30 2023",
+   "Close": "54.080002",
+   "Adj Close": "52.96",
+   "Volume": "269000"
+  },
+  {
+   "Date": "Jul 03 2023",
+   "Close": "54.23",
+   "Adj Close": "53.11",
+   "Volume": "148300"
+  },
+  {
+   "Date": "Jul 05 2023",
+   "Close": "54.150002",
+   "Adj Close": "53.03",
+   "Volume": "176000"
+  },
+  {
+   "Date": "Jul 06 2023",
+   "Close": "53.709999",
+   "Adj Close": "52.6",
+   "Volume": "162000"
+  },
+  {
+   "Date": "Jul 07 2023",
+   "Close": "53.669998",
+   "Adj Close": "52.56",
+   "Volume": "161200"
+  },
+  {
+   "Date": "Jul 10 2023",
+   "Close": "53.66",
+   "Adj Close": "52.55",
+   "Volume": "172500"
+  },
+  {
+   "Date": "Jul 11 2023",
+   "Close": "53.990002",
+   "Adj Close": "52.88",
+   "Volume": "218700"
+  },
+  {
+   "Date": "Jul 12 2023",
+   "Close": "54.689999",
+   "Adj Close": "53.56",
+   "Volume": "290200"
+  },
+  {
+   "Date": "Jul 13 2023",
+   "Close": "55.549999",
+   "Adj Close": "54.4",
+   "Volume": "469800"
+  },
+  {
+   "Date": "Jul 14 2023",
+   "Close": "55.400002",
+   "Adj Close": "54.26",
+   "Volume": "305700"
+  },
+  {
+   "Date": "Jul 17 2023",
+   "Close": "55.93",
+   "Adj Close": "54.78",
+   "Volume": "361200"
+  },
+  {
+   "Date": "Jul 18 2023",
+   "Close": "56.369999",
+   "Adj Close": "55.21",
+   "Volume": "341600"
+  },
+  {
+   "Date": "Jul 19 2023",
+   "Close": "56.43",
+   "Adj Close": "55.27",
+   "Volume": "392300"
+  },
+  {
+   "Date": "Jul 20 2023",
+   "Close": "55.240002",
+   "Adj Close": "54.1",
+   "Volume": "374500"
+  },
+  {
+   "Date": "Jul 21 2023",
+   "Close": "55.130001",
+   "Adj Close": "53.99",
+   "Volume": "180900"
+  },
+  {
+   "Date": "Jul 24 2023",
+   "Close": "55.150002",
+   "Adj Close": "54.01",
+   "Volume": "195900"
+  },
+  {
+   "Date": "Jul 25 2023",
+   "Close": "55.549999",
+   "Adj Close": "54.4",
+   "Volume": "215000"
+  },
+  {
+   "Date": "Jul 26 2023",
+   "Close": "55.5",
+   "Adj Close": "54.36",
+   "Volume": "242900"
+  },
+  {
+   "Date": "Jul 27 2023",
+   "Close": "55.200001",
+   "Adj Close": "54.06",
+   "Volume": "240400"
+  },
+  {
+   "Date": "Jul 28 2023",
+   "Close": "56.209999",
+   "Adj Close": "55.05",
+   "Volume": "317000"
+  },
+  {
+   "Date": "Jul 31 2023",
+   "Close": "56.349998",
+   "Adj Close": "55.19",
+   "Volume": "258700"
+  },
+  {
+   "Date": "Aug 01 2023",
+   "Close": "56.130001",
+   "Adj Close": "54.97",
+   "Volume": "177600"
+  },
+  {
+   "Date": "Aug 02 2023",
+   "Close": "54.869999",
+   "Adj Close": "53.74",
+   "Volume": "339100"
+  },
+  {
+   "Date": "Aug 03 2023",
+   "Close": "54.849998",
+   "Adj Close": "53.72",
+   "Volume": "187800"
+  },
+  {
+   "Date": "Aug 04 2023",
+   "Close": "54.52",
+   "Adj Close": "53.4",
+   "Volume": "203100"
+  },
+  {
+   "Date": "Aug 07 2023",
+   "Close": "54.830002",
+   "Adj Close": "53.7",
+   "Volume": "451800"
+  },
+  {
+   "Date": "Aug 08 2023",
+   "Close": "54.5",
+   "Adj Close": "53.38",
+   "Volume": "174900"
+  },
+  {
+   "Date": "Aug 09 2023",
+   "Close": "53.880001",
+   "Adj Close": "52.77",
+   "Volume": "207200"
+  },
+  {
+   "Date": "Aug 10 2023",
+   "Close": "53.849998",
+   "Adj Close": "52.74",
+   "Volume": "145300"
+  },
+  {
+   "Date": "Aug 11 2023",
+   "Close": "53.639999",
+   "Adj Close": "52.53",
+   "Volume": "241400"
+  }
+ ]
+}

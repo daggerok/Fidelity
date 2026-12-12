@@ -2,7 +2,7 @@
  "ticker": "FSEG",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 154,
+ "totalRows": 157,
  "headers": [
   "Date",
   "Close",
@@ -933,6 +933,24 @@
    "Close": "25.66",
    "Adj Close": "25.66",
    "Volume": "1900"
+  },
+  {
+   "Date": "Dec 09 2026",
+   "Close": "25.790001",
+   "Adj Close": "25.79",
+   "Volume": "4000"
+  },
+  {
+   "Date": "Dec 10 2026",
+   "Close": "24.99",
+   "Adj Close": "24.99",
+   "Volume": "200"
+  },
+  {
+   "Date": "Dec 11 2026",
+   "Close": "25.059999",
+   "Adj Close": "25.06",
+   "Volume": "200"
   }
  ]
 }

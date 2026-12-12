@@ -2,7 +2,7 @@
  "ticker": "FFLV",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 700,
+ "totalRows": 703,
  "headers": [
   "Date",
   "Close",
@@ -4209,6 +4209,24 @@
    "Close": "28.59",
    "Adj Close": "28.59",
    "Volume": "2400"
+  },
+  {
+   "Date": "Dec 09 2026",
+   "Close": "28.540001",
+   "Adj Close": "28.54",
+   "Volume": "3400"
+  },
+  {
+   "Date": "Dec 10 2026",
+   "Close": "27.73",
+   "Adj Close": "27.73",
+   "Volume": "4700"
+  },
+  {
+   "Date": "Dec 11 2026",
+   "Close": "27.48",
+   "Adj Close": "27.48",
+   "Volume": "7300"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "ticker": "FCOM",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3300,
+ "totalRows": 3303,
  "headers": [
   "Date",
   "Close",
@@ -1809,6 +1809,24 @@
    "Close": "70.959999",
    "Adj Close": "70.96",
    "Volume": "155900"
+  },
+  {
+   "Date": "Dec 09 2026",
+   "Close": "70.709999",
+   "Adj Close": "70.71",
+   "Volume": "121300"
+  },
+  {
+   "Date": "Dec 10 2026",
+   "Close": "69.709999",
+   "Adj Close": "69.71",
+   "Volume": "6432400"
+  },
+  {
+   "Date": "Dec 11 2026",
+   "Close": "70.760002",
+   "Adj Close": "70.76",
+   "Volume": "365100"
   }
  ]
 }

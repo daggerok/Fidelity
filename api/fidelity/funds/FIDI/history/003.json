@@ -2,7 +2,7 @@
  "ticker": "FIDI",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2230,
+ "totalRows": 2233,
  "headers": [
   "Date",
   "Close",
@@ -1389,6 +1389,24 @@
    "Close": "28.59",
    "Adj Close": "28.59",
    "Volume": "47700"
+  },
+  {
+   "Date": "Dec 09 2026",
+   "Close": "28.65",
+   "Adj Close": "28.65",
+   "Volume": "105200"
+  },
+  {
+   "Date": "Dec 10 2026",
+   "Close": "27.870001",
+   "Adj Close": "27.87",
+   "Volume": "162800"
+  },
+  {
+   "Date": "Dec 11 2026",
+   "Close": "27.700001",
+   "Adj Close": "27.7",
+   "Volume": "43000"
   }
  ]
 }

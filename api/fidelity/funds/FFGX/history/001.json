@@ -2,7 +2,7 @@
  "ticker": "FFGX",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 512,
+ "totalRows": 515,
  "headers": [
   "Date",
   "Close",
@@ -3081,6 +3081,24 @@
    "Close": "31.23",
    "Adj Close": "31.23",
    "Volume": "2900"
+  },
+  {
+   "Date": "Dec 09 2026",
+   "Close": "31.414",
+   "Adj Close": "31.41",
+   "Volume": "1700"
+  },
+  {
+   "Date": "Dec 10 2026",
+   "Close": "30.403",
+   "Adj Close": "30.4",
+   "Volume": "300"
+  },
+  {
+   "Date": "Dec 11 2026",
+   "Close": "30.417999",
+   "Adj Close": "30.42",
+   "Volume": "4300"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "ticker": "FCPI",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1780,
+ "totalRows": 1783,
  "headers": [
   "Date",
   "Close",
@@ -4689,6 +4689,24 @@
    "Close": "52.849998",
    "Adj Close": "52.85",
    "Volume": "4500"
+  },
+  {
+   "Date": "Dec 09 2026",
+   "Close": "53.119999",
+   "Adj Close": "53.12",
+   "Volume": "3600"
+  },
+  {
+   "Date": "Dec 10 2026",
+   "Close": "51.549999",
+   "Adj Close": "51.55",
+   "Volume": "9700"
+  },
+  {
+   "Date": "Dec 11 2026",
+   "Close": "51.189999",
+   "Adj Close": "51.19",
+   "Volume": "12800"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "ticker": "FEMR",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 512,
+ "totalRows": 515,
  "headers": [
   "Date",
   "Close",
@@ -3081,6 +3081,24 @@
    "Close": "35.942001",
    "Adj Close": "35.94",
    "Volume": "46600"
+  },
+  {
+   "Date": "Dec 09 2026",
+   "Close": "36.310001",
+   "Adj Close": "36.31",
+   "Volume": "68300"
+  },
+  {
+   "Date": "Dec 10 2026",
+   "Close": "35.117001",
+   "Adj Close": "35.12",
+   "Volume": "44000"
+  },
+  {
+   "Date": "Dec 11 2026",
+   "Close": "35.280998",
+   "Adj Close": "35.28",
+   "Volume": "27600"
   }
  ]
 }

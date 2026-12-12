@@ -2,7 +2,7 @@
  "ticker": "FCLD",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1298,
+ "totalRows": 1301,
  "headers": [
   "Date",
   "Close",
@@ -1797,6 +1797,24 @@
    "Close": "38.209999",
    "Adj Close": "38.21",
    "Volume": "26800"
+  },
+  {
+   "Date": "Dec 09 2026",
+   "Close": "37.830002",
+   "Adj Close": "37.83",
+   "Volume": "11800"
+  },
+  {
+   "Date": "Dec 10 2026",
+   "Close": "36.23",
+   "Adj Close": "36.23",
+   "Volume": "37200"
+  },
+  {
+   "Date": "Dec 11 2026",
+   "Close": "35.720001",
+   "Adj Close": "35.72",
+   "Volume": "22200"
   }
  ]
 }
