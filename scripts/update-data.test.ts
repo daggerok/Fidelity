@@ -1395,7 +1395,7 @@ describe('pipeline 5', () => {
       expect(readFileSync(historyPath, 'utf8')).toBe(published);
       expect(readFileSync(join(root, 'funds/FBND/meta.json'), 'utf8')).not.toBe(meta);
       expect(urls.some((url) => url.includes('finance/chart/FBND?') && url.includes(`period1=${last - 10 * day}&`))).toBe(true);
-      const lines = warned.filter((line) => line.startsWith('[ chart    ] FBND:'));
+      const lines = warned.filter((line) => line.startsWith('[ chart     ] FBND:'));
       expect(lines).toHaveLength(1);
       expect(lines[0]).toContain('kept the published history');
     });
