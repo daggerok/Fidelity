@@ -2,7 +2,7 @@
  "ticker": "FIVA",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2233,
+ "totalRows": 2234,
  "headers": [
   "Date",
   "Close",
@@ -1407,6 +1407,12 @@
    "Close": "36.580002",
    "Adj Close": "36.58",
    "Volume": "51400"
+  },
+  {
+   "Date": "Dec 14 2026",
+   "Close": "36.209999",
+   "Adj Close": "36.21",
+   "Volume": "34879"
   }
  ]
 }
