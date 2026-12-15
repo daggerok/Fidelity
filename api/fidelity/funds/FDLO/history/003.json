@@ -2,7 +2,7 @@
  "ticker": "FDLO",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2575,
+ "totalRows": 2576,
  "headers": [
   "Date",
   "Close",
@@ -3459,6 +3459,12 @@
    "Close": "73",
    "Adj Close": "73",
    "Volume": "256600"
+  },
+  {
+   "Date": "Dec 14 2026",
+   "Close": "72.279999",
+   "Adj Close": "72.28",
+   "Volume": "242000"
   }
  ]
 }

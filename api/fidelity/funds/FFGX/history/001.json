@@ -2,7 +2,7 @@
  "ticker": "FFGX",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 515,
+ "totalRows": 516,
  "headers": [
   "Date",
   "Close",
@@ -3099,6 +3099,12 @@
    "Close": "30.417999",
    "Adj Close": "30.42",
    "Volume": "4300"
+  },
+  {
+   "Date": "Dec 14 2026",
+   "Close": "30.054001",
+   "Adj Close": "30.05",
+   "Volume": "12800"
   }
  ]
 }

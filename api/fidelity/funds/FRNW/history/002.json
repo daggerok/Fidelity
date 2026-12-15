@@ -2,7 +2,7 @@
  "ticker": "FRNW",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1301,
+ "totalRows": 1302,
  "headers": [
   "Date",
   "Close",
@@ -1815,6 +1815,12 @@
    "Close": "18.639999",
    "Adj Close": "18.64",
    "Volume": "21900"
+  },
+  {
+   "Date": "Dec 14 2026",
+   "Close": "18.735001",
+   "Adj Close": "18.74",
+   "Volume": "34700"
   }
  ]
 }
