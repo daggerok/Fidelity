@@ -2,7 +2,7 @@
  "ticker": "FENY",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3304,
+ "totalRows": 3305,
  "headers": [
   "Date",
   "Close",
@@ -1833,6 +1833,12 @@
    "Close": "31.75",
    "Adj Close": "31.75",
    "Volume": "1409400"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "Close": "31.709999",
+   "Adj Close": "31.71",
+   "Volume": "198489"
   }
  ]
 }
