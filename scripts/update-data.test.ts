@@ -61,6 +61,7 @@ import {
   publishedAsOf,
   stalestFirst,
   mergeWindowedChart,
+  cliFlags, CLI_FLAGS_HELP,
 } from './update-data';
 import { readFileSync, mkdirSync, mkdtempSync, readdirSync, statSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
@@ -354,7 +355,9 @@ describe('controls', () => {
     expect(parseAumRange('nano')).toEqual({ min: 0, max: 10_000_000 });
     expect(parseAumRange('large')).toEqual({ min: 10_000_000_000, max: undefined });
   });
+});
 
+describe('controls 2', () => {
   test('scheduled run equals the config file defaults; keys match CONTROL_NAMES; SEC contact is the owner default', async () => {
     const file = JSON.parse(read('scripts/update-data.config.json'));
     expect(Object.keys(file).sort()).toEqual([...CONTROL_NAMES].sort());
@@ -402,6 +405,7 @@ describe('controls', () => {
     await expect(fetch('https://example.invalid')).rejects.toThrow('reset');
     expect(calls).toBe(2);
   });
+  test('cli flags set their env vars', () => { expect(cliFlags(['-l', '3', '-p', '2']).env).toEqual({ MAX_FETCHES: '3', CONCURRENCY: '2' }); expect(CLI_FLAGS_HELP).toContain('--limit'); expect(CLI_FLAGS_HELP).toContain('for tests'); });
 });
 
 // ---------------------------------------------------------------------------
