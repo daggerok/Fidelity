@@ -2,7 +2,7 @@
  "ticker": "FUTY",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3304,
+ "totalRows": 3306,
  "headers": [
   "Date",
   "Close",
@@ -1833,6 +1833,18 @@
    "Close": "54.349998",
    "Adj Close": "54.35",
    "Volume": "273200"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "Close": "53.959999",
+   "Adj Close": "53.96",
+   "Volume": "324500"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "54.049999",
+   "Adj Close": "54.05",
+   "Volume": "420600"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "ticker": "FAAA",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 211,
+ "totalRows": 213,
  "headers": [
   "Date",
   "Close",
@@ -1275,6 +1275,18 @@
    "Close": "50.43",
    "Adj Close": "50.43",
    "Volume": "94200"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "Close": "50.439999",
+   "Adj Close": "50.44",
+   "Volume": "152700"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "50.470001",
+   "Adj Close": "50.47",
+   "Volume": "95000"
   }
  ]
 }
