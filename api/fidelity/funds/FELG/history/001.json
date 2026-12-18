@@ -2,7 +2,7 @@
  "ticker": "FELG",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 771,
+ "totalRows": 773,
  "headers": [
   "Date",
   "Close",
@@ -4635,6 +4635,18 @@
    "Close": "37.91",
    "Adj Close": "37.91",
    "Volume": "1952000"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "39.66",
+   "Adj Close": "39.66",
+   "Volume": "622400"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "39.98",
+   "Adj Close": "39.98",
+   "Volume": "577192"
   }
  ]
 }

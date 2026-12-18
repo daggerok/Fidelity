@@ -2,7 +2,7 @@
  "ticker": "FESM",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 771,
+ "totalRows": 773,
  "headers": [
   "Date",
   "Close",
@@ -4635,6 +4635,18 @@
    "Close": "42.639999",
    "Adj Close": "42.64",
    "Volume": "1755500"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "43.669998",
+   "Adj Close": "43.67",
+   "Volume": "1859100"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "43.8153",
+   "Adj Close": "43.82",
+   "Volume": "678493"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "ticker": "FDIS",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3306,
+ "totalRows": 3308,
  "headers": [
   "Date",
   "Close",
@@ -1845,6 +1845,18 @@
    "Close": "97.379997",
    "Adj Close": "97.38",
    "Volume": "68700"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "99.169998",
+   "Adj Close": "99.17",
+   "Volume": "152100"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "101.024498",
+   "Adj Close": "101.02",
+   "Volume": "312338"
   }
  ]
 }
