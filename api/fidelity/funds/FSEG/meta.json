@@ -19,8 +19,8 @@
   "asOfDate": "—"
  },
  "marketPrice": {
-  "display": "$25.23",
-  "value": 25.228,
+  "display": "$25.15",
+  "value": 25.1461,
   "asOfDate": "Dec 18 2026"
  },
  "premiumDiscount": {
@@ -37,10 +37,10 @@
   "derivedFrom": "adjusted market-price closes (Yahoo chart API), not official NAV returns",
   "monthEnd": {
    "asOfDate": "Dec 18 2026",
-   "mo1": 1.33,
-   "mo1Text": "1.33%",
-   "qtd": -3.41,
-   "qtdText": "-3.41%",
+   "mo1": 1,
+   "mo1Text": "1.00%",
+   "qtd": -3.71,
+   "qtdText": "-3.71%",
    "ytd": null,
    "ytdText": "—",
    "yr1": null,
