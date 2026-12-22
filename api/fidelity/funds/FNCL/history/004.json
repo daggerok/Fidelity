@@ -2,7 +2,7 @@
  "ticker": "FNCL",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3309,
+ "totalRows": 3310,
  "headers": [
   "Date",
   "Close",
@@ -1863,6 +1863,12 @@
    "Close": "76.75",
    "Adj Close": "76.75",
    "Volume": "127300"
+  },
+  {
+   "Date": "Dec 22 2026",
+   "Close": "76.940002",
+   "Adj Close": "76.94",
+   "Volume": "77100"
   }
  ]
 }
