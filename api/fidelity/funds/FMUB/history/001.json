@@ -2,7 +2,7 @@
  "ticker": "FMUB",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 425,
+ "totalRows": 430,
  "headers": [
   "Date",
   "Close",
@@ -2559,6 +2559,36 @@
    "Close": "49.382999",
    "Adj Close": "49.38",
    "Volume": "187500"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "Close": "49.345001",
+   "Adj Close": "49.35",
+   "Volume": "309400"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "49.41",
+   "Adj Close": "49.41",
+   "Volume": "336600"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "49.312",
+   "Adj Close": "49.31",
+   "Volume": "424300"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "49.299",
+   "Adj Close": "49.3",
+   "Volume": "279700"
+  },
+  {
+   "Date": "Dec 21 2026",
+   "Close": "49.220001",
+   "Adj Close": "49.22",
+   "Volume": "362900"
   }
  ]
 }

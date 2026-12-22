@@ -2,7 +2,7 @@
  "ticker": "FMDE",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 769,
+ "totalRows": 774,
  "headers": [
   "Date",
   "Close",
@@ -4623,6 +4623,36 @@
    "Close": "39.52",
    "Adj Close": "39.52",
    "Volume": "926300"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "Close": "39.02",
+   "Adj Close": "39.02",
+   "Volume": "1505900"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "39.41",
+   "Adj Close": "39.41",
+   "Volume": "2471700"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "40.080002",
+   "Adj Close": "40.08",
+   "Volume": "1576000"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "40.360001",
+   "Adj Close": "40.36",
+   "Volume": "1440500"
+  },
+  {
+   "Date": "Dec 21 2026",
+   "Close": "40.529999",
+   "Adj Close": "40.53",
+   "Volume": "1480300"
   }
  ]
 }

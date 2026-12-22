@@ -36,9 +36,9 @@
  "returns": {
   "derivedFrom": "adjusted market-price closes (Yahoo chart API), not official NAV returns",
   "monthEnd": {
-   "asOfDate": "Nov 19 2026",
-   "mo1": 0,
-   "mo1Text": "0.00%",
+   "asOfDate": "Nov 12 2026",
+   "mo1": null,
+   "mo1Text": "—",
    "qtd": 8.27,
    "qtdText": "8.27%",
    "ytd": 4.9,
@@ -149,8 +149,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 864,
-  "asOf": "Nov 19 2026"
+  "totalRows": 859,
+  "asOf": "Nov 12 2026"
  },
  "seed": {
   "seriesId": "S000079687",

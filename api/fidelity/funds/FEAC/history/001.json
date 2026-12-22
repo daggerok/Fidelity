@@ -2,7 +2,7 @@
  "ticker": "FEAC",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 516,
+ "totalRows": 521,
  "headers": [
   "Date",
   "Close",
@@ -3105,6 +3105,36 @@
    "Close": "30.08",
    "Adj Close": "30.08",
    "Volume": "2100"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "Close": "29.607",
+   "Adj Close": "29.61",
+   "Volume": "3200"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "29.927999",
+   "Adj Close": "29.93",
+   "Volume": "6700"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "30.726",
+   "Adj Close": "30.73",
+   "Volume": "600"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "31.118",
+   "Adj Close": "31.12",
+   "Volume": "700"
+  },
+  {
+   "Date": "Dec 21 2026",
+   "Close": "31.355",
+   "Adj Close": "31.35",
+   "Volume": "1000"
   }
  ]
 }

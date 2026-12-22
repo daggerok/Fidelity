@@ -2,7 +2,7 @@
  "ticker": "FIGB",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1453,
+ "totalRows": 1458,
  "headers": [
   "Date",
   "Close",
@@ -2727,6 +2727,36 @@
    "Close": "41.830002",
    "Adj Close": "41.83",
    "Volume": "81300"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "Close": "41.849998",
+   "Adj Close": "41.85",
+   "Volume": "59200"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "41.709999",
+   "Adj Close": "41.71",
+   "Volume": "83000"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "41.5",
+   "Adj Close": "41.5",
+   "Volume": "64700"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "41.5",
+   "Adj Close": "41.5",
+   "Volume": "68400"
+  },
+  {
+   "Date": "Dec 21 2026",
+   "Close": "41.450001",
+   "Adj Close": "41.45",
+   "Volume": "65800"
   }
  ]
 }

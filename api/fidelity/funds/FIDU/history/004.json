@@ -2,7 +2,7 @@
  "ticker": "FIDU",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3304,
+ "totalRows": 3309,
  "headers": [
   "Date",
   "Close",
@@ -1833,6 +1833,36 @@
    "Close": "86.290001",
    "Adj Close": "86.29",
    "Volume": "160000"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "Close": "84.760002",
+   "Adj Close": "84.76",
+   "Volume": "217400"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "85.220001",
+   "Adj Close": "85.22",
+   "Volume": "277400"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "87.050003",
+   "Adj Close": "87.05",
+   "Volume": "198000"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "88.040001",
+   "Adj Close": "88.04",
+   "Volume": "258800"
+  },
+  {
+   "Date": "Dec 21 2026",
+   "Close": "88.839996",
+   "Adj Close": "88.84",
+   "Volume": "185000"
   }
  ]
 }

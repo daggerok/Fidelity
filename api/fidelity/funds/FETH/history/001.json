@@ -2,7 +2,7 @@
  "ticker": "FETH",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 602,
+ "totalRows": 607,
  "headers": [
   "Date",
   "Close",
@@ -3621,6 +3621,36 @@
    "Close": "14.28",
    "Adj Close": "14.28",
    "Volume": "1643300"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "Close": "13.95",
+   "Adj Close": "13.95",
+   "Volume": "2773300"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "13.46",
+   "Adj Close": "13.46",
+   "Volume": "2380100"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "14.83",
+   "Adj Close": "14.83",
+   "Volume": "3573000"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "14.91",
+   "Adj Close": "14.91",
+   "Volume": "2662000"
+  },
+  {
+   "Date": "Dec 21 2026",
+   "Close": "14.63",
+   "Adj Close": "14.63",
+   "Volume": "1986900"
   }
  ]
 }

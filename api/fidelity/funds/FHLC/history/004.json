@@ -2,7 +2,7 @@
  "ticker": "FHLC",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3304,
+ "totalRows": 3309,
  "headers": [
   "Date",
   "Close",
@@ -1833,6 +1833,36 @@
    "Close": "85.790001",
    "Adj Close": "85.79",
    "Volume": "221000"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "Close": "84.68",
+   "Adj Close": "84.68",
+   "Volume": "226700"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "85.089996",
+   "Adj Close": "85.09",
+   "Volume": "148100"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "85.860001",
+   "Adj Close": "85.86",
+   "Volume": "217300"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "85.529999",
+   "Adj Close": "85.53",
+   "Volume": "934900"
+  },
+  {
+   "Date": "Dec 21 2026",
+   "Close": "85.860001",
+   "Adj Close": "85.86",
+   "Volume": "200800"
   }
  ]
 }
