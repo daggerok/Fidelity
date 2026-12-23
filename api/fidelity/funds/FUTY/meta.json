@@ -36,23 +36,23 @@
  "returns": {
   "derivedFrom": "adjusted market-price closes (Yahoo chart API), not official NAV returns",
   "monthEnd": {
-   "asOfDate": "Dec 22 2026",
-   "mo1": 0.96,
-   "mo1Text": "0.96%",
-   "qtd": 8.22,
-   "qtdText": "8.22%",
-   "ytd": 2.66,
-   "ytdText": "2.66%",
-   "yr1": 3.01,
-   "yr1Text": "3.01%",
-   "yr3": 14.12,
-   "yr3Text": "14.12%",
-   "yr5": 7.02,
-   "yr5Text": "7.02%",
-   "yr10": 8.86,
-   "yr10Text": "8.86%",
-   "sinceInception": 9.43,
-   "sinceInceptionText": "9.43%"
+   "asOfDate": "Dec 21 2026",
+   "mo1": 0.35,
+   "mo1Text": "0.35%",
+   "qtd": 7.56,
+   "qtdText": "7.56%",
+   "ytd": 2.03,
+   "ytdText": "2.03%",
+   "yr1": 2.09,
+   "yr1Text": "2.09%",
+   "yr3": 13.89,
+   "yr3Text": "13.89%",
+   "yr5": 6.91,
+   "yr5Text": "6.91%",
+   "yr10": 8.78,
+   "yr10Text": "8.78%",
+   "sinceInception": 9.38,
+   "sinceInceptionText": "9.38%"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -300,8 +300,8 @@
    "history/004.json"
   ],
   "pageSize": 1000,
-  "totalRows": 3310,
-  "asOf": "Dec 22 2026"
+  "totalRows": 3309,
+  "asOf": "Dec 21 2026"
  },
  "seed": {
   "seriesId": "S000042571",
