@@ -4,8 +4,8 @@
  "category": "Sector",
  "source": {
   "fundPage": "https://digital.fidelity.com/prgw/digital/research/quote?stocks=FSTA",
-  "edgarFiling": "https://www.sec.gov/Archives/edgar/data/945908/000141036826097244/000141036826097244-index.htm",
-  "nportDoc": "https://www.sec.gov/Archives/edgar/data/945908/000141036826097244/primary_doc.xml",
+  "edgarFiling": "https://www.sec.gov/Archives/edgar/data/945908/000003540226008362/000003540226008362-index.htm",
+  "nportDoc": "https://www.sec.gov/Archives/edgar/data/945908/000003540226008362/primary_doc.xml",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/FSTA",
   "provider": "SEC EDGAR (N-PORT-P) + Yahoo Finance public chart API"
  },
@@ -19,40 +19,40 @@
   "asOfDate": "—"
  },
  "marketPrice": {
-  "display": "$56.12",
-  "value": 56.12,
-  "asOfDate": "Dec 22 2026"
+  "display": "$56.30",
+  "value": 56.3,
+  "asOfDate": "Dec 23 2026"
  },
  "premiumDiscount": {
   "display": "—",
   "value": null
  },
  "aum": {
-  "display": "$1,414.56 M",
-  "value": 1414563512.6100006,
-  "asOfDate": "Jul 31 2026",
+  "display": "$1,543.97 M",
+  "value": 1543971325.6400006,
+  "asOfDate": "Oct 31 2026",
   "source": "sum of reported N-PORT position values"
  },
  "returns": {
   "derivedFrom": "adjusted market-price closes (Yahoo chart API), not official NAV returns",
   "monthEnd": {
-   "asOfDate": "Dec 21 2026",
-   "mo1": -2.59,
-   "mo1Text": "-2.59%",
-   "qtd": 10.76,
-   "qtdText": "10.76%",
-   "ytd": 16.15,
-   "ytdText": "16.15%",
-   "yr1": 16.15,
-   "yr1Text": "16.15%",
-   "yr3": 10.67,
-   "yr3Text": "10.67%",
-   "yr5": 6.51,
-   "yr5Text": "6.51%",
-   "yr10": 8.54,
-   "yr10Text": "8.54%",
-   "sinceInception": 8.8,
-   "sinceInceptionText": "8.80%"
+   "asOfDate": "Dec 23 2026",
+   "mo1": -1.5,
+   "mo1Text": "-1.50%",
+   "qtd": 12,
+   "qtdText": "12.00%",
+   "ytd": 17.44,
+   "ytdText": "17.44%",
+   "yr1": 17.44,
+   "yr1Text": "17.44%",
+   "yr3": 11.08,
+   "yr3Text": "11.08%",
+   "yr5": 6.75,
+   "yr5Text": "6.75%",
+   "yr10": 8.66,
+   "yr10Text": "8.66%",
+   "sinceInception": 8.89,
+   "sinceInceptionText": "8.89%"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -301,8 +301,8 @@
    "holdings/001.json"
   ],
   "pageSize": 250,
-  "totalRows": 96,
-  "asOf": "Jul 31 2026"
+  "totalRows": 98,
+  "asOf": "Oct 31 2026"
  },
  "history": {
   "pages": [
@@ -312,14 +312,14 @@
    "history/004.json"
   ],
   "pageSize": 1000,
-  "totalRows": 3309,
-  "asOf": "Dec 21 2026"
+  "totalRows": 3310,
+  "asOf": "Dec 23 2026"
  },
  "seed": {
   "seriesId": "S000042572",
   "seriesName": "Fidelity MSCI Consumer Staples Index ETF",
   "trustCik": "0000945908",
   "trustName": "Fidelity Covington Trust",
-  "accession": "0001410368-26-097244"
+  "accession": "0000035402-26-008362"
  }
 }

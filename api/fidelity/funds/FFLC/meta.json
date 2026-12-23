@@ -4,8 +4,8 @@
  "category": "US Equity",
  "source": {
   "fundPage": "https://digital.fidelity.com/prgw/digital/research/quote?stocks=FFLC",
-  "edgarFiling": "https://www.sec.gov/Archives/edgar/data/945908/000003540226006157/000003540226006157-index.htm",
-  "nportDoc": "https://www.sec.gov/Archives/edgar/data/945908/000003540226006157/primary_doc.xml",
+  "edgarFiling": "https://www.sec.gov/Archives/edgar/data/945908/000003540226008314/000003540226008314-index.htm",
+  "nportDoc": "https://www.sec.gov/Archives/edgar/data/945908/000003540226008314/primary_doc.xml",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/FFLC",
   "provider": "SEC EDGAR (N-PORT-P) + Yahoo Finance public chart API"
  },
@@ -19,40 +19,40 @@
   "asOfDate": "—"
  },
  "marketPrice": {
-  "display": "$55.73",
-  "value": 55.73,
-  "asOfDate": "Dec 22 2026"
+  "display": "$56.05",
+  "value": 56.055,
+  "asOfDate": "Dec 23 2026"
  },
  "premiumDiscount": {
   "display": "—",
   "value": null
  },
  "aum": {
-  "display": "$1,215.10 M",
-  "value": 1215097840.53,
-  "asOfDate": "Jul 31 2026",
+  "display": "$1,251.04 M",
+  "value": 1251039244.7,
+  "asOfDate": "Oct 31 2026",
   "source": "sum of reported N-PORT position values"
  },
  "returns": {
   "derivedFrom": "adjusted market-price closes (Yahoo chart API), not official NAV returns",
   "monthEnd": {
-   "asOfDate": "Dec 21 2026",
-   "mo1": 6.12,
-   "mo1Text": "6.12%",
-   "qtd": -5.1,
-   "qtdText": "-5.10%",
-   "ytd": 5.74,
-   "ytdText": "5.74%",
-   "yr1": 4.94,
-   "yr1Text": "4.94%",
-   "yr3": 16.9,
-   "yr3Text": "16.90%",
-   "yr5": 15.01,
-   "yr5Text": "15.01%",
+   "asOfDate": "Dec 23 2026",
+   "mo1": 6.54,
+   "mo1Text": "6.54%",
+   "qtd": -4.72,
+   "qtdText": "-4.72%",
+   "ytd": 6.15,
+   "ytdText": "6.15%",
+   "yr1": 5.36,
+   "yr1Text": "5.36%",
+   "yr3": 17.06,
+   "yr3Text": "17.06%",
+   "yr5": 15.1,
+   "yr5Text": "15.10%",
    "yr10": null,
    "yr10Text": "—",
-   "sinceInception": 17.33,
-   "sinceInceptionText": "17.33%"
+   "sinceInception": 17.39,
+   "sinceInceptionText": "17.39%"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -201,8 +201,8 @@
    "holdings/001.json"
   ],
   "pageSize": 250,
-  "totalRows": 118,
-  "asOf": "Jul 31 2026"
+  "totalRows": 123,
+  "asOf": "Oct 31 2026"
  },
  "history": {
   "pages": [
@@ -210,14 +210,14 @@
    "history/002.json"
   ],
   "pageSize": 1000,
-  "totalRows": 1645,
-  "asOf": "Dec 21 2026"
+  "totalRows": 1646,
+  "asOf": "Dec 23 2026"
  },
  "seed": {
   "seriesId": "S000068174",
   "seriesName": "Fidelity Fundamental Large Cap Core ETF",
   "trustCik": "0000945908",
   "trustName": "Fidelity Covington Trust",
-  "accession": "0000035402-26-006157"
+  "accession": "0000035402-26-008314"
  }
 }

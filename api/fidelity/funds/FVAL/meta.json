@@ -4,8 +4,8 @@
  "category": "Factor",
  "source": {
   "fundPage": "https://digital.fidelity.com/prgw/digital/research/quote?stocks=FVAL",
-  "edgarFiling": "https://www.sec.gov/Archives/edgar/data/945908/000003540226006312/000003540226006312-index.htm",
-  "nportDoc": "https://www.sec.gov/Archives/edgar/data/945908/000003540226006312/primary_doc.xml",
+  "edgarFiling": "https://www.sec.gov/Archives/edgar/data/945908/000003540226008475/000003540226008475-index.htm",
+  "nportDoc": "https://www.sec.gov/Archives/edgar/data/945908/000003540226008475/primary_doc.xml",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/FVAL",
   "provider": "SEC EDGAR (N-PORT-P) + Yahoo Finance public chart API"
  },
@@ -19,40 +19,40 @@
   "asOfDate": "—"
  },
  "marketPrice": {
-  "display": "$77.70",
-  "value": 77.7,
-  "asOfDate": "Dec 22 2026"
+  "display": "$78.03",
+  "value": 78.026,
+  "asOfDate": "Dec 23 2026"
  },
  "premiumDiscount": {
   "display": "—",
   "value": null
  },
  "aum": {
-  "display": "$1,340.21 M",
-  "value": 1340214110.3500006,
-  "asOfDate": "Jul 31 2026",
+  "display": "$1,367.02 M",
+  "value": 1367015572.500001,
+  "asOfDate": "Oct 31 2026",
   "source": "sum of reported N-PORT position values"
  },
  "returns": {
   "derivedFrom": "adjusted market-price closes (Yahoo chart API), not official NAV returns",
   "monthEnd": {
-   "asOfDate": "Dec 21 2026",
-   "mo1": 3.39,
-   "mo1Text": "3.39%",
-   "qtd": -4.35,
-   "qtdText": "-4.35%",
-   "ytd": 8.52,
-   "ytdText": "8.52%",
-   "yr1": 7.63,
-   "yr1Text": "7.63%",
-   "yr3": 15.3,
-   "yr3Text": "15.30%",
-   "yr5": 10.22,
-   "yr5Text": "10.22%",
-   "yr10": 12.79,
-   "yr10Text": "12.79%",
-   "sinceInception": 13.48,
-   "sinceInceptionText": "13.48%"
+   "asOfDate": "Dec 23 2026",
+   "mo1": 4.03,
+   "mo1Text": "4.03%",
+   "qtd": -3.76,
+   "qtdText": "-3.76%",
+   "ytd": 9.19,
+   "ytdText": "9.19%",
+   "yr1": 8.3,
+   "yr1Text": "8.30%",
+   "yr3": 15.54,
+   "yr3Text": "15.54%",
+   "yr5": 10.36,
+   "yr5Text": "10.36%",
+   "yr10": 12.86,
+   "yr10Text": "12.86%",
+   "sinceInception": 13.54,
+   "sinceInceptionText": "13.54%"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -253,8 +253,8 @@
    "holdings/001.json"
   ],
   "pageSize": 250,
-  "totalRows": 128,
-  "asOf": "Jul 31 2026"
+  "totalRows": 135,
+  "asOf": "Oct 31 2026"
  },
  "history": {
   "pages": [
@@ -263,14 +263,14 @@
    "history/003.json"
   ],
   "pageSize": 1000,
-  "totalRows": 2581,
-  "asOf": "Dec 21 2026"
+  "totalRows": 2582,
+  "asOf": "Dec 23 2026"
  },
  "seed": {
   "seriesId": "S000054754",
   "seriesName": "Fidelity Value Factor ETF",
   "trustCik": "0000945908",
   "trustName": "Fidelity Covington Trust",
-  "accession": "0000035402-26-006312"
+  "accession": "0000035402-26-008475"
  }
 }

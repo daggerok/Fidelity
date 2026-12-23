@@ -4,8 +4,8 @@
  "category": "Sector",
  "source": {
   "fundPage": "https://digital.fidelity.com/prgw/digital/research/quote?stocks=FDIS",
-  "edgarFiling": "https://www.sec.gov/Archives/edgar/data/945908/000141036826097237/000141036826097237-index.htm",
-  "nportDoc": "https://www.sec.gov/Archives/edgar/data/945908/000141036826097237/primary_doc.xml",
+  "edgarFiling": "https://www.sec.gov/Archives/edgar/data/945908/000003540226008351/000003540226008351-index.htm",
+  "nportDoc": "https://www.sec.gov/Archives/edgar/data/945908/000003540226008351/primary_doc.xml",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/FDIS",
   "provider": "SEC EDGAR (N-PORT-P) + Yahoo Finance public chart API"
  },
@@ -19,40 +19,40 @@
   "asOfDate": "—"
  },
  "marketPrice": {
-  "display": "$101.33",
-  "value": 101.33,
-  "asOfDate": "Dec 22 2026"
+  "display": "$101.53",
+  "value": 101.53,
+  "asOfDate": "Dec 23 2026"
  },
  "premiumDiscount": {
   "display": "—",
   "value": null
  },
  "aum": {
-  "display": "$1,680.61 M",
-  "value": 1680614714.7399998,
-  "asOfDate": "Jul 31 2026",
+  "display": "$1,664.02 M",
+  "value": 1664024401.1699994,
+  "asOfDate": "Oct 31 2026",
   "source": "sum of reported N-PORT position values"
  },
  "returns": {
   "derivedFrom": "adjusted market-price closes (Yahoo chart API), not official NAV returns",
   "monthEnd": {
-   "asOfDate": "Dec 21 2026",
-   "mo1": 4.46,
-   "mo1Text": "4.46%",
-   "qtd": 6.82,
-   "qtdText": "6.82%",
-   "ytd": -0.25,
-   "ytdText": "-0.25%",
-   "yr1": -2.47,
-   "yr1Text": "-2.47%",
-   "yr3": 9.3,
-   "yr3Text": "9.30%",
-   "yr5": 3.75,
-   "yr5Text": "3.75%",
-   "yr10": 13.03,
-   "yr10Text": "13.03%",
-   "sinceInception": 12.16,
-   "sinceInceptionText": "12.16%"
+   "asOfDate": "Dec 23 2026",
+   "mo1": 4.93,
+   "mo1Text": "4.93%",
+   "qtd": 7.29,
+   "qtdText": "7.29%",
+   "ytd": 0.2,
+   "ytdText": "0.20%",
+   "yr1": -2.04,
+   "yr1Text": "-2.04%",
+   "yr3": 9.46,
+   "yr3Text": "9.46%",
+   "yr5": 3.84,
+   "yr5Text": "3.84%",
+   "yr10": 13.08,
+   "yr10Text": "13.08%",
+   "sinceInception": 12.19,
+   "sinceInceptionText": "12.19%"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -301,8 +301,8 @@
    "holdings/001.json"
   ],
   "pageSize": 250,
-  "totalRows": 248,
-  "asOf": "Jul 31 2026"
+  "totalRows": 241,
+  "asOf": "Oct 31 2026"
  },
  "history": {
   "pages": [
@@ -312,14 +312,14 @@
    "history/004.json"
   ],
   "pageSize": 1000,
-  "totalRows": 3309,
-  "asOf": "Dec 21 2026"
+  "totalRows": 3310,
+  "asOf": "Dec 23 2026"
  },
  "seed": {
   "seriesId": "S000042570",
   "seriesName": "Fidelity MSCI Consumer Discretionary Index ETF",
   "trustCik": "0000945908",
   "trustName": "Fidelity Covington Trust",
-  "accession": "0001410368-26-097237"
+  "accession": "0000035402-26-008351"
  }
 }

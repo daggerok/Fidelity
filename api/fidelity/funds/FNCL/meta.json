@@ -4,8 +4,8 @@
  "category": "Sector",
  "source": {
   "fundPage": "https://digital.fidelity.com/prgw/digital/research/quote?stocks=FNCL",
-  "edgarFiling": "https://www.sec.gov/Archives/edgar/data/945908/000141036826097238/000141036826097238-index.htm",
-  "nportDoc": "https://www.sec.gov/Archives/edgar/data/945908/000141036826097238/primary_doc.xml",
+  "edgarFiling": "https://www.sec.gov/Archives/edgar/data/945908/000003540226008375/000003540226008375-index.htm",
+  "nportDoc": "https://www.sec.gov/Archives/edgar/data/945908/000003540226008375/primary_doc.xml",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/FNCL",
   "provider": "SEC EDGAR (N-PORT-P) + Yahoo Finance public chart API"
  },
@@ -19,40 +19,40 @@
   "asOfDate": "—"
  },
  "marketPrice": {
-  "display": "$77.11",
-  "value": 77.11,
-  "asOfDate": "Dec 22 2026"
+  "display": "$77.49",
+  "value": 77.49,
+  "asOfDate": "Dec 23 2026"
  },
  "premiumDiscount": {
   "display": "—",
   "value": null
  },
  "aum": {
-  "display": "$2,374.00 M",
-  "value": 2373996299.3200016,
-  "asOfDate": "Jul 31 2026",
+  "display": "$2,332.71 M",
+  "value": 2332706167.4099984,
+  "asOfDate": "Oct 31 2026",
   "source": "sum of reported N-PORT position values"
  },
  "returns": {
   "derivedFrom": "adjusted market-price closes (Yahoo chart API), not official NAV returns",
   "monthEnd": {
-   "asOfDate": "Dec 21 2026",
-   "mo1": -0.08,
-   "mo1Text": "-0.08%",
-   "qtd": 1.16,
-   "qtdText": "1.16%",
-   "ytd": 0.09,
-   "ytdText": "0.09%",
-   "yr1": -1.25,
-   "yr1Text": "-1.25%",
-   "yr3": 14.75,
-   "yr3Text": "14.75%",
-   "yr5": 8.56,
-   "yr5Text": "8.56%",
-   "yr10": 10.35,
-   "yr10Text": "10.35%",
-   "sinceInception": 11.08,
-   "sinceInceptionText": "11.08%"
+   "asOfDate": "Dec 23 2026",
+   "mo1": 0.89,
+   "mo1Text": "0.89%",
+   "qtd": 2.14,
+   "qtdText": "2.14%",
+   "ytd": 1.06,
+   "ytdText": "1.06%",
+   "yr1": -0.3,
+   "yr1Text": "-0.30%",
+   "yr3": 15.12,
+   "yr3Text": "15.12%",
+   "yr5": 8.77,
+   "yr5Text": "8.77%",
+   "yr10": 10.46,
+   "yr10Text": "10.46%",
+   "sinceInception": 11.15,
+   "sinceInceptionText": "11.15%"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -306,8 +306,8 @@
    "holdings/002.json"
   ],
   "pageSize": 250,
-  "totalRows": 386,
-  "asOf": "Jul 31 2026"
+  "totalRows": 385,
+  "asOf": "Oct 31 2026"
  },
  "history": {
   "pages": [
@@ -317,14 +317,14 @@
    "history/004.json"
   ],
   "pageSize": 1000,
-  "totalRows": 3309,
-  "asOf": "Dec 21 2026"
+  "totalRows": 3310,
+  "asOf": "Dec 23 2026"
  },
  "seed": {
   "seriesId": "S000042574",
   "seriesName": "Fidelity MSCI Financials Index ETF",
   "trustCik": "0000945908",
   "trustName": "Fidelity Covington Trust",
-  "accession": "0001410368-26-097238"
+  "accession": "0000035402-26-008375"
  }
 }

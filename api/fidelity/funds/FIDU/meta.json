@@ -4,8 +4,8 @@
  "category": "Sector",
  "source": {
   "fundPage": "https://digital.fidelity.com/prgw/digital/research/quote?stocks=FIDU",
-  "edgarFiling": "https://www.sec.gov/Archives/edgar/data/945908/000141036826097241/000141036826097241-index.htm",
-  "nportDoc": "https://www.sec.gov/Archives/edgar/data/945908/000141036826097241/primary_doc.xml",
+  "edgarFiling": "https://www.sec.gov/Archives/edgar/data/945908/000003540226008373/000003540226008373-index.htm",
+  "nportDoc": "https://www.sec.gov/Archives/edgar/data/945908/000003540226008373/primary_doc.xml",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/FIDU",
   "provider": "SEC EDGAR (N-PORT-P) + Yahoo Finance public chart API"
  },
@@ -19,40 +19,40 @@
   "asOfDate": "—"
  },
  "marketPrice": {
-  "display": "$88.46",
-  "value": 88.46,
-  "asOfDate": "Dec 22 2026"
+  "display": "$89.30",
+  "value": 89.302,
+  "asOfDate": "Dec 23 2026"
  },
  "premiumDiscount": {
   "display": "—",
   "value": null
  },
  "aum": {
-  "display": "$2,302.32 M",
-  "value": 2302319663.0099998,
-  "asOfDate": "Jul 31 2026",
+  "display": "$2,311.78 M",
+  "value": 2311784566.1800003,
+  "asOfDate": "Oct 31 2026",
   "source": "sum of reported N-PORT position values"
  },
  "returns": {
   "derivedFrom": "adjusted market-price closes (Yahoo chart API), not official NAV returns",
   "monthEnd": {
-   "asOfDate": "Dec 21 2026",
-   "mo1": 7.44,
-   "mo1Text": "7.44%",
-   "qtd": -0.73,
-   "qtdText": "-0.73%",
-   "ytd": 8.53,
-   "ytdText": "8.53%",
-   "yr1": 6.82,
-   "yr1Text": "6.82%",
-   "yr3": 14.69,
-   "yr3Text": "14.69%",
-   "yr5": 11.35,
-   "yr5Text": "11.35%",
-   "yr10": 12.12,
-   "yr10Text": "12.12%",
-   "sinceInception": 11.6,
-   "sinceInceptionText": "11.60%"
+   "asOfDate": "Dec 23 2026",
+   "mo1": 7.99,
+   "mo1Text": "7.99%",
+   "qtd": -0.21,
+   "qtdText": "-0.21%",
+   "ytd": 9.09,
+   "ytdText": "9.09%",
+   "yr1": 7.37,
+   "yr1Text": "7.37%",
+   "yr3": 14.89,
+   "yr3Text": "14.89%",
+   "yr5": 11.46,
+   "yr5Text": "11.46%",
+   "yr10": 12.18,
+   "yr10Text": "12.18%",
+   "sinceInception": 11.64,
+   "sinceInceptionText": "11.64%"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -306,8 +306,8 @@
    "holdings/002.json"
   ],
   "pageSize": 250,
-  "totalRows": 364,
-  "asOf": "Jul 31 2026"
+  "totalRows": 363,
+  "asOf": "Oct 31 2026"
  },
  "history": {
   "pages": [
@@ -317,14 +317,14 @@
    "history/004.json"
   ],
   "pageSize": 1000,
-  "totalRows": 3309,
-  "asOf": "Dec 21 2026"
+  "totalRows": 3310,
+  "asOf": "Dec 23 2026"
  },
  "seed": {
   "seriesId": "S000042576",
   "seriesName": "Fidelity MSCI Industrials Index ETF",
   "trustCik": "0000945908",
   "trustName": "Fidelity Covington Trust",
-  "accession": "0001410368-26-097241"
+  "accession": "0000035402-26-008373"
  }
 }

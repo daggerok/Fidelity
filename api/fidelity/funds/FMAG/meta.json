@@ -4,8 +4,8 @@
  "category": "US Equity",
  "source": {
   "fundPage": "https://digital.fidelity.com/prgw/digital/research/quote?stocks=FMAG",
-  "edgarFiling": "https://www.sec.gov/Archives/edgar/data/945908/000003540226006180/000003540226006180-index.htm",
-  "nportDoc": "https://www.sec.gov/Archives/edgar/data/945908/000003540226006180/primary_doc.xml",
+  "edgarFiling": "https://www.sec.gov/Archives/edgar/data/945908/000003540226008361/000003540226008361-index.htm",
+  "nportDoc": "https://www.sec.gov/Archives/edgar/data/945908/000003540226008361/primary_doc.xml",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/FMAG",
   "provider": "SEC EDGAR (N-PORT-P) + Yahoo Finance public chart API"
  },
@@ -19,40 +19,40 @@
   "asOfDate": "—"
  },
  "marketPrice": {
-  "display": "$33.37",
-  "value": 33.37,
-  "asOfDate": "Dec 22 2026"
+  "display": "$33.58",
+  "value": 33.58,
+  "asOfDate": "Dec 23 2026"
  },
  "premiumDiscount": {
   "display": "—",
   "value": null
  },
  "aum": {
-  "display": "$245.68 M",
-  "value": 245677934.01999995,
-  "asOfDate": "Jul 31 2026",
+  "display": "$225.58 M",
+  "value": 225581613.00000003,
+  "asOfDate": "Oct 31 2026",
   "source": "sum of reported N-PORT position values"
  },
  "returns": {
   "derivedFrom": "adjusted market-price closes (Yahoo chart API), not official NAV returns",
   "monthEnd": {
-   "asOfDate": "Dec 21 2026",
-   "mo1": 7.97,
-   "mo1Text": "7.97%",
-   "qtd": -7.59,
-   "qtdText": "-7.59%",
-   "ytd": -1.85,
-   "ytdText": "-1.85%",
-   "yr1": -2.98,
-   "yr1Text": "-2.98%",
-   "yr3": 11.83,
-   "yr3Text": "11.83%",
-   "yr5": 6.09,
-   "yr5Text": "6.09%",
+   "asOfDate": "Dec 23 2026",
+   "mo1": 8.29,
+   "mo1Text": "8.29%",
+   "qtd": -7.31,
+   "qtdText": "-7.31%",
+   "ytd": -1.55,
+   "ytdText": "-1.55%",
+   "yr1": -2.69,
+   "yr1Text": "-2.69%",
+   "yr3": 11.94,
+   "yr3Text": "11.94%",
+   "yr5": 6.16,
+   "yr5Text": "6.16%",
    "yr10": null,
    "yr10Text": "—",
-   "sinceInception": 9.17,
-   "sinceInceptionText": "9.17%"
+   "sinceInception": 9.22,
+   "sinceInceptionText": "9.22%"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -169,8 +169,8 @@
    "holdings/001.json"
   ],
   "pageSize": 250,
-  "totalRows": 50,
-  "asOf": "Jul 31 2026"
+  "totalRows": 48,
+  "asOf": "Oct 31 2026"
  },
  "history": {
   "pages": [
@@ -178,14 +178,14 @@
    "history/002.json"
   ],
   "pageSize": 1000,
-  "totalRows": 1477,
-  "asOf": "Dec 21 2026"
+  "totalRows": 1478,
+  "asOf": "Dec 23 2026"
  },
  "seed": {
   "seriesId": "S000070234",
   "seriesName": "Fidelity Magellan ETF",
   "trustCik": "0000945908",
   "trustName": "Fidelity Covington Trust",
-  "accession": "0000035402-26-006180"
+  "accession": "0000035402-26-008361"
  }
 }

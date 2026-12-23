@@ -4,8 +4,8 @@
  "category": "Sector",
  "source": {
   "fundPage": "https://digital.fidelity.com/prgw/digital/research/quote?stocks=FENY",
-  "edgarFiling": "https://www.sec.gov/Archives/edgar/data/945908/000141036826097240/000141036826097240-index.htm",
-  "nportDoc": "https://www.sec.gov/Archives/edgar/data/945908/000141036826097240/primary_doc.xml",
+  "edgarFiling": "https://www.sec.gov/Archives/edgar/data/945908/000003540226008372/000003540226008372-index.htm",
+  "nportDoc": "https://www.sec.gov/Archives/edgar/data/945908/000003540226008372/primary_doc.xml",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/FENY",
   "provider": "SEC EDGAR (N-PORT-P) + Yahoo Finance public chart API"
  },
@@ -19,40 +19,40 @@
   "asOfDate": "—"
  },
  "marketPrice": {
-  "display": "$33.51",
-  "value": 33.51,
-  "asOfDate": "Dec 22 2026"
+  "display": "$33.59",
+  "value": 33.595,
+  "asOfDate": "Dec 23 2026"
  },
  "premiumDiscount": {
   "display": "—",
   "value": null
  },
  "aum": {
-  "display": "$2,008.12 M",
-  "value": 2008123333.3300002,
-  "asOfDate": "Jul 31 2026",
+  "display": "$2,405.67 M",
+  "value": 2405673972.2499995,
+  "asOfDate": "Oct 31 2026",
   "source": "sum of reported N-PORT position values"
  },
  "returns": {
   "derivedFrom": "adjusted market-price closes (Yahoo chart API), not official NAV returns",
   "monthEnd": {
-   "asOfDate": "Dec 21 2026",
-   "mo1": 0.76,
-   "mo1Text": "0.76%",
-   "qtd": -3.87,
-   "qtdText": "-3.87%",
-   "ytd": 36.62,
-   "ytdText": "36.62%",
-   "yr1": 37.18,
-   "yr1Text": "37.18%",
-   "yr3": 15.5,
-   "yr3Text": "15.50%",
-   "yr5": 20.76,
-   "yr5Text": "20.76%",
-   "yr10": 8.34,
-   "yr10Text": "8.34%",
-   "sinceInception": 5.65,
-   "sinceInceptionText": "5.65%"
+   "asOfDate": "Dec 23 2026",
+   "mo1": 2.53,
+   "mo1Text": "2.53%",
+   "qtd": -2.18,
+   "qtdText": "-2.18%",
+   "ytd": 39.02,
+   "ytdText": "39.02%",
+   "yr1": 39.59,
+   "yr1Text": "39.59%",
+   "yr3": 16.17,
+   "yr3Text": "16.17%",
+   "yr5": 21.18,
+   "yr5Text": "21.18%",
+   "yr10": 8.53,
+   "yr10Text": "8.53%",
+   "sinceInception": 5.79,
+   "sinceInceptionText": "5.79%"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -301,8 +301,8 @@
    "holdings/001.json"
   ],
   "pageSize": 250,
-  "totalRows": 103,
-  "asOf": "Jul 31 2026"
+  "totalRows": 104,
+  "asOf": "Oct 31 2026"
  },
  "history": {
   "pages": [
@@ -312,14 +312,14 @@
    "history/004.json"
   ],
   "pageSize": 1000,
-  "totalRows": 3309,
-  "asOf": "Dec 21 2026"
+  "totalRows": 3310,
+  "asOf": "Dec 23 2026"
  },
  "seed": {
   "seriesId": "S000042573",
   "seriesName": "Fidelity MSCI Energy Index ETF",
   "trustCik": "0000945908",
   "trustName": "Fidelity Covington Trust",
-  "accession": "0001410368-26-097240"
+  "accession": "0000035402-26-008372"
  }
 }

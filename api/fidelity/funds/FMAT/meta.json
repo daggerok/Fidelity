@@ -4,8 +4,8 @@
  "category": "Sector",
  "source": {
   "fundPage": "https://digital.fidelity.com/prgw/digital/research/quote?stocks=FMAT",
-  "edgarFiling": "https://www.sec.gov/Archives/edgar/data/945908/000141036826097235/000141036826097235-index.htm",
-  "nportDoc": "https://www.sec.gov/Archives/edgar/data/945908/000141036826097235/primary_doc.xml",
+  "edgarFiling": "https://www.sec.gov/Archives/edgar/data/945908/000003540226008371/000003540226008371-index.htm",
+  "nportDoc": "https://www.sec.gov/Archives/edgar/data/945908/000003540226008371/primary_doc.xml",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/FMAT",
   "provider": "SEC EDGAR (N-PORT-P) + Yahoo Finance public chart API"
  },
@@ -19,40 +19,40 @@
   "asOfDate": "—"
  },
  "marketPrice": {
-  "display": "$55.05",
-  "value": 55.05,
-  "asOfDate": "Dec 22 2026"
+  "display": "$55.45",
+  "value": 55.455,
+  "asOfDate": "Dec 23 2026"
  },
  "premiumDiscount": {
   "display": "—",
   "value": null
  },
  "aum": {
-  "display": "$578.32 M",
-  "value": 578320281.7499998,
-  "asOfDate": "Jul 31 2026",
+  "display": "$608.10 M",
+  "value": 608100593.12,
+  "asOfDate": "Oct 31 2026",
   "source": "sum of reported N-PORT position values"
  },
  "returns": {
   "derivedFrom": "adjusted market-price closes (Yahoo chart API), not official NAV returns",
   "monthEnd": {
-   "asOfDate": "Dec 21 2026",
-   "mo1": 3.19,
-   "mo1Text": "3.19%",
-   "qtd": -0.43,
-   "qtdText": "-0.43%",
-   "ytd": 5.26,
-   "ytdText": "5.26%",
-   "yr1": 3.85,
-   "yr1Text": "3.85%",
-   "yr3": 5.8,
-   "yr3Text": "5.80%",
-   "yr5": 3.99,
-   "yr5Text": "3.99%",
-   "yr10": 8.39,
-   "yr10Text": "8.39%",
-   "sinceInception": 7.96,
-   "sinceInceptionText": "7.96%"
+   "asOfDate": "Dec 23 2026",
+   "mo1": 3.99,
+   "mo1Text": "3.99%",
+   "qtd": 0.34,
+   "qtdText": "0.34%",
+   "ytd": 6.08,
+   "ytdText": "6.08%",
+   "yr1": 4.66,
+   "yr1Text": "4.66%",
+   "yr3": 6.07,
+   "yr3Text": "6.07%",
+   "yr5": 4.15,
+   "yr5Text": "4.15%",
+   "yr10": 8.48,
+   "yr10Text": "8.48%",
+   "sinceInception": 8.02,
+   "sinceInceptionText": "8.02%"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -301,8 +301,8 @@
    "holdings/001.json"
   ],
   "pageSize": 250,
-  "totalRows": 103,
-  "asOf": "Jul 31 2026"
+  "totalRows": 106,
+  "asOf": "Oct 31 2026"
  },
  "history": {
   "pages": [
@@ -312,14 +312,14 @@
    "history/004.json"
   ],
   "pageSize": 1000,
-  "totalRows": 3309,
-  "asOf": "Dec 21 2026"
+  "totalRows": 3310,
+  "asOf": "Dec 23 2026"
  },
  "seed": {
   "seriesId": "S000042578",
   "seriesName": "Fidelity MSCI Materials Index ETF",
   "trustCik": "0000945908",
   "trustName": "Fidelity Covington Trust",
-  "accession": "0001410368-26-097235"
+  "accession": "0000035402-26-008371"
  }
 }

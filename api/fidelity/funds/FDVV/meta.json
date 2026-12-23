@@ -4,8 +4,8 @@
  "category": "US Equity",
  "source": {
   "fundPage": "https://digital.fidelity.com/prgw/digital/research/quote?stocks=FDVV",
-  "edgarFiling": "https://www.sec.gov/Archives/edgar/data/945908/000003540226006165/000003540226006165-index.htm",
-  "nportDoc": "https://www.sec.gov/Archives/edgar/data/945908/000003540226006165/primary_doc.xml",
+  "edgarFiling": "https://www.sec.gov/Archives/edgar/data/945908/000003540226008310/000003540226008310-index.htm",
+  "nportDoc": "https://www.sec.gov/Archives/edgar/data/945908/000003540226008310/primary_doc.xml",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/FDVV",
   "provider": "SEC EDGAR (N-PORT-P) + Yahoo Finance public chart API"
  },
@@ -19,40 +19,40 @@
   "asOfDate": "—"
  },
  "marketPrice": {
-  "display": "$59.16",
-  "value": 59.16,
-  "asOfDate": "Dec 22 2026"
+  "display": "$59.52",
+  "value": 59.525,
+  "asOfDate": "Dec 23 2026"
  },
  "premiumDiscount": {
   "display": "—",
   "value": null
  },
  "aum": {
-  "display": "$10,371.97 M",
-  "value": 10371969550.339996,
-  "asOfDate": "Jul 31 2026",
+  "display": "$10,580.50 M",
+  "value": 10580500485.410002,
+  "asOfDate": "Oct 31 2026",
   "source": "sum of reported N-PORT position values"
  },
  "returns": {
   "derivedFrom": "adjusted market-price closes (Yahoo chart API), not official NAV returns",
   "monthEnd": {
-   "asOfDate": "Dec 21 2026",
-   "mo1": 1.51,
-   "mo1Text": "1.51%",
-   "qtd": -2.36,
-   "qtdText": "-2.36%",
-   "ytd": 6.67,
-   "ytdText": "6.67%",
-   "yr1": 6.39,
-   "yr1Text": "6.39%",
-   "yr3": 15.08,
-   "yr3Text": "15.08%",
-   "yr5": 11.68,
-   "yr5Text": "11.68%",
-   "yr10": 12.18,
-   "yr10Text": "12.18%",
-   "sinceInception": 12.5,
-   "sinceInceptionText": "12.50%"
+   "asOfDate": "Dec 23 2026",
+   "mo1": 2.18,
+   "mo1Text": "2.18%",
+   "qtd": -1.72,
+   "qtdText": "-1.72%",
+   "ytd": 7.38,
+   "ytdText": "7.38%",
+   "yr1": 7.09,
+   "yr1Text": "7.09%",
+   "yr3": 15.34,
+   "yr3Text": "15.34%",
+   "yr5": 11.83,
+   "yr5Text": "11.83%",
+   "yr10": 12.26,
+   "yr10Text": "12.26%",
+   "sinceInception": 12.57,
+   "sinceInceptionText": "12.57%"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -253,8 +253,8 @@
    "holdings/001.json"
   ],
   "pageSize": 250,
-  "totalRows": 99,
-  "asOf": "Jul 31 2026"
+  "totalRows": 96,
+  "asOf": "Oct 31 2026"
  },
  "history": {
   "pages": [
@@ -263,14 +263,14 @@
    "history/003.json"
   ],
   "pageSize": 1000,
-  "totalRows": 2581,
-  "asOf": "Dec 21 2026"
+  "totalRows": 2582,
+  "asOf": "Dec 23 2026"
  },
  "seed": {
   "seriesId": "S000054749",
   "seriesName": "Fidelity High Dividend ETF",
   "trustCik": "0000945908",
   "trustName": "Fidelity Covington Trust",
-  "accession": "0000035402-26-006165"
+  "accession": "0000035402-26-008310"
  }
 }

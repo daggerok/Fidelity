@@ -2,7 +2,7 @@
  "ticker": "FMUB",
  "page": 2,
  "pageSize": 250,
- "totalRows": 596,
+ "totalRows": 700,
  "headers": [
   "Name",
   "Ticker",
@@ -14,11 +14,641 @@
  ],
  "rows": [
   {
+   "Name": "WISCONSIN ST HEALTH and EDL FACSAUTH REV",
+   "Ticker": "-",
+   "Identifier": "97712JBU6",
+   "Weight": "0.0309303134",
+   "Market Value": "111910.22",
+   "Shares Held": "135000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PENNSYLVANIA ST TPK COMMN TPK",
+   "Ticker": "-",
+   "Identifier": "709225DN3",
+   "Weight": "0.0073555131",
+   "Market Value": "26613.28",
+   "Shares Held": "25000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "SALT LAKE CITY UT ARPT REV",
+   "Ticker": "-",
+   "Identifier": "795576JQ1",
+   "Weight": "0.2403554524",
+   "Market Value": "869639.8",
+   "Shares Held": "1000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PUBLIC FIN AUTH WI REVENUE",
+   "Ticker": "-",
+   "Identifier": "74442PSG1",
+   "Weight": "0.0781617433",
+   "Market Value": "282800.17",
+   "Shares Held": "340000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "INDIANA FIN AUTH HOSP REV",
+   "Ticker": "-",
+   "Identifier": "45471ATA0",
+   "Weight": "0.0910227889",
+   "Market Value": "329333.24",
+   "Shares Held": "400000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "NH HEALTH and ED FACS AUTH REV",
+   "Ticker": "-",
+   "Identifier": "6446147B9",
+   "Weight": "0.1303967157",
+   "Market Value": "471793.64",
+   "Shares Held": "485000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "ALLEGHENY CNTY PA ARPT ATH REV",
+   "Ticker": "-",
+   "Identifier": "01728LFE7",
+   "Weight": "0.0697511799",
+   "Market Value": "252369.57",
+   "Shares Held": "270000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "MIAMI-DADE CNTY FLA SEAPORT REV",
+   "Ticker": "-",
+   "Identifier": "59335KDR5",
+   "Weight": "0.1466204168",
+   "Market Value": "530493.27",
+   "Shares Held": "585000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "MIAMI BCH FL MT SINAI MED CTR",
+   "Ticker": "-",
+   "Identifier": "593211FP5",
+   "Weight": "0.0205744082",
+   "Market Value": "74441.1",
+   "Shares Held": "110000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "GRAND FORKS ND HEALTH CARE SYS REV",
+   "Ticker": "-",
+   "Identifier": "38546WCZ1",
+   "Weight": "0.1417577062",
+   "Market Value": "512899.3",
+   "Shares Held": "500000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "GRAND FORKS ND HEALTH CARE SYS REV",
+   "Ticker": "-",
+   "Identifier": "38546WDQ0",
+   "Weight": "0.0138158648",
+   "Market Value": "49987.74",
+   "Shares Held": "60000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "SUFFOLK TOB ASSET SECURITIZATION CORP NY TOB SETTLEMENT ASSET-BKD",
+   "Ticker": "-",
+   "Identifier": "864809CC0",
+   "Weight": "0.0398944401",
+   "Market Value": "144343.69",
+   "Shares Held": "175000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "STEEL PT INFRASTRUCTURE IMPT DIST CONN SPL OBLIG REV",
+   "Ticker": "-",
+   "Identifier": "85814YAD4",
+   "Weight": "0.0204992122",
+   "Market Value": "74169.03",
+   "Shares Held": "100000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "OHIO ST HOSP REV",
+   "Ticker": "-",
+   "Identifier": "67756CFD5",
+   "Weight": "0.0203551437",
+   "Market Value": "73647.77",
+   "Shares Held": "85000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "OHIO ST HOSP REV",
+   "Ticker": "-",
+   "Identifier": "67756CFE3",
+   "Weight": "0.1477177622",
+   "Market Value": "534463.62",
+   "Shares Held": "725000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "ILLINOIS FIN AUTHRV",
+   "Ticker": "-",
+   "Identifier": "45204FNG6",
+   "Weight": "0.0253186518",
+   "Market Value": "91606.44",
+   "Shares Held": "100000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "WISCONSIN ST HEALTH and EDL FACSAUTH REV",
+   "Ticker": "-",
+   "Identifier": "97712JDN0",
+   "Weight": "0.1318794359",
+   "Market Value": "477158.33",
+   "Shares Held": "720000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "DUBOIS PA HOSP AUTH HOSP REV",
+   "Ticker": "-",
+   "Identifier": "263804DD5",
+   "Weight": "0.0823081688",
+   "Market Value": "297802.52",
+   "Shares Held": "400000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PENNSYLVANIA HSG FIN AGY SINGLE FAMILY MTG REV FOR ISSUES DATED PRIOR TO 12/20/2017 SEE 7",
+   "Ticker": "-",
+   "Identifier": "70879QPY3",
+   "Weight": "0.2068599319",
+   "Market Value": "748448.3",
+   "Shares Held": "1000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "NATIONAL FIN AUTH N H HOSP REV",
+   "Ticker": "-",
+   "Identifier": "63609XAW0",
+   "Weight": "0.0182569775",
+   "Market Value": "66056.31",
+   "Shares Held": "100000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "TENNESSEE HSG DEV AGY RESIDENTIAL FIN PROG REV",
+   "Ticker": "-",
+   "Identifier": "8804616T0",
+   "Weight": "0.1037047867",
+   "Market Value": "375218.49",
+   "Shares Held": "545000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "INDIANA FIN AUTH EDL FACS REV",
+   "Ticker": "-",
+   "Identifier": "45470EAZ8",
+   "Weight": "0.0027996702",
+   "Market Value": "10129.6",
+   "Shares Held": "10000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "GOLDEN ST TOB SECURTZN CORP CALIF TOB SETTLEMENT REV",
+   "Ticker": "-",
+   "Identifier": "38122NB84",
+   "Weight": "0.0147943176",
+   "Market Value": "53527.92",
+   "Shares Held": "600000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "OREGON HLTH SCIENCES UNIV REV",
+   "Ticker": "-",
+   "Identifier": "685869HE2",
+   "Weight": "0.1572916165",
+   "Market Value": "569103.17",
+   "Shares Held": "655000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "CHICAGO IL BRD ED",
+   "Ticker": "-",
+   "Identifier": "167505YL4",
+   "Weight": "0.0231639262",
+   "Market Value": "83810.34",
+   "Shares Held": "100000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "WISCONSIN ST HEALTH and EDL FACSAUTH REV",
+   "Ticker": "-",
+   "Identifier": "97712JEQ2",
+   "Weight": "0.0223857613",
+   "Market Value": "80994.83",
+   "Shares Held": "100000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "ATRIUM HEALTH",
+   "Ticker": "-",
+   "Identifier": "160853VS3",
+   "Weight": "0.0111562279",
+   "Market Value": "40364.8",
+   "Shares Held": "45000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "VIRGINIA SMALL BUSINESS FING AUTH REV",
+   "Ticker": "-",
+   "Identifier": "928104PP7",
+   "Weight": "0.0517854045",
+   "Market Value": "187366.87",
+   "Shares Held": "185000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "VIRGINIA SMALL BUSINESS FING AUTH REV",
+   "Ticker": "-",
+   "Identifier": "928104PQ5",
+   "Weight": "0.0255963857",
+   "Market Value": "92611.32",
+   "Shares Held": "100000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "VIRGINIA SMALL BUSINESS FING AUTH REV",
+   "Ticker": "-",
+   "Identifier": "928104PS1",
+   "Weight": "0.0088284797",
+   "Market Value": "31942.68",
+   "Shares Held": "35000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PORT PORTLAND OR ARPT REV",
+   "Ticker": "-",
+   "Identifier": "7352402C6",
+   "Weight": "0.0654078826",
+   "Market Value": "236654.91",
+   "Shares Held": "225000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "MAIN STR NAT GAS INC GA GAS SUPPLY REV",
+   "Ticker": "-",
+   "Identifier": "56035DDX7",
+   "Weight": "0.0547945773",
+   "Market Value": "198254.48",
+   "Shares Held": "200000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PUERTO RICO COMWLTH",
+   "Ticker": "-",
+   "Identifier": "74514L3K1",
+   "Weight": "0.003786304",
+   "Market Value": "13699.38",
+   "Shares Held": "14000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PUERTO RICO COMWLTH",
+   "Ticker": "-",
+   "Identifier": "74514L3R6",
+   "Weight": "0.1015311729",
+   "Market Value": "367354.05",
+   "Shares Held": "500000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PUERTO RICO COMWLTH",
+   "Ticker": "-",
+   "Identifier": "74514L3M7",
+   "Weight": "0.0650773869",
+   "Market Value": "235459.13",
+   "Shares Held": "250000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "BREVARD CNTY FL HEALTH FAC",
+   "Ticker": "-",
+   "Identifier": "107416QP7",
+   "Weight": "0.2561343311",
+   "Market Value": "926730",
+   "Shares Held": "1000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "NEW YORK TRANSPORTATION DEVELOPMENT CORP",
+   "Ticker": "-",
+   "Identifier": "650116FJ0",
+   "Weight": "0.0101117024",
+   "Market Value": "36585.56",
+   "Shares Held": "35000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "FAIRFAX CNTY VA INDL DEV AUTHHEALTH CARE REV",
+   "Ticker": "-",
+   "Identifier": "30382VAT3",
+   "Weight": "0.2683000167",
+   "Market Value": "970747.16",
+   "Shares Held": "1050000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "GENESEE COUNTY FUNDING CORP/THE",
+   "Ticker": "-",
+   "Identifier": "371669AJ1",
+   "Weight": "0.0724659391",
+   "Market Value": "262191.95",
+   "Shares Held": "250000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "ILLINOIS ST",
+   "Ticker": "-",
+   "Identifier": "452153CX5",
+   "Weight": "0.0115699597",
+   "Market Value": "41861.74",
+   "Shares Held": "40000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "SOUTHEAST ENERGY AUTH COMMODITY SUPPLY REV ALA",
+   "Ticker": "-",
+   "Identifier": "84136FBB2",
+   "Weight": "0.2273658712",
+   "Market Value": "822641.67",
+   "Shares Held": "810000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "NEW YORK ST DORM AUTH REVS NONST SUPPORTED DEBT",
+   "Ticker": "-",
+   "Identifier": "65000BRH3",
+   "Weight": "0.1950083081",
+   "Market Value": "705567.46",
+   "Shares Held": "725000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "BLACK BELT ENERGY GAS DIST ALAGAS PROJ REV",
+   "Ticker": "-",
+   "Identifier": "09182TBL0",
+   "Weight": "0.0182426939",
+   "Market Value": "66004.63",
+   "Shares Held": "65000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "DENVER CO CITY and CNTY ARPT",
+   "Ticker": "-",
+   "Identifier": "249182QW9",
+   "Weight": "0.110740771",
+   "Market Value": "400675.67",
+   "Shares Held": "465000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "LOS ANGELES CA DEPT ARPTS REV",
+   "Ticker": "-",
+   "Identifier": "544445E54",
+   "Weight": "0.2123043639",
+   "Market Value": "768147.02",
+   "Shares Held": "715000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "CALIFORNIA ST",
+   "Ticker": "-",
+   "Identifier": "13063DZ27",
+   "Weight": "0.0696221855",
+   "Market Value": "251902.85",
+   "Shares Held": "250000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "BLACK BELT ENERGY GAS DIST ALAGAS PROJ REV",
+   "Ticker": "-",
+   "Identifier": "09182TCG0",
+   "Weight": "0.1786301189",
+   "Market Value": "646308.87",
+   "Shares Held": "630000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "NORTH DAKOTA ST HSG FIN AGY",
+   "Ticker": "-",
+   "Identifier": "658909X43",
+   "Weight": "0.0092359127",
+   "Market Value": "33416.83",
+   "Shares Held": "35000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "MAIN STR NAT GAS INC GA GAS SUPPLY REV",
+   "Ticker": "-",
+   "Identifier": "56035DEN8",
+   "Weight": "0.0566496075",
+   "Market Value": "204966.24",
+   "Shares Held": "200000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "TENNESSEE ENGY ACQ CRP GAS REV",
+   "Ticker": "-",
+   "Identifier": "880443JF4",
+   "Weight": "0.0686180565",
+   "Market Value": "248269.77",
+   "Shares Held": "245000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "SALES TAX SECURITIZATION CORPILL",
+   "Ticker": "-",
+   "Identifier": "79467BEP6",
+   "Weight": "0.0729008282",
+   "Market Value": "263765.44",
+   "Shares Held": "264000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "NEBRASKA INVT FIN AUTH SFH REV",
+   "Ticker": "-",
+   "Identifier": "63968MK73",
+   "Weight": "0.3033496062",
+   "Market Value": "1097561.5",
+   "Shares Held": "1150000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "MAIN STR NAT GAS INC GA GAS SUPPLY REV",
+   "Ticker": "-",
+   "Identifier": "56035DFC1",
+   "Weight": "0.0711429888",
+   "Market Value": "257405.33",
+   "Shares Held": "250000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "ESSEX CNTY NJ",
+   "Ticker": "-",
+   "Identifier": "296804Y35",
+   "Weight": "0.1074991335",
+   "Market Value": "388946.97",
+   "Shares Held": "450000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "IOWA FIN AUTH SINGLE FAMILY MTG REV",
+   "Ticker": "-",
+   "Identifier": "4624674Q1",
+   "Weight": "0.0527404752",
+   "Market Value": "190822.45",
+   "Shares Held": "185000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "CONNECTICUT ST HSG FIN AUTH HSG MTG FIN PROG",
+   "Ticker": "-",
+   "Identifier": "20775HYY3",
+   "Weight": "0.05906416",
+   "Market Value": "213702.43",
+   "Shares Held": "205000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "MONONGALIA CTY W VA BLD CM REV",
+   "Ticker": "-",
+   "Identifier": "610218BL2",
+   "Weight": "0.0608289864",
+   "Market Value": "220087.82",
+   "Shares Held": "220000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "ILLINOIS FIN AUTH RV",
+   "Ticker": "-",
+   "Identifier": "45204EME5",
+   "Weight": "0.0083980017",
+   "Market Value": "30385.15",
+   "Shares Held": "35000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "ILLINOIS ST",
+   "Ticker": "-",
+   "Identifier": "452153FD6",
+   "Weight": "0.1437863588",
+   "Market Value": "520239.25",
+   "Shares Held": "500000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "ILLINOIS ST",
+   "Ticker": "-",
+   "Identifier": "452153FE4",
+   "Weight": "0.0925370004",
+   "Market Value": "334811.87",
+   "Shares Held": "320000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "ILLINOIS ST",
+   "Ticker": "-",
+   "Identifier": "452153GN3",
+   "Weight": "0.1104336409",
+   "Market Value": "399564.43",
+   "Shares Held": "425000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "HIGHER ED STUDENT ASSISTANCE AUTH NJ STUDENT LN REV",
+   "Ticker": "-",
+   "Identifier": "646080WW7",
+   "Weight": "0.0871162601",
+   "Market Value": "315198.87",
+   "Shares Held": "300000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "MINNEAPOLIS MINN HEALTH CARE S",
+   "Ticker": "-",
+   "Identifier": "60374VEW9",
+   "Weight": "0.0897733156",
+   "Market Value": "324812.47",
+   "Shares Held": "315000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "NEBRASKA INVT FIN AUTH SFH REV",
+   "Ticker": "-",
+   "Identifier": "63968MR43",
+   "Weight": "0.3142748757",
+   "Market Value": "1137090.66",
+   "Shares Held": "1195000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "CALIFORNIA HSG FIN AGY MUN CTFS",
+   "Ticker": "-",
+   "Identifier": "13033DAL9",
+   "Weight": "0.0264658516",
+   "Market Value": "95757.17",
+   "Shares Held": "96475.853",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "CLARK CNTY NV HWY IMPT REV",
+   "Ticker": "-",
+   "Identifier": "181000TP5",
+   "Weight": "0.1537273989",
+   "Market Value": "556207.33",
+   "Shares Held": "610000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "NEW JERSEY EDA WTR FACS REV",
+   "Ticker": "-",
+   "Identifier": "645780FT9",
+   "Weight": "0.0941087856",
+   "Market Value": "340498.81",
+   "Shares Held": "340000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "NJ ST HSG and MTG FIN AGY MFR",
+   "Ticker": "-",
+   "Identifier": "646108Z29",
+   "Weight": "0.1381925324",
+   "Market Value": "500000",
+   "Shares Held": "500000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "MAIN STR NAT GAS INC GA GAS SUPPLY REV",
+   "Ticker": "-",
+   "Identifier": "56035DFK3",
+   "Weight": "0.0157035803",
+   "Market Value": "56817.76",
+   "Shares Held": "55000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "MINNESOTA ST HIGHER ED FACS AUTH REV FOR ISSUES DTD PRIOR TO 12/29/2017 SEE 60416H",
+   "Ticker": "-",
+   "Identifier": "60416JGT1",
+   "Weight": "0.0770434175",
+   "Market Value": "278753.91",
+   "Shares Held": "300000",
+   "Asset Category": "DBT"
+  },
+  {
    "Name": "WESTOSHA CENT HIGH SCH DIST WIS",
    "Ticker": "-",
    "Identifier": "961205EF4",
-   "Weight": "0.0301620691",
-   "Market Value": "73192.21",
+   "Weight": "0.0202082091",
+   "Market Value": "73116.14",
    "Shares Held": "90000",
    "Asset Category": "DBT"
   },
@@ -26,8 +656,8 @@
    "Name": "WESTOSHA CENT HIGH SCH DIST WIS",
    "Ticker": "-",
    "Identifier": "961205EG2",
-   "Weight": "0.0195174797",
-   "Market Value": "47361.72",
+   "Weight": "0.0130549518",
+   "Market Value": "47234.65",
    "Shares Held": "60000",
    "Asset Category": "DBT"
   },
@@ -35,8 +665,8 @@
    "Name": "DES MOINES IOWA",
    "Ticker": "-",
    "Identifier": "25009XPY5",
-   "Weight": "0.0037264463",
-   "Market Value": "9042.71",
+   "Weight": "0.0025045213",
+   "Market Value": "9061.71",
    "Shares Held": "10000",
    "Asset Category": "DBT"
   },
@@ -44,26 +674,17 @@
    "Name": "HOWARD SUAMICO WI SCD",
    "Ticker": "-",
    "Identifier": "442841MW9",
-   "Weight": "0.0046404131",
-   "Market Value": "11260.57",
+   "Weight": "0.0030615616",
+   "Market Value": "11077.16",
    "Shares Held": "15000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "HOUSTON TEX FIN CORP MFHR",
-   "Ticker": "-",
-   "Identifier": "442396EL7",
-   "Weight": "0.0103023495",
-   "Market Value": "25000",
-   "Shares Held": "25000",
    "Asset Category": "DBT"
   },
   {
    "Name": "SALT LAKE CITY UT ARPT REV",
    "Ticker": "-",
    "Identifier": "795576LV7",
-   "Weight": "0.1190769042",
-   "Market Value": "288955.7",
+   "Weight": "0.07825038",
+   "Market Value": "283120.87",
    "Shares Held": "270000",
    "Asset Category": "DBT"
   },
@@ -71,8 +692,8 @@
    "Name": "SALT LAKE CITY UT ARPT REV",
    "Ticker": "-",
    "Identifier": "795576LX3",
-   "Weight": "0.0654668114",
-   "Market Value": "158863.79",
+   "Weight": "0.0428841692",
+   "Market Value": "155160.95",
    "Shares Held": "150000",
    "Asset Category": "DBT"
   },
@@ -80,17 +701,17 @@
    "Name": "NATIONAL FIN AUTH N H MUN CTFS",
    "Ticker": "-",
    "Identifier": "63607WAN4",
-   "Weight": "0.0375174273",
-   "Market Value": "91040.95",
-   "Shares Held": "96258.69",
+   "Weight": "0.0249348193",
+   "Market Value": "90217.68",
+   "Shares Held": "95904.39",
    "Asset Category": "DBT"
   },
   {
    "Name": "BLACK BELT ENERGY GAS DIST ALAGAS PROJ REV",
    "Ticker": "-",
    "Identifier": "09182TCR6",
-   "Weight": "0.2341151885",
-   "Market Value": "568111.16",
+   "Weight": "0.1549477247",
+   "Market Value": "560622.64",
    "Shares Held": "545000",
    "Asset Category": "DBT"
   },
@@ -98,8 +719,8 @@
    "Name": "GRAND PARKWAY TRANSN CORP TEX SYS TOLL REV",
    "Ticker": "-",
    "Identifier": "38611TDR5",
-   "Weight": "0.0613156033",
-   "Market Value": "148790.34",
+   "Weight": "0.0408687417",
+   "Market Value": "147868.85",
    "Shares Held": "145000",
    "Asset Category": "DBT"
   },
@@ -107,8 +728,8 @@
    "Name": "SOUTHEAST ENERGY AUTH COOP DIST ALA COMMODITY SUPPLY REV",
    "Ticker": "-",
    "Identifier": "84136GAK1",
-   "Weight": "0.1639700555",
-   "Market Value": "397894.81",
+   "Weight": "0.1081667997",
+   "Market Value": "391362.68",
    "Shares Held": "380000",
    "Asset Category": "DBT"
   },
@@ -116,8 +737,8 @@
    "Name": "CHANDLER AZ INDL DEVE AUTH IDR",
    "Ticker": "-",
    "Identifier": "158862CC4",
-   "Weight": "0.0519790331",
-   "Market Value": "126133.93",
+   "Weight": "0.0347759739",
+   "Market Value": "125824.36",
    "Shares Held": "125000",
    "Asset Category": "DBT"
   },
@@ -125,8 +746,8 @@
    "Name": "CHANDLER AZ INDL DEVE AUTH IDR",
    "Ticker": "-",
    "Identifier": "158862CD2",
-   "Weight": "0.022916336",
-   "Market Value": "55609.49",
+   "Weight": "0.0152090998",
+   "Market Value": "55028.66",
    "Shares Held": "55000",
    "Asset Category": "DBT"
   },
@@ -134,8 +755,8 @@
    "Name": "MICHIGAN FIN AUTH LTD OBLIG REV",
    "Ticker": "-",
    "Identifier": "594479JP3",
-   "Weight": "0.0832477229",
-   "Market Value": "202011.5",
+   "Weight": "0.054181804",
+   "Market Value": "196037.38",
    "Shares Held": "200000",
    "Asset Category": "DBT"
   },
@@ -143,8 +764,8 @@
    "Name": "CENTRAL PLAINS ENERGY PROJ NE GAS PROJ REV",
    "Ticker": "-",
    "Identifier": "154871CW5",
-   "Weight": "0.0577898384",
-   "Market Value": "140234.61",
+   "Weight": "0.0383635819",
+   "Market Value": "138804.83",
    "Shares Held": "135000",
    "Asset Category": "DBT"
   },
@@ -152,8 +773,8 @@
    "Name": "CALIFORNIA MUN FIN AUTH SOLID WASTE DISP REV",
    "Ticker": "-",
    "Identifier": "13048RAM9",
-   "Weight": "0.2130936936",
-   "Market Value": "517099.75",
+   "Weight": "0.1394483432",
+   "Market Value": "504543.7",
    "Shares Held": "500000",
    "Asset Category": "DBT"
   },
@@ -161,8 +782,8 @@
    "Name": "NEW HAMPSHIRE HEALTH and ED FACSAUTH REV MEMORIAL HOSP",
    "Ticker": "-",
    "Identifier": "64461XHW8",
-   "Weight": "0.0084317601",
-   "Market Value": "20460.77",
+   "Weight": "0.0056294359",
+   "Market Value": "20368.09",
    "Shares Held": "20000",
    "Asset Category": "DBT"
   },
@@ -170,8 +791,8 @@
    "Name": "METROPOLITAN PIER and EXPOSITION AUTH ILL DEDICATED ST TAX REV",
    "Ticker": "-",
    "Identifier": "592250FH2",
-   "Weight": "0.1264436157",
-   "Market Value": "306831.99",
+   "Weight": "0.0843094039",
+   "Market Value": "305043.27",
    "Shares Held": "300000",
    "Asset Category": "DBT"
   },
@@ -179,8 +800,8 @@
    "Name": "WASHINGTON ST HSG FIN COMMN NONPROFIT REV",
    "Ticker": "-",
    "Identifier": "93978LGK6",
-   "Weight": "0.0650916904",
-   "Market Value": "157953.51",
+   "Weight": "0.0434812356",
+   "Market Value": "157321.22",
    "Shares Held": "155000",
    "Asset Category": "DBT"
   },
@@ -188,8 +809,8 @@
    "Name": "WEST VIRGINIA ST HOSP FIN AUTH HOSP REV",
    "Ticker": "-",
    "Identifier": "956622X25",
-   "Weight": "0.4341179709",
-   "Market Value": "1053444.1",
+   "Weight": "0.2839249875",
+   "Market Value": "1027280.5",
    "Shares Held": "1000000",
    "Asset Category": "DBT"
   },
@@ -197,8 +818,8 @@
    "Name": "CHICAGO IL MIDWAY ARPT REV",
    "Ticker": "-",
    "Identifier": "167562RY5",
-   "Weight": "0.2216086307",
-   "Market Value": "537762.36",
+   "Weight": "0.1479685651",
+   "Market Value": "535371.06",
    "Shares Held": "490000",
    "Asset Category": "DBT"
   },
@@ -206,8 +827,8 @@
    "Name": "SAN FRANCISCO CA CITY and COUNTY AIRPORTS COMMISSION INTERNATIONAL AIRPORT REVENUE",
    "Ticker": "-",
    "Identifier": "79766DVR7",
-   "Weight": "0.1134220682",
-   "Market Value": "275233.5",
+   "Weight": "0.0749731247",
+   "Market Value": "271263.3",
    "Shares Held": "250000",
    "Asset Category": "DBT"
   },
@@ -215,8 +836,8 @@
    "Name": "KING CNTY WASH HSG AUTH REV",
    "Ticker": "-",
    "Identifier": "494762LT2",
-   "Weight": "0.3996102513",
-   "Market Value": "969706.6",
+   "Weight": "0.2641389677",
+   "Market Value": "955691.9",
    "Shares Held": "1000000",
    "Asset Category": "DBT"
   },
@@ -224,8 +845,8 @@
    "Name": "NORTH DAKOTA ST HSG FIN AGY",
    "Ticker": "-",
    "Identifier": "6589095M4",
-   "Weight": "0.0376039588",
-   "Market Value": "91250.93",
+   "Weight": "0.024915442",
+   "Market Value": "90147.57",
    "Shares Held": "85000",
    "Asset Category": "DBT"
   },
@@ -233,8 +854,8 @@
    "Name": "SOUTH DAKOTA HSG DEV AUTH",
    "Ticker": "-",
    "Identifier": "83756C6Z3",
-   "Weight": "0.0352550602",
-   "Market Value": "85551.02",
+   "Weight": "0.0233678514",
+   "Market Value": "84548.17",
    "Shares Held": "80000",
    "Asset Category": "DBT"
   },
@@ -242,17 +863,17 @@
    "Name": "OKLAHOMA HSG FIN AGY SINGLE FAMILY MTG REV",
    "Ticker": "-",
    "Identifier": "67886MD55",
-   "Weight": "0.0408468665",
-   "Market Value": "99120.27",
-   "Shares Held": "90000",
+   "Weight": "0.0255606823",
+   "Market Value": "92482.14",
+   "Shares Held": "85000",
    "Asset Category": "DBT"
   },
   {
    "Name": "NORTH CAROLINA ST ED ASSISTANCE AUTH REV",
    "Ticker": "-",
    "Identifier": "658262GQ7",
-   "Weight": "0.2338393369",
-   "Market Value": "567441.77",
+   "Weight": "0.1560609235",
+   "Market Value": "564650.35",
    "Shares Held": "550000",
    "Asset Category": "DBT"
   },
@@ -260,8 +881,8 @@
    "Name": "MISSOURI ST HSG DEV COM SF MTG",
    "Ticker": "-",
    "Identifier": "60637B7E4",
-   "Weight": "0.0318673552",
-   "Market Value": "77330.31",
+   "Weight": "0.0210100409",
+   "Market Value": "76017.28",
    "Shares Held": "70000",
    "Asset Category": "DBT"
   },
@@ -269,8 +890,8 @@
    "Name": "TRIMBLE CNTY KY ENVIRONMENTAL FACS REV",
    "Ticker": "-",
    "Identifier": "896221AE8",
-   "Weight": "0.0413369121",
-   "Market Value": "100309.43",
+   "Weight": "0.0276971664",
+   "Market Value": "100212.24",
    "Shares Held": "100000",
    "Asset Category": "DBT"
   },
@@ -278,8 +899,8 @@
    "Name": "AMERICAN MUN PWR REV",
    "Ticker": "-",
    "Identifier": "02765URP1",
-   "Weight": "0.2123408391",
-   "Market Value": "515272.85",
+   "Weight": "0.141649695",
+   "Market Value": "512508.5",
    "Shares Held": "500000",
    "Asset Category": "DBT"
   },
@@ -287,17 +908,17 @@
    "Name": "WISCONSIN HSG and EDA HSG REV",
    "Ticker": "-",
    "Identifier": "9769044P4",
-   "Weight": "0.0041226376",
-   "Market Value": "10004.12",
-   "Shares Held": "10000",
+   "Weight": "0.0013824753",
+   "Market Value": "5001.99",
+   "Shares Held": "5000",
    "Asset Category": "DBT"
   },
   {
    "Name": "KENTUCKY INC KY PUB ENERGY AUTH GAS SUPPLY REV",
    "Ticker": "-",
    "Identifier": "74440DDU5",
-   "Weight": "0.2074212859",
-   "Market Value": "503334.91",
+   "Weight": "0.1382742014",
+   "Market Value": "500295.49",
    "Shares Held": "490000",
    "Asset Category": "DBT"
   },
@@ -305,8 +926,8 @@
    "Name": "KENTUCKY INC KY PUB ENERGY AUTH GAS SUPPLY REV",
    "Ticker": "-",
    "Identifier": "74440DDV3",
-   "Weight": "0.1701858132",
-   "Market Value": "412978.16",
+   "Weight": "0.1132190191",
+   "Market Value": "409642.32",
    "Shares Held": "400000",
    "Asset Category": "DBT"
   },
@@ -314,8 +935,8 @@
    "Name": "FAIRFAX CNTY VA REDEV and HSG AUTH MULTI-FAMILY HSG REV",
    "Ticker": "-",
    "Identifier": "303833LG0",
-   "Weight": "0.0083777841",
-   "Market Value": "20329.79",
+   "Weight": "0.0055890394",
+   "Market Value": "20221.93",
    "Shares Held": "20000",
    "Asset Category": "DBT"
   },
@@ -323,8 +944,8 @@
    "Name": "WASHINGTON ST HSG FIN COMMN MULTIFAMILY HSG REV",
    "Ticker": "-",
    "Identifier": "93978PPU5",
-   "Weight": "0.0185912737",
-   "Market Value": "45114.16",
+   "Weight": "0.0124365513",
+   "Market Value": "44997.19",
    "Shares Held": "45000",
    "Asset Category": "DBT"
   },
@@ -332,17 +953,26 @@
    "Name": "NEW YORK ST HSG FIN AGY",
    "Ticker": "-",
    "Identifier": "64987JP54",
-   "Weight": "0.014429141",
-   "Market Value": "35014.2",
+   "Weight": "0.009677261",
+   "Market Value": "35013.69",
    "Shares Held": "35000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "TEXAS ST DEPT HSG and CMNTY SFR",
+   "Ticker": "-",
+   "Identifier": "88275FYW3",
+   "Weight": "0.3125555865",
+   "Market Value": "1130870.03",
+   "Shares Held": "1185000",
    "Asset Category": "DBT"
   },
   {
    "Name": "NEW HAMPSHIRE ST HSG FIN AUTH MULTI-FAMILY HSG",
    "Ticker": "-",
    "Identifier": "64469MRL7",
-   "Weight": "0.0144281355",
-   "Market Value": "35011.76",
+   "Weight": "0.0096765866",
+   "Market Value": "35011.25",
    "Shares Held": "35000",
    "Asset Category": "DBT"
   },
@@ -350,8 +980,8 @@
    "Name": "PALM BEACH CNTY FL HEALTH FACS",
    "Ticker": "-",
    "Identifier": "696507VT6",
-   "Weight": "0.0227515479",
-   "Market Value": "55209.61",
+   "Weight": "0.0149845037",
+   "Market Value": "54216.04",
    "Shares Held": "50000",
    "Asset Category": "DBT"
   },
@@ -359,8 +989,8 @@
    "Name": "MINNESOTA AGRIC and EC DEV BRD",
    "Ticker": "-",
    "Identifier": "6049203E6",
-   "Weight": "0.041921826",
-   "Market Value": "101728.8",
+   "Weight": "0.0272531925",
+   "Market Value": "98605.88",
    "Shares Held": "100000",
    "Asset Category": "DBT"
   },
@@ -368,8 +998,8 @@
    "Name": "JEFFERSON CNTY AL SWR REV",
    "Ticker": "-",
    "Identifier": "472682ZH9",
-   "Weight": "0.2182386251",
-   "Market Value": "529584.6",
+   "Weight": "0.142831711",
+   "Market Value": "516785.2",
    "Shares Held": "500000",
    "Asset Category": "DBT"
   },
@@ -377,8 +1007,8 @@
    "Name": "CONNECTICUT ST HEALTH and EDL FACS AUTH REVENUE",
    "Ticker": "-",
    "Identifier": "20775DXK3",
-   "Weight": "0.0185661071",
-   "Market Value": "45053.09",
+   "Weight": "0.0124214828",
+   "Market Value": "44942.67",
    "Shares Held": "45000",
    "Asset Category": "DBT"
   },
@@ -386,17 +1016,8 @@
    "Name": "JEA FLA WTR and SWR SYS REV",
    "Ticker": "-",
    "Identifier": "46615SEY0",
-   "Weight": "0.0216294778",
-   "Market Value": "52486.76",
-   "Shares Held": "50000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "JEA FLA WTR and SWR SYS REV",
-   "Ticker": "-",
-   "Identifier": "46615SFA1",
-   "Weight": "0.0223050358",
-   "Market Value": "54126.09",
+   "Weight": "0.0143987747",
+   "Market Value": "52096.79",
    "Shares Held": "50000",
    "Asset Category": "DBT"
   },
@@ -404,26 +1025,26 @@
    "Name": "FLORIDA HIGHER EDL FACS FING AUTH REV",
    "Ticker": "-",
    "Identifier": "34073TJE8",
-   "Weight": "0.0121883924",
-   "Market Value": "29576.73",
+   "Weight": "0.0078254617",
+   "Market Value": "28313.62",
    "Shares Held": "40000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "WASHINGTON ST",
+   "Name": "FLORIDA DEV FIN CORP HEALTHCARE FACS REV",
    "Ticker": "-",
-   "Identifier": "93974EW51",
-   "Weight": "0.0227059085",
-   "Market Value": "55098.86",
-   "Shares Held": "50000",
+   "Identifier": "34061QCV7",
+   "Weight": "0.0383528582",
+   "Market Value": "138766.03",
+   "Shares Held": "160000",
    "Asset Category": "DBT"
   },
   {
    "Name": "METRO GOV NASH and DAVID ELEC REV",
    "Ticker": "-",
    "Identifier": "592030R93",
-   "Weight": "0.0433518663",
-   "Market Value": "105198.98",
+   "Weight": "0.0282919167",
+   "Market Value": "102364.13",
    "Shares Held": "100000",
    "Asset Category": "DBT"
   },
@@ -431,8 +1052,8 @@
    "Name": "METRO GOV NASH and DAVID ELEC REV",
    "Ticker": "-",
    "Identifier": "592030S43",
-   "Weight": "0.0419502563",
-   "Market Value": "101797.79",
+   "Weight": "0.0279723188",
+   "Market Value": "101207.78",
    "Shares Held": "100000",
    "Asset Category": "DBT"
   },
@@ -440,8 +1061,8 @@
    "Name": "ALAMEDA CORRIDOR TRAN A CA RV",
    "Ticker": "-",
    "Identifier": "010869MH5",
-   "Weight": "0.0117955349",
-   "Market Value": "28623.41",
+   "Weight": "0.0075295362",
+   "Market Value": "27242.92",
    "Shares Held": "100000",
    "Asset Category": "DBT"
   },
@@ -449,8 +1070,8 @@
    "Name": "WEST HAVEN CT",
    "Ticker": "-",
    "Identifier": "953140Y53",
-   "Weight": "0.0442394343",
-   "Market Value": "107352.78",
+   "Weight": "0.0293234853",
+   "Market Value": "106096.49",
    "Shares Held": "100000",
    "Asset Category": "DBT"
   },
@@ -458,8 +1079,8 @@
    "Name": "WEST HAVEN CT",
    "Ticker": "-",
    "Identifier": "953140Y61",
-   "Weight": "0.043944853",
-   "Market Value": "106637.94",
+   "Weight": "0.0291104974",
+   "Market Value": "105325.87",
    "Shares Held": "100000",
    "Asset Category": "DBT"
   },
@@ -467,8 +1088,8 @@
    "Name": "WEST HAVEN CT",
    "Ticker": "-",
    "Identifier": "953140Y79",
-   "Weight": "0.0436103563",
-   "Market Value": "105826.24",
+   "Weight": "0.0288546201",
+   "Market Value": "104400.07",
    "Shares Held": "100000",
    "Asset Category": "DBT"
   },
@@ -476,8 +1097,8 @@
    "Name": "PHOENIX AZ INDL DEV AUTH STUDENT HSG REV",
    "Ticker": "-",
    "Identifier": "71885DDV1",
-   "Weight": "0.0316853703",
-   "Market Value": "76888.7",
+   "Weight": "0.0211947877",
+   "Market Value": "76685.72",
    "Shares Held": "75000",
    "Asset Category": "DBT"
   },
@@ -485,26 +1106,44 @@
    "Name": "KENTUCKY INC KY PUB ENERGY AUTH GAS SUPPLY REV",
    "Ticker": "-",
    "Identifier": "74440DEL4",
-   "Weight": "0.0341585771",
-   "Market Value": "82890.26",
+   "Weight": "0.0226490264",
+   "Market Value": "81947.36",
    "Shares Held": "80000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "NORTH DAKOTA ST HSG FIN AGY",
+   "Ticker": "-",
+   "Identifier": "6589096P6",
+   "Weight": "0.0144022544",
+   "Market Value": "52109.38",
+   "Shares Held": "55000",
    "Asset Category": "DBT"
   },
   {
    "Name": "BLACK BELT ENERGY GAS DIST ALAGAS PROJ REV",
    "Ticker": "-",
    "Identifier": "09182TDL8",
-   "Weight": "0.042125285",
-   "Market Value": "102222.52",
+   "Weight": "0.0280356386",
+   "Market Value": "101436.88",
    "Shares Held": "100000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "OHIO ST HSG FIN AGY RESIDENTIA L MTG REV",
+   "Ticker": "-",
+   "Identifier": "67756Q6U6",
+   "Weight": "0.0088432663",
+   "Market Value": "31996.18",
+   "Shares Held": "35000",
    "Asset Category": "DBT"
   },
   {
    "Name": "WEST VIRGINIA ECONOMIC DEV AUTH SOLD WASTE DISP FACS REV",
    "Ticker": "-",
    "Identifier": "95648VBS7",
-   "Weight": "0.0061877765",
-   "Market Value": "15015.45",
+   "Weight": "0.0041402234",
+   "Market Value": "14979.91",
    "Shares Held": "15000",
    "Asset Category": "DBT"
   },
@@ -512,8 +1151,8 @@
    "Name": "RHODE ISLAND ST STUDENT LN",
    "Ticker": "-",
    "Identifier": "762323CX9",
-   "Weight": "0.0234766231",
-   "Market Value": "56969.1",
+   "Weight": "0.0156699746",
+   "Market Value": "56696.17",
    "Shares Held": "55000",
    "Asset Category": "DBT"
   },
@@ -521,8 +1160,8 @@
    "Name": "WASHINGTON ST HIGHER ED FACS",
    "Ticker": "-",
    "Identifier": "9397816S4",
-   "Weight": "0.309101243",
-   "Market Value": "750074.64",
+   "Weight": "0.1964824742",
+   "Market Value": "710901.2",
    "Shares Held": "800000",
    "Asset Category": "DBT"
   },
@@ -530,8 +1169,8 @@
    "Name": "NEW YORK N Y CITY HSG DEV CORPMULTIFAMILY HSG REV",
    "Ticker": "-",
    "Identifier": "64972KCN3",
-   "Weight": "0.0455432584",
-   "Market Value": "110516.68",
+   "Weight": "0.0304755439",
+   "Market Value": "110264.8",
    "Shares Held": "110000",
    "Asset Category": "DBT"
   },
@@ -539,8 +1178,8 @@
    "Name": "HIGHER ED STUDENT ASSISTANCE AUTH NJ STUDENT LN REV",
    "Ticker": "-",
    "Identifier": "646080XY2",
-   "Weight": "0.0371764567",
-   "Market Value": "90213.54",
+   "Weight": "0.0248414979",
+   "Market Value": "89880.03",
    "Shares Held": "85000",
    "Asset Category": "DBT"
   },
@@ -548,8 +1187,8 @@
    "Name": "ILLINOIS ST",
    "Ticker": "-",
    "Identifier": "452153JS9",
-   "Weight": "0.0223482686",
-   "Market Value": "54231",
+   "Weight": "0.0147921425",
+   "Market Value": "53520.05",
    "Shares Held": "50000",
    "Asset Category": "DBT"
   },
@@ -557,8 +1196,8 @@
    "Name": "ILLINOIS ST",
    "Ticker": "-",
    "Identifier": "452153JU4",
-   "Weight": "0.0220668249",
-   "Market Value": "53548.04",
+   "Weight": "0.014593651",
+   "Market Value": "52801.88",
    "Shares Held": "50000",
    "Asset Category": "DBT"
   },
@@ -566,8 +1205,8 @@
    "Name": "ILLINOIS ST",
    "Ticker": "-",
    "Identifier": "452153JZ3",
-   "Weight": "0.0326731101",
-   "Market Value": "79285.58",
+   "Weight": "0.0213289699",
+   "Market Value": "77171.21",
    "Shares Held": "75000",
    "Asset Category": "DBT"
   },
@@ -575,17 +1214,26 @@
    "Name": "ILLINOIS ST",
    "Ticker": "-",
    "Identifier": "452153KG3",
-   "Weight": "0.0105144378",
-   "Market Value": "25514.66",
+   "Weight": "0.0068895168",
+   "Market Value": "24927.24",
    "Shares Held": "25000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "MONTANA ST BRD HSG SINGLE FAMILY MTG",
+   "Ticker": "-",
+   "Identifier": "61212WXP5",
+   "Weight": "0.2532172802",
+   "Market Value": "916175.7",
+   "Shares Held": "1000000",
    "Asset Category": "DBT"
   },
   {
    "Name": "SAN FRANCISCO CA CITY and COUNTY AIRPORTS COMMISSION INTERNATIONAL AIRPORT REVENUE",
    "Ticker": "-",
    "Identifier": "79766DWX3",
-   "Weight": "0.0426546692",
-   "Market Value": "103507.14",
+   "Weight": "0.0278313597",
+   "Market Value": "100697.77",
    "Shares Held": "100000",
    "Asset Category": "DBT"
   },
@@ -593,8 +1241,8 @@
    "Name": "STEEL PT INFRASTRUCTURE IMPT DIST CONN SPL OBLIG REV",
    "Ticker": "-",
    "Identifier": "85814YAE2",
-   "Weight": "0.0425308762",
-   "Market Value": "103206.74",
+   "Weight": "0.0279416124",
+   "Market Value": "101096.68",
    "Shares Held": "100000",
    "Asset Category": "DBT"
   },
@@ -602,8 +1250,8 @@
    "Name": "FLORIDA DEV FIN CORP STUDENT HSG REV",
    "Ticker": "-",
    "Identifier": "34062AAE1",
-   "Weight": "0.0390841798",
-   "Market Value": "94842.88",
+   "Weight": "0.0243259043",
+   "Market Value": "88014.54",
    "Shares Held": "100000",
    "Asset Category": "DBT"
   },
@@ -611,8 +1259,8 @@
    "Name": "HOMEWOOD ALA EDL BLDG AUTH LEASE REV",
    "Ticker": "-",
    "Identifier": "43788VAM1",
-   "Weight": "0.0837543347",
-   "Market Value": "203240.86",
+   "Weight": "0.0543835374",
+   "Market Value": "196767.28",
    "Shares Held": "200000",
    "Asset Category": "DBT"
   },
@@ -620,8 +1268,8 @@
    "Name": "SAN ANTONIO TX ELEC and GAS REV",
    "Ticker": "-",
    "Identifier": "79625GLA9",
-   "Weight": "0.2198613687",
-   "Market Value": "533522.4",
+   "Weight": "0.1436414777",
+   "Market Value": "519715.05",
    "Shares Held": "500000",
    "Asset Category": "DBT"
   },
@@ -629,8 +1277,8 @@
    "Name": "MARYLAND HEALTH and HIGHER EDUCATIONAL FACILITIES AUTHORITY",
    "Ticker": "-",
    "Identifier": "57421CFZ2",
-   "Weight": "0.0595651599",
-   "Market Value": "144542.66",
+   "Weight": "0.0382999443",
+   "Market Value": "138574.58",
    "Shares Held": "150000",
    "Asset Category": "DBT"
   },
@@ -638,8 +1286,8 @@
    "Name": "SOUTH CAROLINA ST SVC AUTH REV",
    "Ticker": "-",
    "Identifier": "8371513Y3",
-   "Weight": "0.0418868021",
-   "Market Value": "101643.81",
+   "Weight": "0.0274598097",
+   "Market Value": "99353.45",
    "Shares Held": "95000",
    "Asset Category": "DBT"
   },
@@ -647,8 +1295,8 @@
    "Name": "SOUTH CAROLINA ST SVC AUTH REV",
    "Ticker": "-",
    "Identifier": "8371514E6",
-   "Weight": "0.0128696125",
-   "Market Value": "31229.8",
+   "Weight": "0.0084143885",
+   "Market Value": "30444.44",
    "Shares Held": "30000",
    "Asset Category": "DBT"
   },
@@ -656,8 +1304,8 @@
    "Name": "SOUTH CAROLINA ST SVC AUTH REV",
    "Ticker": "-",
    "Identifier": "8371514F3",
-   "Weight": "0.0173126079",
-   "Market Value": "42011.31",
+   "Weight": "0.01130772",
+   "Market Value": "40912.92",
    "Shares Held": "40000",
    "Asset Category": "DBT"
   },
@@ -665,8 +1313,8 @@
    "Name": "SOUTH CAROLINA ST SVC AUTH REV",
    "Ticker": "-",
    "Identifier": "8371514U0",
-   "Weight": "0.0039122719",
-   "Market Value": "9493.64",
+   "Weight": "0.002498018",
+   "Market Value": "9038.18",
    "Shares Held": "10000",
    "Asset Category": "DBT"
   },
@@ -674,8 +1322,8 @@
    "Name": "SOUTH CAROLINA ST SVC AUTH REV",
    "Ticker": "-",
    "Identifier": "8371514W6",
-   "Weight": "0.0064160601",
-   "Market Value": "15569.41",
+   "Weight": "0.0041648935",
+   "Market Value": "15069.17",
    "Shares Held": "15000",
    "Asset Category": "DBT"
   },
@@ -683,8 +1331,8 @@
    "Name": "SOUTH CAROLINA ST SVC AUTH REV",
    "Ticker": "-",
    "Identifier": "8371515A3",
-   "Weight": "0.0466810375",
-   "Market Value": "113277.65",
+   "Weight": "0.0305052",
+   "Market Value": "110372.1",
    "Shares Held": "110000",
    "Asset Category": "DBT"
   },
@@ -692,8 +1340,8 @@
    "Name": "BLACK BELT ENERGY GAS DIST ALAGAS PROJ REV",
    "Ticker": "-",
    "Identifier": "09182TDU8",
-   "Weight": "0.2595717089",
-   "Market Value": "629884.74",
+   "Weight": "0.170623788",
+   "Market Value": "617340.84",
    "Shares Held": "600000",
    "Asset Category": "DBT"
   },
@@ -701,8 +1349,8 @@
    "Name": "PORT SEATTLE WA REV",
    "Ticker": "-",
    "Identifier": "7353892J6",
-   "Weight": "0.4368484727",
-   "Market Value": "1060070.02",
+   "Weight": "0.289100928",
+   "Market Value": "1046007.78",
    "Shares Held": "995000",
    "Asset Category": "DBT"
   },
@@ -710,8 +1358,8 @@
    "Name": "FAYETTE CNTY GA DEV AUTH REV",
    "Ticker": "-",
    "Identifier": "31222PAD3",
-   "Weight": "0.1385392292",
-   "Market Value": "336183.58",
+   "Weight": "0.0924575452",
+   "Market Value": "334524.39",
    "Shares Held": "325000",
    "Asset Category": "DBT"
   },
@@ -719,8 +1367,8 @@
    "Name": "FAYETTE CNTY GA DEV AUTH REV",
    "Ticker": "-",
    "Identifier": "31222PAE1",
-   "Weight": "0.1616156596",
-   "Market Value": "392181.56",
+   "Weight": "0.1078786157",
+   "Market Value": "390319.99",
    "Shares Held": "375000",
    "Asset Category": "DBT"
   },
@@ -728,8 +1376,8 @@
    "Name": "FAYETTE CNTY GA DEV AUTH REV",
    "Ticker": "-",
    "Identifier": "31222PAF8",
-   "Weight": "0.174010886",
-   "Market Value": "422260.2",
+   "Weight": "0.1161536094",
+   "Market Value": "420260.08",
    "Shares Held": "400000",
    "Asset Category": "DBT"
   },
@@ -737,17 +1385,17 @@
    "Name": "LONG ISLAND PWR AUTH NY ELEC",
    "Ticker": "-",
    "Identifier": "542691KA7",
-   "Weight": "0.102161798",
-   "Market Value": "247908.98",
-   "Shares Held": "250000",
+   "Weight": "0.0959557095",
+   "Market Value": "347181.24",
+   "Shares Held": "350000",
    "Asset Category": "DBT"
   },
   {
    "Name": "LONG ISLAND PWR AUTH NY ELEC",
    "Ticker": "-",
    "Identifier": "542691KB5",
-   "Weight": "0.0682530859",
-   "Market Value": "165625.05",
+   "Weight": "0.04579077",
+   "Market Value": "165677.44",
    "Shares Held": "170000",
    "Asset Category": "DBT"
   },
@@ -755,17 +1403,26 @@
    "Name": "DANE CNTY WIS",
    "Ticker": "-",
    "Identifier": "236092FX5",
-   "Weight": "0.3638456369",
-   "Market Value": "882919.08",
+   "Weight": "0.2445192957",
+   "Market Value": "884705.17",
    "Shares Held": "950000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "MISSOURI ST HSG DEV COM SF MTG",
+   "Ticker": "-",
+   "Identifier": "60637BWG1",
+   "Weight": "0.2191166145",
+   "Market Value": "792794.7",
+   "Shares Held": "900000",
    "Asset Category": "DBT"
   },
   {
    "Name": "CALIFORNIA CMNTY CHOICE FING AUTH CLEAN ENERGY PROJ REV",
    "Ticker": "-",
    "Identifier": "13013JEA0",
-   "Weight": "0.0588711318",
-   "Market Value": "142858.51",
+   "Weight": "0.0388774315",
+   "Market Value": "140664.01",
    "Shares Held": "140000",
    "Asset Category": "DBT"
   },
@@ -773,8 +1430,8 @@
    "Name": "INDIANA FIN AUTH EDL FACS REV",
    "Ticker": "-",
    "Identifier": "45470ECM5",
-   "Weight": "0.2171025026",
-   "Market Value": "526827.65",
+   "Weight": "0.1435678902",
+   "Market Value": "519448.8",
    "Shares Held": "500000",
    "Asset Category": "DBT"
   },
@@ -782,8 +1439,8 @@
    "Name": "INDIANA FIN AUTH EDL FACS REV",
    "Ticker": "-",
    "Identifier": "45470ECL7",
-   "Weight": "0.2159761261",
-   "Market Value": "524094.35",
+   "Weight": "0.1429980948",
+   "Market Value": "517387.2",
    "Shares Held": "500000",
    "Asset Category": "DBT"
   },
@@ -791,8 +1448,8 @@
    "Name": "CHICAGO IL OHARE INTL ARPT REV",
    "Ticker": "-",
    "Identifier": "1675934G4",
-   "Weight": "0.0088403183",
-   "Market Value": "21452.19",
+   "Weight": "0.0058020881",
+   "Market Value": "20992.77",
    "Shares Held": "20000",
    "Asset Category": "DBT"
   },
@@ -800,8 +1457,8 @@
    "Name": "CHICAGO IL OHARE INTL ARPT REV",
    "Ticker": "-",
    "Identifier": "1675934M1",
-   "Weight": "0.0215982493",
-   "Market Value": "52410.98",
+   "Weight": "0.014159779",
+   "Market Value": "51232.07",
    "Shares Held": "50000",
    "Asset Category": "DBT"
   },
@@ -809,17 +1466,26 @@
    "Name": "NORTH TX TWY AUTH REV",
    "Ticker": "-",
    "Identifier": "66285WR32",
-   "Weight": "0.2844006513",
-   "Market Value": "690135.42",
+   "Weight": "0.1872578905",
+   "Market Value": "677525.36",
    "Shares Held": "650000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "MONTGOMERY CNTY OH HEALTH CARE",
+   "Ticker": "-",
+   "Identifier": "613518DJ5",
+   "Weight": "0.0492409621",
+   "Market Value": "178160.72",
+   "Shares Held": "190000",
    "Asset Category": "DBT"
   },
   {
    "Name": "OHIO ST AIR QUALITY DEV AUTH",
    "Ticker": "-",
    "Identifier": "677525WW3",
-   "Weight": "0.0931344508",
-   "Market Value": "226002.94",
+   "Weight": "0.0621041193",
+   "Market Value": "224701.43",
    "Shares Held": "225000",
    "Asset Category": "DBT"
   },
@@ -827,8 +1493,8 @@
    "Name": "CHICAGO IL WTR REV",
    "Ticker": "-",
    "Identifier": "167736Y84",
-   "Weight": "0.2111992069",
-   "Market Value": "512502.53",
+   "Weight": "0.1408432945",
+   "Market Value": "509590.83",
    "Shares Held": "475000",
    "Asset Category": "DBT"
   },
@@ -836,8 +1502,8 @@
    "Name": "ARKANSAS ST DEV FIN AUTH HOSP REV",
    "Ticker": "-",
    "Identifier": "04109FCE6",
-   "Weight": "0.0084538607",
-   "Market Value": "20514.4",
+   "Weight": "0.0056489901",
+   "Market Value": "20438.84",
    "Shares Held": "20000",
    "Asset Category": "DBT"
   },
@@ -845,8 +1511,8 @@
    "Name": "CHARLESTON CNTY SC ARPT DIST",
    "Ticker": "-",
    "Identifier": "160070EJ3",
-   "Weight": "0.04637861",
-   "Market Value": "112543.77",
+   "Weight": "0.0306353331",
+   "Market Value": "110842.94",
    "Shares Held": "110000",
    "Asset Category": "DBT"
   },
@@ -854,8 +1520,8 @@
    "Name": "MAIN STR NAT GAS INC GA GAS SUPPLY REV",
    "Ticker": "-",
    "Identifier": "56035DHZ8",
-   "Weight": "0.0194840176",
-   "Market Value": "47280.52",
+   "Weight": "0.0128233853",
+   "Market Value": "46396.81",
    "Shares Held": "45000",
    "Asset Category": "DBT"
   },
@@ -863,8 +1529,8 @@
    "Name": "OHIO ST HIGHER EDL FAC COMMN",
    "Ticker": "-",
    "Identifier": "67756DS80",
-   "Weight": "0.0397050859",
-   "Market Value": "96349.59",
+   "Weight": "0.0249332578",
+   "Market Value": "90212.03",
    "Shares Held": "100000",
    "Asset Category": "DBT"
   },
@@ -872,8 +1538,8 @@
    "Name": "NEVADA ST",
    "Ticker": "-",
    "Identifier": "641462UZ7",
-   "Weight": "0.0304697549",
-   "Market Value": "73938.85",
+   "Weight": "0.0197732094",
+   "Market Value": "71542.25",
    "Shares Held": "85000",
    "Asset Category": "DBT"
   },
@@ -881,8 +1547,8 @@
    "Name": "SOUTHEAST ENERGY AUTHORITY A COOPERATIVE DISTRICT",
    "Ticker": "-",
    "Identifier": "84136HAH6",
-   "Weight": "0.6176288141",
-   "Market Value": "1498757.19",
+   "Weight": "0.4097471076",
+   "Market Value": "1482522.61",
    "Shares Held": "1435000",
    "Asset Category": "DBT"
   },
@@ -890,8 +1556,8 @@
    "Name": "CHICAGO IL OHARE INTL ARPT REV",
    "Ticker": "-",
    "Identifier": "1675936A5",
-   "Weight": "0.0564264708",
-   "Market Value": "136926.22",
+   "Weight": "0.0366772875",
+   "Market Value": "132703.58",
    "Shares Held": "130000",
    "Asset Category": "DBT"
   },
@@ -899,8 +1565,8 @@
    "Name": "CTSC JOBS-ECO DEV AUT",
    "Ticker": "-",
    "Identifier": "83704HAM9",
-   "Weight": "0.0822796646",
-   "Market Value": "199662.38",
+   "Weight": "0.0539457601",
+   "Market Value": "195183.34",
    "Shares Held": "200000",
    "Asset Category": "DBT"
   },
@@ -908,8 +1574,8 @@
    "Name": "NEW YORK TRANSPORTATION DEVELOPMENT CORP",
    "Ticker": "-",
    "Identifier": "650116HV1",
-   "Weight": "0.0417591931",
-   "Market Value": "101334.15",
+   "Weight": "0.0267476787",
+   "Market Value": "96776.86",
    "Shares Held": "100000",
    "Asset Category": "DBT"
   },
@@ -917,53 +1583,53 @@
    "Name": "OHIO ST HIGHER EDL FAC COMMN",
    "Ticker": "-",
    "Identifier": "67756DT30",
-   "Weight": "0.0812031433",
-   "Market Value": "197050.06",
+   "Weight": "0.0514621252",
+   "Market Value": "186197.2",
    "Shares Held": "200000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "INDIANA ST HSG and CMNTY DEV SF",
+   "Ticker": "-",
+   "Identifier": "45505T4Z1",
+   "Weight": "0.0246598963",
+   "Market Value": "89222.97",
+   "Shares Held": "95000",
    "Asset Category": "DBT"
   },
   {
    "Name": "NEW ORLEANS LA AVIATION BOARD",
    "Ticker": "-",
    "Identifier": "64763HMN2",
-   "Weight": "0.1744105265",
-   "Market Value": "423229.98",
+   "Weight": "0.1151036032",
+   "Market Value": "416461.01",
    "Shares Held": "405000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "NEBRASKA INVT FIN AUTH SFH REV",
+   "Ticker": "-",
+   "Identifier": "63968MX87",
+   "Weight": "0.2990248737",
+   "Market Value": "1081914.01",
+   "Shares Held": "1105000",
    "Asset Category": "DBT"
   },
   {
    "Name": "MAIN STR NAT GAS INC GA GAS SUPPLY REV",
    "Ticker": "-",
    "Identifier": "56035DJJ2",
-   "Weight": "0.8589132222",
-   "Market Value": "2084265.4",
+   "Weight": "0.5696918051",
+   "Market Value": "2061225",
    "Shares Held": "2000000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "CONNECTICUT ST SPL TAX OBLIG",
-   "Ticker": "-",
-   "Identifier": "207758T94",
-   "Weight": "0.4646640497",
-   "Market Value": "1127568.16",
-   "Shares Held": "1025000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "NEW JERSEY ST TRANSN TR FD AUT",
-   "Ticker": "-",
-   "Identifier": "64613CFT0",
-   "Weight": "0.0449223564",
-   "Market Value": "109009.98",
-   "Shares Held": "100000",
    "Asset Category": "DBT"
   },
   {
    "Name": "NEW JERSEY ST TRANSN TR FD AUT",
    "Ticker": "-",
    "Identifier": "64613CGH5",
-   "Weight": "0.042915467",
-   "Market Value": "104140",
+   "Weight": "0.0280996052",
+   "Market Value": "101668.32",
    "Shares Held": "100000",
    "Asset Category": "DBT"
   },
@@ -971,8 +1637,8 @@
    "Name": "NEW JERSEY ST TRANSN TR FD AUT",
    "Ticker": "-",
    "Identifier": "64613CGK8",
-   "Weight": "0.0915533287",
-   "Market Value": "222166.14",
+   "Weight": "0.0598863281",
+   "Market Value": "216677.15",
    "Shares Held": "215000",
    "Asset Category": "DBT"
   },
@@ -980,8 +1646,8 @@
    "Name": "INDEPENDENCE MET DIST NO 3 COLO",
    "Ticker": "-",
    "Identifier": "453625AD7",
-   "Weight": "0.2030636146",
-   "Market Value": "492760.45",
+   "Weight": "0.1298896486",
+   "Market Value": "469959",
    "Shares Held": "500000",
    "Asset Category": "DBT"
   },
@@ -989,17 +1655,26 @@
    "Name": "NEW HAVEN CT",
    "Ticker": "-",
    "Identifier": "645021DQ6",
-   "Weight": "0.0359196772",
-   "Market Value": "87163.8",
+   "Weight": "0.0239351539",
+   "Market Value": "86600.75",
    "Shares Held": "80000",
    "Asset Category": "DBT"
   },
   {
    "Name": "SALES TAX SECURITIZATION CORPILL",
    "Ticker": "-",
+   "Identifier": "79467BHM0",
+   "Weight": "0.294578775",
+   "Market Value": "1065827.4",
+   "Shares Held": "1000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "SALES TAX SECURITIZATION CORPILL",
+   "Ticker": "-",
    "Identifier": "79467BJB2",
-   "Weight": "0.1331773961",
-   "Market Value": "323172.39",
+   "Weight": "0.0869112929",
+   "Market Value": "314457.27",
    "Shares Held": "300000",
    "Asset Category": "DBT"
   },
@@ -1007,8 +1682,8 @@
    "Name": "CHICAGO IL",
    "Ticker": "-",
    "Identifier": "167486U31",
-   "Weight": "0.2013078676",
-   "Market Value": "488499.9",
+   "Weight": "0.1298646911",
+   "Market Value": "469868.7",
    "Shares Held": "500000",
    "Asset Category": "DBT"
   },
@@ -1016,8 +1691,8 @@
    "Name": "MIDA MOUNTAIN VILLAGE PUBLIC INFRASTRUCTURE DISTRICT",
    "Ticker": "-",
    "Identifier": "59561UAD2",
-   "Weight": "0.2115784446",
-   "Market Value": "513422.8",
+   "Weight": "0.1390209966",
+   "Market Value": "502997.5",
    "Shares Held": "500000",
    "Asset Category": "DBT"
   },
@@ -1025,8 +1700,8 @@
    "Name": "MAIN STR NAT GAS INC GA GAS SUPPLY REV",
    "Ticker": "-",
    "Identifier": "56035DJZ6",
-   "Weight": "0.2186382738",
-   "Market Value": "530554.4",
+   "Weight": "0.142794551",
+   "Market Value": "516650.75",
    "Shares Held": "500000",
    "Asset Category": "DBT"
   },
@@ -1034,26 +1709,26 @@
    "Name": "SOUTHEAST ENERGY AUTHORITY A COOPERATIVE DISTRICT",
    "Ticker": "-",
    "Identifier": "84136HBT9",
-   "Weight": "0.1302274296",
-   "Market Value": "316013.91",
+   "Weight": "0.0869711828",
+   "Market Value": "314673.96",
    "Shares Held": "310000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "DALLAS TX ISD",
+   "Name": "OHIO HOUSING FINANCE AGENCY",
    "Ticker": "-",
-   "Identifier": "235308U76",
-   "Weight": "0.0330689717",
-   "Market Value": "80246.19",
-   "Shares Held": "75000",
+   "Identifier": "67756UCJ5",
+   "Weight": "0.0284205076",
+   "Market Value": "102829.39",
+   "Shares Held": "110000",
    "Asset Category": "DBT"
   },
   {
    "Name": "HOUSTON TEX HIGHER ED FIN CORPUNIV REV",
    "Ticker": "-",
    "Identifier": "44237QAH8",
-   "Weight": "0.2830100567",
-   "Market Value": "686760.96",
+   "Weight": "0.183441021",
+   "Market Value": "663715.39",
    "Shares Held": "725000",
    "Asset Category": "DBT"
   },
@@ -1061,8 +1736,8 @@
    "Name": "HAWAII ST ARPTS SYS REV",
    "Ticker": "-",
    "Identifier": "419794L26",
-   "Weight": "0.2169021425",
-   "Market Value": "526341.45",
+   "Weight": "0.1412414051",
+   "Market Value": "511031.25",
    "Shares Held": "500000",
    "Asset Category": "DBT"
   },
@@ -1070,8 +1745,8 @@
    "Name": "SOUTH CAROLINA ST SVC AUTH REV",
    "Ticker": "-",
    "Identifier": "8371516B0",
-   "Weight": "0.309975554",
-   "Market Value": "752196.27",
+   "Weight": "0.2062857419",
+   "Market Value": "746370.8",
    "Shares Held": "700000",
    "Asset Category": "DBT"
   },
@@ -1079,17 +1754,26 @@
    "Name": "IOWA HIGHER ED LN AUTH REV",
    "Ticker": "-",
    "Identifier": "46247DBJ5",
-   "Weight": "0.1501075149",
-   "Market Value": "364255.54",
+   "Weight": "0.0953743335",
+   "Market Value": "345077.74",
    "Shares Held": "375000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "IOWA FIN AUTH SINGLE FAM MTG REv",
+   "Ticker": "-",
+   "Identifier": "46247EGR0",
+   "Weight": "0.0337492586",
+   "Market Value": "122109.56",
+   "Shares Held": "125000",
    "Asset Category": "DBT"
   },
   {
    "Name": "VIRGIN ISLANDS TRANSPORTATION and INFRASTRUCTURE CORP",
    "Ticker": "-",
    "Identifier": "927686AC9",
-   "Weight": "0.3355199616",
-   "Market Value": "814183.12",
+   "Weight": "0.2240846526",
+   "Market Value": "810769.76",
    "Shares Held": "800000",
    "Asset Category": "DBT"
   },
@@ -1097,8 +1781,8 @@
    "Name": "LANCASTER CNTY PA HOSP AUT REV",
    "Ticker": "-",
    "Identifier": "514045Y31",
-   "Weight": "0.48879528",
-   "Market Value": "1186125.75",
+   "Weight": "0.3261397687",
+   "Market Value": "1180019.51",
    "Shares Held": "1160000",
    "Asset Category": "DBT"
   },
@@ -1106,17 +1790,26 @@
    "Name": "CHARLOTTE NC ARPT REV",
    "Ticker": "-",
    "Identifier": "161036YE2",
-   "Weight": "0.2180888289",
-   "Market Value": "529221.1",
+   "Weight": "0.1418777403",
+   "Market Value": "513333.6",
    "Shares Held": "500000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "OREGON ST FACS AUTH REV",
+   "Ticker": "-",
+   "Identifier": "68608JA84",
+   "Weight": "0.2086453628",
+   "Market Value": "754908.24",
+   "Shares Held": "820000",
    "Asset Category": "DBT"
   },
   {
    "Name": "SALEM ECONOMIC DEVELOPMENT AUTHORITY",
    "Ticker": "-",
    "Identifier": "794565BK6",
-   "Weight": "0.2374196836",
-   "Market Value": "576129.95",
+   "Weight": "0.1552637599",
+   "Market Value": "561766.1",
    "Shares Held": "550000",
    "Asset Category": "DBT"
   },
@@ -1124,8 +1817,8 @@
    "Name": "FORT BEND TEX GRAND PKWY TOLL RD AUTH LTD CONTRACT TAX TOLL RD REV",
    "Ticker": "-",
    "Identifier": "346832CE6",
-   "Weight": "0.2107837626",
-   "Market Value": "511494.4",
+   "Weight": "0.1403332757",
+   "Market Value": "507745.51",
    "Shares Held": "580000",
    "Asset Category": "DBT"
   },
@@ -1133,8 +1826,8 @@
    "Name": "MADISON WI MET SCH DIST",
    "Ticker": "-",
    "Identifier": "558495RC3",
-   "Weight": "0.1299574875",
-   "Market Value": "315358.86",
+   "Weight": "0.0853103932",
+   "Market Value": "308664.99",
    "Shares Held": "300000",
    "Asset Category": "DBT"
   },
@@ -1142,26 +1835,17 @@
    "Name": "FLORIDA ST MID BAY BRIDGE AUTH",
    "Ticker": "-",
    "Identifier": "342814EG1",
-   "Weight": "0.4083629461",
-   "Market Value": "990946.16",
+   "Weight": "0.2724659992",
+   "Market Value": "985820.27",
    "Shares Held": "930000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "SEMINOLE CNTY SD SALES TAX REV",
-   "Ticker": "-",
-   "Identifier": "816696AH1",
-   "Weight": "0.340280393",
-   "Market Value": "825734.93",
-   "Shares Held": "750000",
    "Asset Category": "DBT"
   },
   {
    "Name": "PROSPER TEX INDPT SCH DIST",
    "Ticker": "-",
    "Identifier": "7436005L8",
-   "Weight": "0.1800456892",
-   "Market Value": "436904.44",
+   "Weight": "0.1200664259",
+   "Market Value": "434417.2",
    "Shares Held": "400000",
    "Asset Category": "DBT"
   },
@@ -1169,8 +1853,8 @@
    "Name": "PROSPER TEX INDPT SCH DIST",
    "Ticker": "-",
    "Identifier": "7436005M6",
-   "Weight": "0.2727574717",
-   "Market Value": "661881.72",
+   "Weight": "0.1818326064",
+   "Market Value": "657895.92",
    "Shares Held": "600000",
    "Asset Category": "DBT"
   },
@@ -1178,8 +1862,8 @@
    "Name": "INDIANA FIN AUTH HEALTH SYS REV",
    "Ticker": "-",
    "Identifier": "45470YGF2",
-   "Weight": "0.0649469878",
-   "Market Value": "157602.37",
+   "Weight": "0.0428428054",
+   "Market Value": "155011.29",
    "Shares Held": "145000",
    "Asset Category": "DBT"
   },
@@ -1187,26 +1871,17 @@
    "Name": "TACOMA WA ELEC SYS REV",
    "Ticker": "-",
    "Identifier": "873519QZ8",
-   "Weight": "0.0871501787",
-   "Market Value": "211481.32",
+   "Weight": "0.0569433496",
+   "Market Value": "206029.04",
    "Shares Held": "200000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "PENNSYLVANIA ST",
-   "Ticker": "-",
-   "Identifier": "70914P4R0",
-   "Weight": "0.4496390785",
-   "Market Value": "1091108.1",
-   "Shares Held": "1000000",
    "Asset Category": "DBT"
   },
   {
    "Name": "GARLAND TX WTR and SWR REV",
    "Ticker": "-",
    "Identifier": "366168TL6",
-   "Weight": "0.1464034082",
-   "Market Value": "355267.04",
+   "Weight": "0.097987944",
+   "Market Value": "354534.15",
    "Shares Held": "330000",
    "Asset Category": "DBT"
   },
@@ -1214,8 +1889,8 @@
    "Name": "GARLAND TX WTR and SWR REV",
    "Ticker": "-",
    "Identifier": "366168TZ5",
-   "Weight": "0.2767373022",
-   "Market Value": "671539.3",
+   "Weight": "0.1819200519",
+   "Market Value": "658212.31",
    "Shares Held": "645000",
    "Asset Category": "DBT"
   },
@@ -1223,8 +1898,8 @@
    "Name": "CHICAGO IL",
    "Ticker": "-",
    "Identifier": "167486W70",
-   "Weight": "0.2169956878",
-   "Market Value": "526568.45",
+   "Weight": "0.1410070582",
+   "Market Value": "510183.35",
    "Shares Held": "500000",
    "Asset Category": "DBT"
   },
@@ -1232,8 +1907,8 @@
    "Name": "METROPOLITAN WASH DC ARPTS ATH",
    "Ticker": "-",
    "Identifier": "592647NL1",
-   "Weight": "0.4339692874",
-   "Market Value": "1053083.3",
+   "Weight": "0.28898698",
+   "Market Value": "1045595.5",
    "Shares Held": "1000000",
    "Asset Category": "DBT"
   },
@@ -1241,26 +1916,17 @@
    "Name": "ILLINOIS FIN AUTHRV",
    "Ticker": "-",
    "Identifier": "45204FQ57",
-   "Weight": "0.1765460223",
-   "Market Value": "428412.04",
+   "Weight": "0.1158539527",
+   "Market Value": "419175.88",
    "Shares Held": "400000",
    "Asset Category": "DBT"
   },
   {
    "Name": "GEORGETOWN TEX UTIL SYS REV",
    "Ticker": "-",
-   "Identifier": "373064Y40",
-   "Weight": "0.1443380096",
-   "Market Value": "350255.08",
-   "Shares Held": "350000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "GEORGETOWN TEX UTIL SYS REV",
-   "Ticker": "-",
    "Identifier": "373064Y57",
-   "Weight": "0.2108066132",
-   "Market Value": "511549.85",
+   "Weight": "0.1405609589",
+   "Market Value": "508569.3",
    "Shares Held": "500000",
    "Asset Category": "DBT"
   },
@@ -1268,8 +1934,8 @@
    "Name": "GEORGETOWN TEX UTIL SYS REV",
    "Ticker": "-",
    "Identifier": "373064Y65",
-   "Weight": "0.258246563",
-   "Market Value": "626669.1",
+   "Weight": "0.1719713476",
+   "Market Value": "622216.5",
    "Shares Held": "600000",
    "Asset Category": "DBT"
   },
@@ -1277,8 +1943,8 @@
    "Name": "GEORGETOWN TEX UTIL SYS REV",
    "Ticker": "-",
    "Identifier": "3730642G8",
-   "Weight": "0.2435914173",
-   "Market Value": "591106.47",
+   "Weight": "0.1608144343",
+   "Market Value": "581849.22",
    "Shares Held": "570000",
    "Asset Category": "DBT"
   },
@@ -1286,8 +1952,8 @@
    "Name": "ALABAMA ST UNIVERSITY REV",
    "Ticker": "-",
    "Identifier": "010632PZ4",
-   "Weight": "0.2035584529",
-   "Market Value": "493961.24",
+   "Weight": "0.1357426662",
+   "Market Value": "491136.04",
    "Shares Held": "475000",
    "Asset Category": "DBT"
   },
@@ -1295,8 +1961,8 @@
    "Name": "FORT WORTH TEX SPL TAX REV",
    "Ticker": "-",
    "Identifier": "349507DC4",
-   "Weight": "0.1671340265",
-   "Market Value": "405572.6",
+   "Weight": "0.1113653598",
+   "Market Value": "402935.52",
    "Shares Held": "400000",
    "Asset Category": "DBT"
   },
@@ -1304,8 +1970,8 @@
    "Name": "MOBILE AL IDB POLLUTN CTL REV",
    "Ticker": "-",
    "Identifier": "607167EA7",
-   "Weight": "0.0413800419",
-   "Market Value": "100414.09",
+   "Weight": "0.0274306124",
+   "Market Value": "99247.81",
    "Shares Held": "100000",
    "Asset Category": "DBT"
   },
@@ -1313,26 +1979,17 @@
    "Name": "PHILADELPHIA PA",
    "Ticker": "-",
    "Identifier": "717813C56",
-   "Weight": "0.1458655266",
-   "Market Value": "353961.8",
+   "Weight": "0.0975734631",
+   "Market Value": "353034.5",
    "Shares Held": "330000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "LOWER COLO RIV AUTH TX REV",
-   "Ticker": "-",
-   "Identifier": "54811GQ45",
-   "Weight": "0.4282949182",
-   "Market Value": "1039313.7",
-   "Shares Held": "1000000",
    "Asset Category": "DBT"
   },
   {
    "Name": "CENTRAL PLAINS ENERGY PROJ NE GAS PROJ REV",
    "Ticker": "-",
    "Identifier": "154872AY1",
-   "Weight": "0.2168100601",
-   "Market Value": "526118",
+   "Weight": "0.1431350159",
+   "Market Value": "517882.6",
    "Shares Held": "500000",
    "Asset Category": "DBT"
   },
@@ -1340,8 +1997,8 @@
    "Name": "WEST VIRGINIA ST HOSP FIN AUTH HOSP REV",
    "Ticker": "-",
    "Identifier": "956622Z23",
-   "Weight": "0.0131792064",
-   "Market Value": "31981.07",
+   "Weight": "0.0087516667",
+   "Market Value": "31664.76",
    "Shares Held": "30000",
    "Asset Category": "DBT"
   },
@@ -1349,8 +2006,8 @@
    "Name": "UPPER TRINTY TX RGL WTR DST RV",
    "Ticker": "-",
    "Identifier": "916672Y85",
-   "Weight": "0.2145277188",
-   "Market Value": "520579.6",
+   "Weight": "0.1430192382",
+   "Market Value": "517463.7",
    "Shares Held": "500000",
    "Asset Category": "DBT"
   },
@@ -1358,8 +2015,8 @@
    "Name": "WAYNE CNTY MICH ARPT AUTH REV",
    "Ticker": "-",
    "Identifier": "944514T24",
-   "Weight": "0.2260157039",
-   "Market Value": "548456.7",
+   "Weight": "0.1497036995",
+   "Market Value": "541649.02",
    "Shares Held": "510000",
    "Asset Category": "DBT"
   },
@@ -1367,8 +2024,8 @@
    "Name": "WAYNE CNTY MICH ARPT AUTH REV",
    "Ticker": "-",
    "Identifier": "944514T32",
-   "Weight": "0.2288469667",
-   "Market Value": "555327.13",
+   "Weight": "0.1517614747",
+   "Market Value": "549094.34",
    "Shares Held": "515000",
    "Asset Category": "DBT"
   },
@@ -1376,8 +2033,8 @@
    "Name": "WAYNE CNTY MICH ARPT AUTH REV",
    "Ticker": "-",
    "Identifier": "944514U63",
-   "Weight": "0.3633727178",
-   "Market Value": "881771.48",
+   "Weight": "0.2377862294",
+   "Market Value": "860343.99",
    "Shares Held": "815000",
    "Asset Category": "DBT"
   },
@@ -1385,26 +2042,17 @@
    "Name": "SOUTHEAST ENERGY AUTHORITY A COOPERATIVE DISTRICT",
    "Ticker": "-",
    "Identifier": "84136JAL3",
-   "Weight": "0.0868355449",
-   "Market Value": "210717.82",
-   "Shares Held": "200000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "GREAT LAKES WTR AUTH MICH WTR SUPPLY SYS REV",
-   "Ticker": "-",
-   "Identifier": "39081JHU5",
-   "Weight": "0.4468422791",
-   "Market Value": "1084321.3",
-   "Shares Held": "1000000",
+   "Weight": "0.0970024184",
+   "Market Value": "350968.38",
+   "Shares Held": "335000",
    "Asset Category": "DBT"
   },
   {
    "Name": "SAN DIEGO CNTY CA REG ARPT AUTH ARPT REV",
    "Ticker": "-",
    "Identifier": "79739GSW7",
-   "Weight": "0.1572260551",
-   "Market Value": "381529.61",
+   "Weight": "0.1035160654",
+   "Market Value": "374535.67",
    "Shares Held": "350000",
    "Asset Category": "DBT"
   },
@@ -1412,8 +2060,8 @@
    "Name": "ILLINOIS FINANCE AUTHORITY",
    "Ticker": "-",
    "Identifier": "45203PAE4",
-   "Weight": "0.20915356",
-   "Market Value": "507538.5",
+   "Weight": "0.1394096078",
+   "Market Value": "504403.55",
    "Shares Held": "500000",
    "Asset Category": "DBT"
   },
@@ -1421,8 +2069,8 @@
    "Name": "POINT PHASE 1 PUBLIC INFRASTRUCTURE DISTRICT NO 1",
    "Ticker": "-",
    "Identifier": "73058EAA5",
-   "Weight": "0.2132590257",
-   "Market Value": "517500.95",
+   "Weight": "0.1414999081",
+   "Market Value": "511966.55",
    "Shares Held": "500000",
    "Asset Category": "DBT"
   },
@@ -1430,8 +2078,8 @@
    "Name": "SOUTH BUDA WTR CTL and IMPT DISTNO 1 TEX",
    "Ticker": "-",
    "Identifier": "836809MJ9",
-   "Weight": "0.1284484982",
-   "Market Value": "311697.1",
+   "Weight": "0.0824400266",
+   "Market Value": "298279.6",
    "Shares Held": "500000",
    "Asset Category": "DBT"
   },
@@ -1439,8 +2087,8 @@
    "Name": "REDMOND OR",
    "Ticker": "-",
    "Identifier": "757657ZL8",
-   "Weight": "0.3364855431",
-   "Market Value": "816526.23",
+   "Weight": "0.2221879325",
+   "Market Value": "803907.16",
    "Shares Held": "780000",
    "Asset Category": "DBT"
   },
@@ -1448,8 +2096,8 @@
    "Name": "MASSACHUSETTS DEV FIN AGY SR LIVING REV",
    "Ticker": "-",
    "Identifier": "57563WAC2",
-   "Weight": "0.1568890776",
-   "Market Value": "380711.89",
+   "Weight": "0.1006681053",
+   "Market Value": "364231.35",
    "Shares Held": "375000",
    "Asset Category": "DBT"
   },
@@ -1457,8 +2105,8 @@
    "Name": "JACKSON ST UNIV EDL BLDG CORP MS REV",
    "Ticker": "-",
    "Identifier": "468714FG0",
-   "Weight": "0.0347760669",
-   "Market Value": "84388.68",
+   "Weight": "0.0230186555",
+   "Market Value": "83284.73",
    "Shares Held": "100000",
    "Asset Category": "DBT"
   },
@@ -1466,8 +2114,8 @@
    "Name": "CALIFORNIA CMNTY CHOICE FING AUTH CLEAN ENERGY PROJ REV",
    "Ticker": "-",
    "Identifier": "13013JGR1",
-   "Weight": "0.2520171814",
-   "Market Value": "611552.69",
+   "Weight": "0.1673892564",
+   "Market Value": "605637.85",
    "Shares Held": "605000",
    "Asset Category": "DBT"
   },
@@ -1475,8 +2123,8 @@
    "Name": "NEW YORK ENERGY FINANCE DEVELOPMENT CORP",
    "Ticker": "-",
    "Identifier": "64947PAA4",
-   "Weight": "0.1110347212",
-   "Market Value": "269440.29",
+   "Weight": "0.0734848105",
+   "Market Value": "265878.37",
    "Shares Held": "265000",
    "Asset Category": "DBT"
   },
@@ -1484,17 +2132,17 @@
    "Name": "WASHINGTON ST HIGHER ED FACS",
    "Ticker": "-",
    "Identifier": "939781U57",
-   "Weight": "0.1121341797",
-   "Market Value": "272108.27",
-   "Shares Held": "310000",
+   "Weight": "0.188912044",
+   "Market Value": "683510.32",
+   "Shares Held": "810000",
    "Asset Category": "DBT"
   },
   {
    "Name": "NEW YORK ST DORM AUTH REVS NONST SUPPORTED DEBT",
    "Ticker": "-",
    "Identifier": "64990GX49",
-   "Weight": "0.0960007334",
-   "Market Value": "232958.35",
+   "Weight": "0.0621249034",
+   "Market Value": "224776.63",
    "Shares Held": "250000",
    "Asset Category": "DBT"
   },
@@ -1502,8 +2150,8 @@
    "Name": "NASHUA NH",
    "Ticker": "-",
    "Identifier": "631298FH4",
-   "Weight": "0.1861559302",
-   "Market Value": "451731.74",
+   "Weight": "0.1189693293",
+   "Market Value": "430447.75",
    "Shares Held": "650000",
    "Asset Category": "DBT"
   },
@@ -1511,8 +2159,8 @@
    "Name": "NASHUA NH",
    "Ticker": "-",
    "Identifier": "631298FC5",
-   "Weight": "0.133276241",
-   "Market Value": "323412.25",
+   "Weight": "0.0883219816",
+   "Market Value": "319561.34",
    "Shares Held": "430000",
    "Asset Category": "DBT"
   },
@@ -1520,8 +2168,8 @@
    "Name": "NASHUA NH",
    "Ticker": "-",
    "Identifier": "631298FB7",
-   "Weight": "0.1355048081",
-   "Market Value": "328820.16",
+   "Weight": "0.0901887693",
+   "Market Value": "326315.64",
    "Shares Held": "425000",
    "Asset Category": "DBT"
   },
@@ -1529,8 +2177,8 @@
    "Name": "PEA RIDGE ARK SCH DIST NO 109",
    "Ticker": "-",
    "Identifier": "704537ZE2",
-   "Weight": "0.2927022845",
-   "Market Value": "710280.42",
+   "Weight": "0.1873199666",
+   "Market Value": "677749.96",
    "Shares Held": "1115000",
    "Asset Category": "DBT"
   },
@@ -1538,8 +2186,8 @@
    "Name": "NETTLETON ARK SPL SCH DIST CRAIGHEAD CNTY",
    "Ticker": "-",
    "Identifier": "641161D43",
-   "Weight": "0.0816961643",
-   "Market Value": "198246.44",
+   "Weight": "0.053857549",
+   "Market Value": "194864.18",
    "Shares Held": "280000",
    "Asset Category": "DBT"
   },
@@ -1547,8 +2195,8 @@
    "Name": "PEA RIDGE ARK SCH DIST NO 109",
    "Ticker": "-",
    "Identifier": "704537ZY8",
-   "Weight": "0.0660735909",
-   "Market Value": "160336.22",
+   "Weight": "0.0437311264",
+   "Market Value": "158225.36",
    "Shares Held": "220000",
    "Asset Category": "DBT"
   },
@@ -1556,8 +2204,8 @@
    "Name": "PEA RIDGE ARK SCH DIST NO 109",
    "Ticker": "-",
    "Identifier": "704537ZU6",
-   "Weight": "0.0695777496",
-   "Market Value": "168839.52",
+   "Weight": "0.0466008214",
+   "Market Value": "168608.32",
    "Shares Held": "205000",
    "Asset Category": "DBT"
   },
@@ -1565,8 +2213,8 @@
    "Name": "RED RIV ED FIN CORP TEX HIGHER ED REV",
    "Ticker": "-",
    "Identifier": "756870AU5",
-   "Weight": "0.2871194867",
-   "Market Value": "696733.03",
+   "Weight": "0.1907634287",
+   "Market Value": "690208.89",
    "Shares Held": "705000",
    "Asset Category": "DBT"
   },
@@ -1574,8 +2222,8 @@
    "Name": "MONTANA ST BRD HSG SINGLE FAMILY MTG",
    "Ticker": "-",
    "Identifier": "61212WD77",
-   "Weight": "0.1184721645",
-   "Market Value": "287488.22",
+   "Weight": "0.0782145467",
+   "Market Value": "282991.22",
    "Shares Held": "265000",
    "Asset Category": "DBT"
   },
@@ -1583,8 +2231,8 @@
    "Name": "SACRAMENTO CNTY CA ARPT SYS RV",
    "Ticker": "-",
    "Identifier": "786107VU3",
-   "Weight": "0.2194933482",
-   "Market Value": "532629.35",
+   "Weight": "0.1411889611",
+   "Market Value": "510841.5",
    "Shares Held": "500000",
    "Asset Category": "DBT"
   },
@@ -1592,26 +2240,17 @@
    "Name": "SOUTH MIAMI FL HLTH FCS HSP RV",
    "Ticker": "-",
    "Identifier": "838810EM7",
-   "Weight": "0.4369598122",
-   "Market Value": "1060340.2",
+   "Weight": "0.2900797789",
+   "Market Value": "1049549.4",
    "Shares Held": "1000000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "NEBRASKA INVT FIN AUTH SINGLE FAMILY HSG REV",
-   "Ticker": "-",
-   "Identifier": "63968XDX0",
-   "Weight": "0.2254399674",
-   "Market Value": "547059.6",
-   "Shares Held": "500000",
    "Asset Category": "DBT"
   },
   {
    "Name": "UT HSG CORP MULTIFAMILY REV",
    "Ticker": "-",
    "Identifier": "917434DL3",
-   "Weight": "0.2036310062",
-   "Market Value": "494137.3",
+   "Weight": "0.1366140834",
+   "Market Value": "494288.95",
    "Shares Held": "500000",
    "Asset Category": "DBT"
   },
@@ -1619,648 +2258,9 @@
    "Name": "TENNESSEE ENGY ACQ CRP GAS REV",
    "Ticker": "-",
    "Identifier": "880443JM9",
-   "Weight": "0.1925311395",
-   "Market Value": "467202.02",
+   "Weight": "0.128179364",
+   "Market Value": "463770.95",
    "Shares Held": "450000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "NEW YORK NY CITY HEALTH and HOSP",
-   "Ticker": "-",
-   "Identifier": "649674LL0",
-   "Weight": "0.2293244064",
-   "Market Value": "556485.7",
-   "Shares Held": "500000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "TX ST DEPT HSG and CMNTY AFFRS MTG",
-   "Ticker": "-",
-   "Identifier": "882750P30",
-   "Weight": "0.2081268897",
-   "Market Value": "505047.15",
-   "Shares Held": "500000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "SOUTH DAKOTA ST HLTH and EDL FAC",
-   "Ticker": "-",
-   "Identifier": "83755VW83",
-   "Weight": "0.2207418281",
-   "Market Value": "535658.95",
-   "Shares Held": "500000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "IOWA STUDENT LN LIQUIDITY CORP",
-   "Ticker": "-",
-   "Identifier": "462590PR5",
-   "Weight": "0.2910824338",
-   "Market Value": "706349.64",
-   "Shares Held": "670000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "LOS ANGELES CA DEP WTR and PWR WTRWKS REV",
-   "Ticker": "-",
-   "Identifier": "544525Y93",
-   "Weight": "0.2166862877",
-   "Market Value": "525817.65",
-   "Shares Held": "500000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "BRAZOS TEX HIGHER ED AUTH INCSTUDENT LN PROG REV",
-   "Ticker": "-",
-   "Identifier": "10623ACV3",
-   "Weight": "0.1483904924",
-   "Market Value": "360088.96",
-   "Shares Held": "350000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "MONTANA FACILITY FIN AUTH REV",
-   "Ticker": "-",
-   "Identifier": "61204KPV7",
-   "Weight": "0.2172996277",
-   "Market Value": "527306",
-   "Shares Held": "500000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "SHELBY CNTY TENN HEALTH EDL and HSG FAC BRD HEALTH CARE REV",
-   "Ticker": "-",
-   "Identifier": "821691AD4",
-   "Weight": "0.2167690361",
-   "Market Value": "526018.45",
-   "Shares Held": "500000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "MICHIGAN FINANCE AUTHORITY",
-   "Ticker": "-",
-   "Identifier": "59447UAY6",
-   "Weight": "0.2155310852",
-   "Market Value": "523014.4",
-   "Shares Held": "500000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "PENNSYLVANIA ST TPK COMMN TPK",
-   "Ticker": "-",
-   "Identifier": "709225RH1",
-   "Weight": "0.2249226864",
-   "Market Value": "545804.35",
-   "Shares Held": "500000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "NORTH TEX HIGHER ED AUTH INC TEX ED LN REV",
-   "Ticker": "-",
-   "Identifier": "66286UAG4",
-   "Weight": "0.2127016067",
-   "Market Value": "516148.3",
-   "Shares Held": "500000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "FLORIDA HOUSING FINANCE CORP",
-   "Ticker": "-",
-   "Identifier": "34074NFU8",
-   "Weight": "0.2258023422",
-   "Market Value": "547938.95",
-   "Shares Held": "500000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "SAVANNAH GEORGIA CONVENTION CENTER AUTHORITY",
-   "Ticker": "-",
-   "Identifier": "804828AE1",
-   "Weight": "0.216558011",
-   "Market Value": "525506.37",
-   "Shares Held": "535000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "GARDEN CITY KS SALES TAX REV",
-   "Ticker": "-",
-   "Identifier": "36508AAA6",
-   "Weight": "0.1961880408",
-   "Market Value": "476075.97",
-   "Shares Held": "475000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "MISSOURI ST HSG DEV COMMN SINGLE FAMILY MTG REV",
-   "Ticker": "-",
-   "Identifier": "60637GME6",
-   "Weight": "0.2085701998",
-   "Market Value": "506122.9",
-   "Shares Held": "500000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "BLACK BELT ENERGY GAS DIST ALAGAS PROJ REV",
-   "Ticker": "-",
-   "Identifier": "09182TEW3",
-   "Weight": "0.1489269522",
-   "Market Value": "361390.75",
-   "Shares Held": "360000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "DALLAS FORT WORTH TX INTL ARPT",
-   "Ticker": "-",
-   "Identifier": "23503CFM4",
-   "Weight": "0.824097895",
-   "Market Value": "1999781.45",
-   "Shares Held": "1990000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "DALLAS FORT WORTH TX INTL ARPT",
-   "Ticker": "-",
-   "Identifier": "23503CGB7",
-   "Weight": "0.2198531475",
-   "Market Value": "533502.45",
-   "Shares Held": "500000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "DALLAS FORT WORTH TX INTL ARPT",
-   "Ticker": "-",
-   "Identifier": "23503CGJ0",
-   "Weight": "0.4303304976",
-   "Market Value": "1044253.3",
-   "Shares Held": "1000000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "HAMILTON CNTY OHIO HEALTH CAREREV",
-   "Ticker": "-",
-   "Identifier": "40727RDB1",
-   "Weight": "0.1849875696",
-   "Market Value": "448896.56",
-   "Shares Held": "425000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "CHICAGO IL BRD ED",
-   "Ticker": "-",
-   "Identifier": "167505ZL3",
-   "Weight": "0.4285824773",
-   "Market Value": "1040011.5",
-   "Shares Held": "1000000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "SOUTHEAST ENERGY AUTHORITY A COOPERATIVE DISTRICT",
-   "Ticker": "-",
-   "Identifier": "84136HCP6",
-   "Weight": "0.2837280274",
-   "Market Value": "688503.21",
-   "Shares Held": "650000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "CALIFORNIA CMNTY CHOICE FING AUTH CLEAN ENERGY PROJ REV",
-   "Ticker": "-",
-   "Identifier": "13013JGT7",
-   "Weight": "0.2116134726",
-   "Market Value": "513507.8",
-   "Shares Held": "500000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "VILLAGE MET DIST COLO",
-   "Ticker": "-",
-   "Identifier": "92708CAD7",
-   "Weight": "0.2076120195",
-   "Market Value": "503797.75",
-   "Shares Held": "500000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "FLORIDA DEV FIN CORP SOLID WASTE DISP REV",
-   "Ticker": "-",
-   "Identifier": "34061XAH5",
-   "Weight": "0.2062850768",
-   "Market Value": "500577.75",
-   "Shares Held": "500000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "ARIZONA ST INDL DEV AUTH MULTIFAMILY HSG REV",
-   "Ticker": "-",
-   "Identifier": "04062PDH1",
-   "Weight": "0.0746947989",
-   "Market Value": "181256.71",
-   "Shares Held": "184000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "BLACK BELT ENERGY GAS DIST ALAGAS PROJ REV",
-   "Ticker": "-",
-   "Identifier": "09182TGC5",
-   "Weight": "0.4367872891",
-   "Market Value": "1059921.55",
-   "Shares Held": "1025000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "MARICOPA CNTY AZ IDA MFH AUTH",
-   "Ticker": "-",
-   "Identifier": "566823UT5",
-   "Weight": "0.1522994881",
-   "Market Value": "369574.65",
-   "Shares Held": "375000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "SOUTH DAKOTA HSG DEV AUT",
-   "Ticker": "-",
-   "Identifier": "83756LDX0",
-   "Weight": "0.3164141391",
-   "Market Value": "767820.34",
-   "Shares Held": "690000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "WISCONSIN ST HEALTH and EDL FACSAUTH REV",
-   "Ticker": "-",
-   "Identifier": "97712JPN7",
-   "Weight": "0.002113119",
-   "Market Value": "5127.76",
-   "Shares Held": "5000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "WISCONSIN ST HEALTH and EDL FACSAUTH REV",
-   "Ticker": "-",
-   "Identifier": "97712JPP2",
-   "Weight": "0.0190177827",
-   "Market Value": "46149.14",
-   "Shares Held": "50000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "LOWER ALA GAS DIST GAS PROJ REV",
-   "Ticker": "-",
-   "Identifier": "547804AQ7",
-   "Weight": "0.2863199378",
-   "Market Value": "694792.82",
-   "Shares Held": "675000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "SOUTH CAROLINA HSG FIN DEV AUT",
-   "Ticker": "-",
-   "Identifier": "83712GAJ8",
-   "Weight": "0.1508804095",
-   "Market Value": "366131.07",
-   "Shares Held": "340000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "SOUTH CAROLINA HSG FIN DEV AUT",
-   "Ticker": "-",
-   "Identifier": "83712GAK5",
-   "Weight": "0.1561898737",
-   "Market Value": "379015.18",
-   "Shares Held": "350000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "CHICAGO IL MIDWAY ARPT REV",
-   "Ticker": "-",
-   "Identifier": "167562UP0",
-   "Weight": "0.4327095161",
-   "Market Value": "1050026.3",
-   "Shares Held": "1000000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "ENERGY SOUTHEAST ALA COOP DISTENERGY SUPPLY REV",
-   "Ticker": "-",
-   "Identifier": "292723CU5",
-   "Weight": "0.0402713525",
-   "Market Value": "97723.71",
-   "Shares Held": "95000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "WAYNE CNTY MICH ARPT AUTH REV",
-   "Ticker": "-",
-   "Identifier": "9445142H0",
-   "Weight": "0.4339222263",
-   "Market Value": "1052969.1",
-   "Shares Held": "1000000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "SAN ANTONIO TX ELEC and GAS REV",
-   "Ticker": "-",
-   "Identifier": "79625GNF6",
-   "Weight": "0.202145325",
-   "Market Value": "490532.1",
-   "Shares Held": "500000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "NORTH CAROLINA HSG FIN AGY",
-   "Ticker": "-",
-   "Identifier": "65821FLA2",
-   "Weight": "0.3210458612",
-   "Market Value": "779059.82",
-   "Shares Held": "700000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "CHICAGO IL BRD ED",
-   "Ticker": "-",
-   "Identifier": "167505ZS8",
-   "Weight": "0.2750209597",
-   "Market Value": "667374.37",
-   "Shares Held": "650000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "SOUTHEAST ENERGY AUTHORITY A COOPERATIVE DISTRICT",
-   "Ticker": "-",
-   "Identifier": "84136HCT8",
-   "Weight": "0.7731567206",
-   "Market Value": "1876166.02",
-   "Shares Held": "1770000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "COLUMBUS-FRANKLIN CNTY OHIO FIN AUTH MULTIFAMILY HSG REV",
-   "Ticker": "-",
-   "Identifier": "19910XAQ9",
-   "Weight": "0.4107501818",
-   "Market Value": "996739.1",
-   "Shares Held": "1000000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "OKLAHOMA HSG FIN AGY SINGLE FAMILY MTG REV",
-   "Ticker": "-",
-   "Identifier": "67886M5Q8",
-   "Weight": "0.1191121423",
-   "Market Value": "289041.21",
-   "Shares Held": "300000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "WA ST HSG FIN COMMISSION",
-   "Ticker": "-",
-   "Identifier": "939783Z25",
-   "Weight": "0.1634352193",
-   "Market Value": "396596.96",
-   "Shares Held": "400000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "WA ST HSG FIN COMMISSION",
-   "Ticker": "-",
-   "Identifier": "939783Z33",
-   "Weight": "0.2123665537",
-   "Market Value": "515335.25",
-   "Shares Held": "500000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "SOUTH SALT LAKE REDEVELOPMENT AGENCY",
-   "Ticker": "-",
-   "Identifier": "83985AAA0",
-   "Weight": "0.3143983361",
-   "Market Value": "762928.73",
-   "Shares Held": "750000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "SIOUX FALLS REGIONAL AIRPORT AUTHORITY",
-   "Ticker": "-",
-   "Identifier": "82959EAC2",
-   "Weight": "0.2853962127",
-   "Market Value": "692551.28",
-   "Shares Held": "665000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "SIOUX FALLS REGIONAL AIRPORT AUTHORITY",
-   "Ticker": "-",
-   "Identifier": "82959EAG3",
-   "Weight": "0.3575274697",
-   "Market Value": "867587.22",
-   "Shares Held": "805000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "SIOUX FALLS REGIONAL AIRPORT AUTHORITY",
-   "Ticker": "-",
-   "Identifier": "82959EAR9",
-   "Weight": "0.2761991405",
-   "Market Value": "670233.38",
-   "Shares Held": "630000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "MIDA MOUNTAIN VILLAGE PUBLIC INFRASTRUCTURE DISTRICT",
-   "Ticker": "-",
-   "Identifier": "59561UAJ9",
-   "Weight": "0.1641160975",
-   "Market Value": "398249.2",
-   "Shares Held": "500000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "MINNETONKA INDEPENDENT SCHOOL DISTRICT NO 276",
-   "Ticker": "-",
-   "Identifier": "604196BC8",
-   "Weight": "0.0391653417",
-   "Market Value": "95039.83",
-   "Shares Held": "120000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "MINNETONKA INDEPENDENT SCHOOL DISTRICT NO 276",
-   "Ticker": "-",
-   "Identifier": "604196BD6",
-   "Weight": "0.0469725198",
-   "Market Value": "113984.97",
-   "Shares Held": "150000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "TENNESSEE ENGY ACQ CRP GAS REV",
-   "Ticker": "-",
-   "Identifier": "880443JQ0",
-   "Weight": "0.2830437371",
-   "Market Value": "686842.69",
-   "Shares Held": "655000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "BLACK BELT ENERGY GAS DIST ALAGAS PROJ REV",
-   "Ticker": "-",
-   "Identifier": "09182TGT8",
-   "Weight": "0.1139993913",
-   "Market Value": "276634.45",
-   "Shares Held": "265000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "BLACK BELT ENERGY GAS DIST ALAGAS PROJ REV",
-   "Ticker": "-",
-   "Identifier": "09182TGV3",
-   "Weight": "0.1524526923",
-   "Market Value": "369946.42",
-   "Shares Held": "355000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "MONTANA ST BRD HSG SINGLE FAMILY MTG",
-   "Ticker": "-",
-   "Identifier": "61212WH40",
-   "Weight": "0.396277977",
-   "Market Value": "961620.4",
-   "Shares Held": "1000000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "SAN ANTONIO TX ELEC and GAS REV",
-   "Ticker": "-",
-   "Identifier": "79625GNU3",
-   "Weight": "0.8021812331",
-   "Market Value": "1946597.8",
-   "Shares Held": "2000000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "PINE VIEW PUBLIC INFRASTRUCTURE DISTRICT NO 2",
-   "Ticker": "-",
-   "Identifier": "72302PAA6",
-   "Weight": "0.415587341",
-   "Market Value": "1008477.1",
-   "Shares Held": "1000000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "BLACK BELT ENERGY GAS DIST ALAGAS PROJ REV",
-   "Ticker": "-",
-   "Identifier": "09182THB6",
-   "Weight": "0.1644148038",
-   "Market Value": "398974.05",
-   "Shares Held": "380000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "MASSACHUSETTS ST DEV FIN AGY RV",
-   "Ticker": "-",
-   "Identifier": "57585BTF5",
-   "Weight": "0.2223693315",
-   "Market Value": "539608.3",
-   "Shares Held": "500000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "CALIFORNIA MUN FIN AUTH MUN CTFS",
-   "Ticker": "-",
-   "Identifier": "13050WAJ0",
-   "Weight": "0.2057336745",
-   "Market Value": "499239.7",
-   "Shares Held": "500000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "NEW JERSEY ST TPK AUTH TPK REV",
-   "Ticker": "-",
-   "Identifier": "646140GN7",
-   "Weight": "0.0411958936",
-   "Market Value": "99967.23",
-   "Shares Held": "95000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "BLACK BELT ENERGY GAS DIST ALAGAS PROJ REV",
-   "Ticker": "-",
-   "Identifier": "09182THJ9",
-   "Weight": "0.0958863691",
-   "Market Value": "232680.83",
-   "Shares Held": "225000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "CALIFORNIA CMNTY CHOICE FING AUTH CLEAN ENERGY PROJ REV",
-   "Ticker": "-",
-   "Identifier": "13013JHN9",
-   "Weight": "0.431690861",
-   "Market Value": "1047554.4",
-   "Shares Held": "1000000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "BLACK BELT ENERGY GAS DIST ALAGAS PROJ REV",
-   "Ticker": "-",
-   "Identifier": "09182THS9",
-   "Weight": "0.6581037987",
-   "Market Value": "1596975.04",
-   "Shares Held": "1545000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "UNIVERSITY KA HA HLTH FAC REV",
-   "Ticker": "-",
-   "Identifier": "914367JG3",
-   "Weight": "0.4256750719",
-   "Market Value": "1032956.3",
-   "Shares Held": "1000000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "UNIVERSITY KA HA HLTH FAC REV",
-   "Ticker": "-",
-   "Identifier": "914367KC0",
-   "Weight": "0.6552492073",
-   "Market Value": "1590048",
-   "Shares Held": "1500000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "INDIANA FIN AUTH EDL FACS REV",
-   "Ticker": "-",
-   "Identifier": "45470EFW0",
-   "Weight": "0.0629404074",
-   "Market Value": "152733.14",
-   "Shares Held": "150000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "INDIANA FIN AUTH EDL FACS REV",
-   "Ticker": "-",
-   "Identifier": "45470EFX8",
-   "Weight": "0.0681078145",
-   "Market Value": "165272.53",
-   "Shares Held": "160000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "INDIANA FIN AUTH EDL FACS REV",
-   "Ticker": "-",
-   "Identifier": "45470EFY6",
-   "Weight": "0.0730543928",
-   "Market Value": "177276.05",
-   "Shares Held": "170000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "INDIANA FIN AUTH EDL FACS REV",
-   "Ticker": "-",
-   "Identifier": "45470EFZ3",
-   "Weight": "0.0757337125",
-   "Market Value": "183777.77",
-   "Shares Held": "175000",
    "Asset Category": "DBT"
   }
  ]

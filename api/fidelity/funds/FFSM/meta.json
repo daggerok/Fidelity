@@ -4,8 +4,8 @@
  "category": "US Equity",
  "source": {
   "fundPage": "https://digital.fidelity.com/prgw/digital/research/quote?stocks=FFSM",
-  "edgarFiling": "https://www.sec.gov/Archives/edgar/data/945908/000003540226006162/000003540226006162-index.htm",
-  "nportDoc": "https://www.sec.gov/Archives/edgar/data/945908/000003540226006162/primary_doc.xml",
+  "edgarFiling": "https://www.sec.gov/Archives/edgar/data/945908/000003540226008337/000003540226008337-index.htm",
+  "nportDoc": "https://www.sec.gov/Archives/edgar/data/945908/000003540226008337/primary_doc.xml",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/FFSM",
   "provider": "SEC EDGAR (N-PORT-P) + Yahoo Finance public chart API"
  },
@@ -19,40 +19,40 @@
   "asOfDate": "—"
  },
  "marketPrice": {
-  "display": "$33.75",
-  "value": 33.75,
-  "asOfDate": "Dec 22 2026"
+  "display": "$33.84",
+  "value": 33.84,
+  "asOfDate": "Dec 23 2026"
  },
  "premiumDiscount": {
   "display": "—",
   "value": null
  },
  "aum": {
-  "display": "$1,489.38 M",
-  "value": 1489380700.1600013,
-  "asOfDate": "Jul 31 2026",
+  "display": "$1,480.64 M",
+  "value": 1480637397.6899996,
+  "asOfDate": "Oct 31 2026",
   "source": "sum of reported N-PORT position values"
  },
  "returns": {
   "derivedFrom": "adjusted market-price closes (Yahoo chart API), not official NAV returns",
   "monthEnd": {
-   "asOfDate": "Dec 21 2026",
-   "mo1": 6.22,
-   "mo1Text": "6.22%",
-   "qtd": -0.73,
-   "qtdText": "-0.73%",
-   "ytd": 11.16,
-   "ytdText": "11.16%",
-   "yr1": 8.71,
-   "yr1Text": "8.71%",
-   "yr3": 13.51,
-   "yr3Text": "13.51%",
-   "yr5": 7.77,
-   "yr5Text": "7.77%",
+   "asOfDate": "Dec 23 2026",
+   "mo1": 5.85,
+   "mo1Text": "5.85%",
+   "qtd": -1.08,
+   "qtdText": "-1.08%",
+   "ytd": 10.77,
+   "ytdText": "10.77%",
+   "yr1": 8.32,
+   "yr1Text": "8.32%",
+   "yr3": 13.38,
+   "yr3Text": "13.38%",
+   "yr5": 7.69,
+   "yr5Text": "7.69%",
    "yr10": null,
    "yr10Text": "—",
-   "sinceInception": 9.64,
-   "sinceInceptionText": "9.64%"
+   "sinceInception": 9.56,
+   "sinceInceptionText": "9.56%"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -185,8 +185,8 @@
    "holdings/001.json"
   ],
   "pageSize": 250,
-  "totalRows": 217,
-  "asOf": "Jul 31 2026"
+  "totalRows": 233,
+  "asOf": "Oct 31 2026"
  },
  "history": {
   "pages": [
@@ -194,14 +194,14 @@
    "history/002.json"
   ],
   "pageSize": 1000,
-  "totalRows": 1477,
-  "asOf": "Dec 21 2026"
+  "totalRows": 1478,
+  "asOf": "Dec 23 2026"
  },
  "seed": {
   "seriesId": "S000070236",
   "seriesName": "Fidelity Fundamental Small-Mid Cap ETF",
   "trustCik": "0000945908",
   "trustName": "Fidelity Covington Trust",
-  "accession": "0000035402-26-006162"
+  "accession": "0000035402-26-008337"
  }
 }

@@ -4,8 +4,8 @@
  "category": "International",
  "source": {
   "fundPage": "https://digital.fidelity.com/prgw/digital/research/quote?stocks=FFEM",
-  "edgarFiling": "https://www.sec.gov/Archives/edgar/data/945908/000003540226006172/000003540226006172-index.htm",
-  "nportDoc": "https://www.sec.gov/Archives/edgar/data/945908/000003540226006172/primary_doc.xml",
+  "edgarFiling": "https://www.sec.gov/Archives/edgar/data/945908/000003540226008313/000003540226008313-index.htm",
+  "nportDoc": "https://www.sec.gov/Archives/edgar/data/945908/000003540226008313/primary_doc.xml",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/FFEM",
   "provider": "SEC EDGAR (N-PORT-P) + Yahoo Finance public chart API"
  },
@@ -19,40 +19,40 @@
   "asOfDate": "—"
  },
  "marketPrice": {
-  "display": "$35.94",
-  "value": 35.94,
-  "asOfDate": "Dec 22 2026"
+  "display": "$35.88",
+  "value": 35.88,
+  "asOfDate": "Dec 23 2026"
  },
  "premiumDiscount": {
   "display": "—",
   "value": null
  },
  "aum": {
-  "display": "$64.22 M",
-  "value": 64219138.22000001,
-  "asOfDate": "Jul 31 2026",
+  "display": "$61.48 M",
+  "value": 61478363.31,
+  "asOfDate": "Oct 31 2026",
   "source": "sum of reported N-PORT position values"
  },
  "returns": {
   "derivedFrom": "adjusted market-price closes (Yahoo chart API), not official NAV returns",
   "monthEnd": {
-   "asOfDate": "Dec 21 2026",
-   "mo1": 9.41,
-   "mo1Text": "9.41%",
-   "qtd": -13.02,
-   "qtdText": "-13.02%",
-   "ytd": 10.74,
-   "ytdText": "10.74%",
-   "yr1": 11.86,
-   "yr1Text": "11.86%",
+   "asOfDate": "Dec 23 2026",
+   "mo1": 7.84,
+   "mo1Text": "7.84%",
+   "qtd": -14.27,
+   "qtdText": "-14.27%",
+   "ytd": 9.16,
+   "ytdText": "9.16%",
+   "yr1": 10.26,
+   "yr1Text": "10.26%",
    "yr3": null,
    "yr3Text": "—",
    "yr5": null,
    "yr5Text": "—",
    "yr10": null,
    "yr10Text": "—",
-   "sinceInception": 22.11,
-   "sinceInceptionText": "22.11%"
+   "sinceInception": 21.21,
+   "sinceInceptionText": "21.21%"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -125,22 +125,22 @@
    "holdings/001.json"
   ],
   "pageSize": 250,
-  "totalRows": 109,
-  "asOf": "Jul 31 2026"
+  "totalRows": 114,
+  "asOf": "Oct 31 2026"
  },
  "history": {
   "pages": [
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 521,
-  "asOf": "Dec 21 2026"
+  "totalRows": 522,
+  "asOf": "Dec 23 2026"
  },
  "seed": {
   "seriesId": "S000087783",
   "seriesName": "Fidelity Fundamental Emerging Markets ETF",
   "trustCik": "0000945908",
   "trustName": "Fidelity Covington Trust",
-  "accession": "0000035402-26-006172"
+  "accession": "0000035402-26-008313"
  }
 }

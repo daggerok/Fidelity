@@ -4,8 +4,8 @@
  "category": "International",
  "source": {
   "fundPage": "https://digital.fidelity.com/prgw/digital/research/quote?stocks=FFDI",
-  "edgarFiling": "https://www.sec.gov/Archives/edgar/data/945908/000003540226006166/000003540226006166-index.htm",
-  "nportDoc": "https://www.sec.gov/Archives/edgar/data/945908/000003540226006166/primary_doc.xml",
+  "edgarFiling": "https://www.sec.gov/Archives/edgar/data/945908/000003540226008309/000003540226008309-index.htm",
+  "nportDoc": "https://www.sec.gov/Archives/edgar/data/945908/000003540226008309/primary_doc.xml",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/FFDI",
   "provider": "SEC EDGAR (N-PORT-P) + Yahoo Finance public chart API"
  },
@@ -19,40 +19,40 @@
   "asOfDate": "—"
  },
  "marketPrice": {
-  "display": "$29.31",
-  "value": 29.3106,
-  "asOfDate": "Dec 22 2026"
+  "display": "$29.55",
+  "value": 29.549,
+  "asOfDate": "Dec 23 2026"
  },
  "premiumDiscount": {
   "display": "—",
   "value": null
  },
  "aum": {
-  "display": "$19.31 M",
-  "value": 19306533.790000003,
-  "asOfDate": "Jul 31 2026",
+  "display": "$18.32 M",
+  "value": 18316887.43,
+  "asOfDate": "Oct 31 2026",
   "source": "sum of reported N-PORT position values"
  },
  "returns": {
   "derivedFrom": "adjusted market-price closes (Yahoo chart API), not official NAV returns",
   "monthEnd": {
-   "asOfDate": "Dec 21 2026",
-   "mo1": 4.24,
-   "mo1Text": "4.24%",
-   "qtd": -6.58,
-   "qtdText": "-6.58%",
-   "ytd": -1.42,
-   "ytdText": "-1.42%",
-   "yr1": -1.62,
-   "yr1Text": "-1.62%",
+   "asOfDate": "Dec 23 2026",
+   "mo1": 5.39,
+   "mo1Text": "5.39%",
+   "qtd": -5.56,
+   "qtdText": "-5.56%",
+   "ytd": -0.34,
+   "ytdText": "-0.34%",
+   "yr1": -0.54,
+   "yr1Text": "-0.54%",
    "yr3": null,
    "yr3Text": "—",
    "yr5": null,
    "yr5Text": "—",
    "yr10": null,
    "yr10Text": "—",
-   "sinceInception": 10.14,
-   "sinceInceptionText": "10.14%"
+   "sinceInception": 10.68,
+   "sinceInceptionText": "10.68%"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -129,22 +129,22 @@
    "holdings/001.json"
   ],
   "pageSize": 250,
-  "totalRows": 97,
-  "asOf": "Jul 31 2026"
+  "totalRows": 105,
+  "asOf": "Oct 31 2026"
  },
  "history": {
   "pages": [
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 521,
-  "asOf": "Dec 21 2026"
+  "totalRows": 522,
+  "asOf": "Dec 23 2026"
  },
  "seed": {
   "seriesId": "S000087781",
   "seriesName": "Fidelity Fundamental Developed International ETF",
   "trustCik": "0000945908",
   "trustName": "Fidelity Covington Trust",
-  "accession": "0000035402-26-006166"
+  "accession": "0000035402-26-008309"
  }
 }

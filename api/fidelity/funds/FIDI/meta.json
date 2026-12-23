@@ -4,8 +4,8 @@
  "category": "International",
  "source": {
   "fundPage": "https://digital.fidelity.com/prgw/digital/research/quote?stocks=FIDI",
-  "edgarFiling": "https://www.sec.gov/Archives/edgar/data/945908/000003540226006184/000003540226006184-index.htm",
-  "nportDoc": "https://www.sec.gov/Archives/edgar/data/945908/000003540226006184/primary_doc.xml",
+  "edgarFiling": "https://www.sec.gov/Archives/edgar/data/945908/000003540226008303/000003540226008303-index.htm",
+  "nportDoc": "https://www.sec.gov/Archives/edgar/data/945908/000003540226008303/primary_doc.xml",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/FIDI",
   "provider": "SEC EDGAR (N-PORT-P) + Yahoo Finance public chart API"
  },
@@ -19,40 +19,40 @@
   "asOfDate": "—"
  },
  "marketPrice": {
-  "display": "$27.74",
-  "value": 27.74,
-  "asOfDate": "Dec 22 2026"
+  "display": "$27.89",
+  "value": 27.895,
+  "asOfDate": "Dec 23 2026"
  },
  "premiumDiscount": {
   "display": "—",
   "value": null
  },
  "aum": {
-  "display": "$360.52 M",
-  "value": 360524755.31000006,
-  "asOfDate": "Jul 31 2026",
+  "display": "$400.11 M",
+  "value": 400113553.7399999,
+  "asOfDate": "Oct 31 2026",
   "source": "sum of reported N-PORT position values"
  },
  "returns": {
   "derivedFrom": "adjusted market-price closes (Yahoo chart API), not official NAV returns",
   "monthEnd": {
-   "asOfDate": "Dec 21 2026",
-   "mo1": 0.7,
-   "mo1Text": "0.70%",
-   "qtd": -0.15,
-   "qtdText": "-0.15%",
-   "ytd": 9.63,
-   "ytdText": "9.63%",
-   "yr1": 9.37,
-   "yr1Text": "9.37%",
-   "yr3": 15.48,
-   "yr3Text": "15.48%",
-   "yr5": 10.66,
-   "yr5Text": "10.66%",
+   "asOfDate": "Dec 23 2026",
+   "mo1": 2.42,
+   "mo1Text": "2.42%",
+   "qtd": 1.57,
+   "qtdText": "1.57%",
+   "ytd": 11.51,
+   "ytdText": "11.51%",
+   "yr1": 11.24,
+   "yr1Text": "11.24%",
+   "yr3": 16.14,
+   "yr3Text": "16.14%",
+   "yr5": 11.04,
+   "yr5Text": "11.04%",
    "yr10": null,
    "yr10Text": "—",
-   "sinceInception": 5.28,
-   "sinceInceptionText": "5.28%"
+   "sinceInception": 5.48,
+   "sinceInceptionText": "5.48%"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -226,7 +226,7 @@
   ],
   "pageSize": 250,
   "totalRows": 106,
-  "asOf": "Jul 31 2026"
+  "asOf": "Oct 31 2026"
  },
  "history": {
   "pages": [
@@ -235,14 +235,14 @@
    "history/003.json"
   ],
   "pageSize": 1000,
-  "totalRows": 2239,
-  "asOf": "Dec 21 2026"
+  "totalRows": 2240,
+  "asOf": "Dec 23 2026"
  },
  "seed": {
   "seriesId": "S000059462",
   "seriesName": "Fidelity International High Dividend ETF",
   "trustCik": "0000945908",
   "trustName": "Fidelity Covington Trust",
-  "accession": "0000035402-26-006184"
+  "accession": "0000035402-26-008303"
  }
 }

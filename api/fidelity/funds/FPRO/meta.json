@@ -4,8 +4,8 @@
  "category": "Sector",
  "source": {
   "fundPage": "https://digital.fidelity.com/prgw/digital/research/quote?stocks=FPRO",
-  "edgarFiling": "https://www.sec.gov/Archives/edgar/data/945908/000003540226006228/000003540226006228-index.htm",
-  "nportDoc": "https://www.sec.gov/Archives/edgar/data/945908/000003540226006228/primary_doc.xml",
+  "edgarFiling": "https://www.sec.gov/Archives/edgar/data/945908/000003540226008406/000003540226008406-index.htm",
+  "nportDoc": "https://www.sec.gov/Archives/edgar/data/945908/000003540226008406/primary_doc.xml",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/FPRO",
   "provider": "SEC EDGAR (N-PORT-P) + Yahoo Finance public chart API"
  },
@@ -28,9 +28,9 @@
   "value": null
  },
  "aum": {
-  "display": "$16.37 M",
-  "value": 16369551.39,
-  "asOfDate": "Jul 31 2026",
+  "display": "$14.17 M",
+  "value": 14173919.580000004,
+  "asOfDate": "Oct 31 2026",
   "source": "sum of reported N-PORT position values"
  },
  "returns": {
@@ -181,8 +181,8 @@
    "holdings/001.json"
   ],
   "pageSize": 250,
-  "totalRows": 44,
-  "asOf": "Jul 31 2026"
+  "totalRows": 43,
+  "asOf": "Oct 31 2026"
  },
  "history": {
   "pages": [
@@ -198,6 +198,6 @@
   "seriesName": "Fidelity Real Estate Investment ETF",
   "trustCik": "0000945908",
   "trustName": "Fidelity Covington Trust",
-  "accession": "0000035402-26-006228"
+  "accession": "0000035402-26-008406"
  }
 }

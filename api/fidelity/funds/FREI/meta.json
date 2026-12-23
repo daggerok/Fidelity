@@ -4,8 +4,8 @@
  "category": "Sector",
  "source": {
   "fundPage": "https://digital.fidelity.com/prgw/digital/research/quote?stocks=FREI",
-  "edgarFiling": "https://www.sec.gov/Archives/edgar/data/754510/000003540226006222/000003540226006222-index.htm",
-  "nportDoc": "https://www.sec.gov/Archives/edgar/data/754510/000003540226006222/primary_doc.xml",
+  "edgarFiling": "https://www.sec.gov/Archives/edgar/data/754510/000003540226008410/000003540226008410-index.htm",
+  "nportDoc": "https://www.sec.gov/Archives/edgar/data/754510/000003540226008410/primary_doc.xml",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/FREI",
   "provider": "SEC EDGAR (N-PORT-P) + Yahoo Finance public chart API"
  },
@@ -19,9 +19,9 @@
   "asOfDate": "—"
  },
  "marketPrice": {
-  "display": "$24.16",
-  "value": 24.16,
-  "asOfDate": "Dec 22 2026"
+  "display": "$24.20",
+  "value": 24.2,
+  "asOfDate": "Dec 23 2026"
  },
  "premiumDiscount": {
   "display": "—",
@@ -36,11 +36,11 @@
  "returns": {
   "derivedFrom": "adjusted market-price closes (Yahoo chart API), not official NAV returns",
   "monthEnd": {
-   "asOfDate": "Dec 21 2026",
-   "mo1": 1.34,
-   "mo1Text": "1.34%",
-   "qtd": 2.29,
-   "qtdText": "2.29%",
+   "asOfDate": "Dec 23 2026",
+   "mo1": 1.68,
+   "mo1Text": "1.68%",
+   "qtd": 2.63,
+   "qtdText": "2.63%",
    "ytd": null,
    "ytdText": "—",
    "yr1": null,
@@ -103,22 +103,22 @@
    "holdings/003.json"
   ],
   "pageSize": 250,
-  "totalRows": 590,
-  "asOf": "Jul 31 2026"
+  "totalRows": 591,
+  "asOf": "Oct 31 2026"
  },
  "history": {
   "pages": [
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 129,
-  "asOf": "Dec 21 2026"
+  "totalRows": 130,
+  "asOf": "Dec 23 2026"
  },
  "seed": {
   "seriesId": "S000007192",
   "seriesName": "Fidelity Real Estate Income Fund",
   "trustCik": "0000754510",
   "trustName": "Fidelity Securities Fund",
-  "accession": "0000035402-26-006222"
+  "accession": "0000035402-26-008410"
  }
 }

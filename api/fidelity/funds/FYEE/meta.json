@@ -4,8 +4,8 @@
  "category": "US Equity",
  "source": {
   "fundPage": "https://digital.fidelity.com/prgw/digital/research/quote?stocks=FYEE",
-  "edgarFiling": "https://www.sec.gov/Archives/edgar/data/1898391/000003540226006306/000003540226006306-index.htm",
-  "nportDoc": "https://www.sec.gov/Archives/edgar/data/1898391/000003540226006306/primary_doc.xml",
+  "edgarFiling": "https://www.sec.gov/Archives/edgar/data/1898391/000003540226008463/000003540226008463-index.htm",
+  "nportDoc": "https://www.sec.gov/Archives/edgar/data/1898391/000003540226008463/primary_doc.xml",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/FYEE",
   "provider": "SEC EDGAR (N-PORT-P) + Yahoo Finance public chart API"
  },
@@ -19,40 +19,40 @@
   "asOfDate": "—"
  },
  "marketPrice": {
-  "display": "$28.31",
-  "value": 28.31,
-  "asOfDate": "Dec 22 2026"
+  "display": "$28.46",
+  "value": 28.46,
+  "asOfDate": "Dec 23 2026"
  },
  "premiumDiscount": {
   "display": "—",
   "value": null
  },
  "aum": {
-  "display": "$218.15 M",
-  "value": 218145840.22000018,
-  "asOfDate": "Jul 31 2026",
+  "display": "$319.81 M",
+  "value": 319808164.1,
+  "asOfDate": "Oct 31 2026",
   "source": "sum of reported N-PORT position values"
  },
  "returns": {
   "derivedFrom": "adjusted market-price closes (Yahoo chart API), not official NAV returns",
   "monthEnd": {
-   "asOfDate": "Dec 21 2026",
-   "mo1": 6.78,
-   "mo1Text": "6.78%",
-   "qtd": -2.68,
-   "qtdText": "-2.68%",
-   "ytd": 8.78,
-   "ytdText": "8.78%",
-   "yr1": 8.2,
-   "yr1Text": "8.20%",
+   "asOfDate": "Dec 23 2026",
+   "mo1": 7.15,
+   "mo1Text": "7.15%",
+   "qtd": -2.33,
+   "qtdText": "-2.33%",
+   "ytd": 9.17,
+   "ytdText": "9.17%",
+   "yr1": 8.58,
+   "yr1Text": "8.58%",
    "yr3": null,
    "yr3Text": "—",
    "yr5": null,
    "yr5Text": "—",
    "yr10": null,
    "yr10Text": "—",
-   "sinceInception": 14.07,
-   "sinceInceptionText": "14.07%"
+   "sinceInception": 14.19,
+   "sinceInceptionText": "14.19%"
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -133,22 +133,22 @@
    "holdings/001.json"
   ],
   "pageSize": 250,
-  "totalRows": 187,
-  "asOf": "Jul 31 2026"
+  "totalRows": 183,
+  "asOf": "Oct 31 2026"
  },
  "history": {
   "pages": [
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 677,
-  "asOf": "Dec 21 2026"
+  "totalRows": 678,
+  "asOf": "Dec 23 2026"
  },
  "seed": {
   "seriesId": "S000084305",
   "seriesName": "Fidelity Yield Enhanced Equity ETF",
   "trustCik": "0001898391",
   "trustName": "Fidelity Greenwood Street Trust",
-  "accession": "0000035402-26-006306"
+  "accession": "0000035402-26-008463"
  }
 }
