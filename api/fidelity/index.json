@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T19:43:25Z",
+ "generatedAt": "2026-12-24T22:12:35Z",
  "source": {
   "provider": "Fidelity Investments (ETFs)",
   "market": "us",
@@ -20,7 +20,7 @@
  "counts": {
   "funds": 76,
   "holdings": 25772,
-  "history": 120817
+  "history": 120816
  },
  "funds": [
   {
@@ -2821,7 +2821,7 @@
     "beta1ySpy": 0.54,
     "corr1ySpy": 0.77,
     "upCapture3ySpy": 75.06,
-    "downCapture3ySpy": 68.6,
+    "downCapture3ySpy": 68.61,
     "relStrength3mSpy": 9.58,
     "stressReturnSpy": -1.27,
     "stressBasisSpy": "SPY -12% 2026-10-06 to 2026-12-15",
@@ -4265,7 +4265,7 @@
    "navValue": null,
    "aum": "$6.55 M",
    "aumValue": 6547448.799999995,
-   "asOfDate": "Dec 24 2026",
+   "asOfDate": "Dec 23 2026",
    "inceptionDate": "Apr 30 2026",
    "exchange": "NYSEArca",
    "closePrice": "$26.23",
@@ -4279,11 +4279,11 @@
    },
    "returns": {
     "monthEnd": {
-     "asOfDate": "Dec 24 2026",
-     "mo1": -1.76,
-     "mo1Text": "-1.76%",
-     "qtd": -0.38,
-     "qtdText": "-0.38%",
+     "asOfDate": "Dec 23 2026",
+     "mo1": -2.51,
+     "mo1Text": "-2.51%",
+     "qtd": -1.14,
+     "qtdText": "-1.14%",
      "ytd": null,
      "ytdText": "—",
      "yr1": null,
@@ -4334,18 +4334,18 @@
     "secYieldText": "—",
     "week52Low": 24.97,
     "week52High": 28.14,
-    "range52w": 39.83,
-    "range52wClose": 26.2327,
-    "range52wAsOf": "2026-12-24",
+    "range52w": 33.44,
+    "range52wClose": 26.03,
+    "range52wAsOf": "2026-12-23",
     "range52wSince": "2026-04-30",
     "range52wBasis": "Close",
-    "pctFrom52wHigh": -6.78,
+    "pctFrom52wHigh": -7.5,
     "athPrice": 28.14,
     "athDate": "2026-08-14",
     "athBasis": "daily closes since 2026-04-30",
-    "pctFromAth": -6.78,
+    "pctFromAth": -7.5,
     "volatility1y": null,
-    "sigmaFromMean60d": -1.36,
+    "sigmaFromMean60d": -1.7,
     "high60d": 28.09,
     "low60d": 25.83,
     "dividendRate": 0.251,
@@ -4373,7 +4373,7 @@
     "corr1ySpy": null,
     "upCapture3ySpy": null,
     "downCapture3ySpy": null,
-    "relStrength3mSpy": 2.54,
+    "relStrength3mSpy": 2.2,
     "stressReturnSpy": -3.69,
     "stressBasisSpy": "SPY -12% 2026-10-06 to 2026-12-15",
     "vsQqq1y": null,
@@ -4384,15 +4384,15 @@
     "corr1yQqq": null,
     "upCapture3yQqq": null,
     "downCapture3yQqq": null,
-    "relStrength3mQqq": 7.06,
+    "relStrength3mQqq": 6.54,
     "stressReturnQqq": -2.83,
     "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
-    "benchmarkAsOf": "2026-12-24",
+    "benchmarkAsOf": "2026-12-23",
     "returnsBasis": "derived from Yahoo Finance adjusted market-price closes (estimate, not official NAV returns); Fidelity publishes no machine-readable performance table",
-    "performanceAsOf": "2026-12-24"
+    "performanceAsOf": "2026-12-23"
    },
    "holdings": 271,
-   "history": 166
+   "history": 165
   },
   {
    "ticker": "FENI",
