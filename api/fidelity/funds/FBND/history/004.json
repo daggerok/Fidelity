@@ -2,7 +2,7 @@
  "ticker": "FBND",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3070,
+ "totalRows": 3071,
  "headers": [
   "Date",
   "Close",
@@ -429,6 +429,12 @@
    "Close": "43.939999",
    "Adj Close": "43.94",
    "Volume": "5358000"
+  },
+  {
+   "Date": "Dec 24 2026",
+   "Close": "43.939999",
+   "Adj Close": "43.94",
+   "Volume": "2079344"
   }
  ]
 }

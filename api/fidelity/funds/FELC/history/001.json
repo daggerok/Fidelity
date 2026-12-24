@@ -2,7 +2,7 @@
  "ticker": "FELC",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 776,
+ "totalRows": 777,
  "headers": [
   "Date",
   "Close",
@@ -4665,6 +4665,12 @@
    "Close": "41.700001",
    "Adj Close": "41.7",
    "Volume": "850600"
+  },
+  {
+   "Date": "Dec 24 2026",
+   "Close": "42.02",
+   "Adj Close": "42.02",
+   "Volume": "577376"
   }
  ]
 }

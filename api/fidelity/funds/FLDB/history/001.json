@@ -2,7 +2,7 @@
  "ticker": "FLDB",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 711,
+ "totalRows": 712,
  "headers": [
   "Date",
   "Close",
@@ -4275,6 +4275,12 @@
    "Close": "50.16",
    "Adj Close": "50.16",
    "Volume": "18600"
+  },
+  {
+   "Date": "Dec 24 2026",
+   "Close": "50.200001",
+   "Adj Close": "50.2",
+   "Volume": "11086"
   }
  ]
 }

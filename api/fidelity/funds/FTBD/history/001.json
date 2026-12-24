@@ -2,7 +2,7 @@
  "ticker": "FTBD",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 982,
+ "totalRows": 983,
  "headers": [
   "Date",
   "Close",
@@ -5901,6 +5901,12 @@
    "Close": "47.290001",
    "Adj Close": "47.29",
    "Volume": "7200"
+  },
+  {
+   "Date": "Dec 24 2026",
+   "Close": "47.310001",
+   "Adj Close": "47.31",
+   "Volume": "513"
   }
  ]
 }

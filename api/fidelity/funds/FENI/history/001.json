@@ -2,7 +2,7 @@
  "ticker": "FENI",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 776,
+ "totalRows": 777,
  "headers": [
   "Date",
   "Close",
@@ -4665,6 +4665,12 @@
    "Close": "38.400002",
    "Adj Close": "38.4",
    "Volume": "2877500"
+  },
+  {
+   "Date": "Dec 24 2026",
+   "Close": "38.720001",
+   "Adj Close": "38.72",
+   "Volume": "1214958"
   }
  ]
 }

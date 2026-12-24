@@ -2,7 +2,7 @@
  "ticker": "FHLC",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3311,
+ "totalRows": 3312,
  "headers": [
   "Date",
   "Close",
@@ -1875,6 +1875,12 @@
    "Close": "86.470001",
    "Adj Close": "86.47",
    "Volume": "185900"
+  },
+  {
+   "Date": "Dec 24 2026",
+   "Close": "87.279999",
+   "Adj Close": "87.28",
+   "Volume": "89280"
   }
  ]
 }
