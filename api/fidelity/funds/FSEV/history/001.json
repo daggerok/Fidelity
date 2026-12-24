@@ -2,7 +2,7 @@
  "ticker": "FSEV",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 164,
+ "totalRows": 165,
  "headers": [
   "Date",
   "Close",
@@ -987,6 +987,12 @@
    "Close": "24.02",
    "Adj Close": "24.02",
    "Volume": "2700"
+  },
+  {
+   "Date": "Dec 22 2026",
+   "Close": "24.01",
+   "Adj Close": "24.01",
+   "Volume": "1400"
   },
   {
    "Date": "Dec 23 2026",
