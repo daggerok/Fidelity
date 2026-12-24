@@ -753,18 +753,20 @@ describe('metrics 2', () => {
     expect(Object.keys(fresh).indexOf('dividendYieldBasis')).toBe(Object.keys(fresh).indexOf('dividendYieldText') + 1);
   });
 
-  test('a fund younger than one year publishes no 1-year or since-inception return, a fund past its anniversary does (calendar anniversary of the first trade date)', async () => {
+  test('a fund younger than one year publishes no 1-year or since-inception return, a fund past its anniversary does (calendar anniversary of the known inception date, not of a later Yahoo first trade date)', async () => {
     setSystemTime(new Date('2026-03-30T12:00:00Z'));
     await inWorld(async (root) => {
-      // history from 2025-01-02 to 2026-03-27 for both; FBND started trading 2025-06-02 (not one year old on 2026-03-27)
-      world.firstTrade.FBND = Date.UTC(2025, 5, 2, 13, 30) / 1000;
-      await quiet(() => main(env({ TICKERS: 'FBND FBCG' })));
+      // history from 2025-01-02 to 2026-03-27 for both; FAAA started 2026-02-12 (not one year old on 2026-03-27),
+      // Yahoo reports a first trade date for FBCG (inception 2020-06-05) that is later than its history
+      world.firstTrade.FBCG = Date.UTC(2026, 6, 17, 13, 30) / 1000;
+      await quiet(() => main(env({ TICKERS: 'FAAA FBCG' })));
       const rows = readJson(root, 'index.json').funds;
-      const young = rows.find((row: any) => row.ticker === 'FBND').metrics;
+      const young = rows.find((row: any) => row.ticker === 'FAAA').metrics;
       const old = rows.find((row: any) => row.ticker === 'FBCG').metrics;
+      expect(rows.find((row: any) => row.ticker === 'FBCG').inceptionDate).toBe('Jun 05 2020');
       expect([young.ytd === null, young.tr1y, young.siAnn, young.performanceAsOf]).toEqual([false, null, null, '2026-03-27']);
       expect([old.tr1y === null, old.siAnn === null]).toEqual([false, false]);
-      const monthEnd = readJson(root, 'funds/FBND/meta.json').returns.monthEnd;
+      const monthEnd = readJson(root, 'funds/FAAA/meta.json').returns.monthEnd;
       expect([monthEnd.yr1, monthEnd.sinceInception, monthEnd.yr1Text]).toEqual([null, null, '—']);
     });
   });
