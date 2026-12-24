@@ -2,7 +2,7 @@
  "ticker": "FBOT",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 887,
+ "totalRows": 888,
  "headers": [
   "Date",
   "Close",
@@ -5331,6 +5331,12 @@
    "Close": "34.903",
    "Adj Close": "34.9",
    "Volume": "21500"
+  },
+  {
+   "Date": "Dec 23 2026",
+   "Close": "35.082001",
+   "Adj Close": "35.08",
+   "Volume": "16700"
   }
  ]
 }

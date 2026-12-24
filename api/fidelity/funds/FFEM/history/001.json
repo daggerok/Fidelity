@@ -2,7 +2,7 @@
  "ticker": "FFEM",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 522,
+ "totalRows": 523,
  "headers": [
   "Date",
   "Close",
@@ -3141,6 +3141,12 @@
    "Close": "35.939999",
    "Adj Close": "35.94",
    "Volume": "12100"
+  },
+  {
+   "Date": "Dec 23 2026",
+   "Close": "36.077",
+   "Adj Close": "36.08",
+   "Volume": "6900"
   }
  ]
 }

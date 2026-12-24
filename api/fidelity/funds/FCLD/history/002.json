@@ -2,7 +2,7 @@
  "ticker": "FCLD",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1308,
+ "totalRows": 1309,
  "headers": [
   "Date",
   "Close",
@@ -1857,6 +1857,12 @@
    "Close": "38.41",
    "Adj Close": "38.41",
    "Volume": "18300"
+  },
+  {
+   "Date": "Dec 23 2026",
+   "Close": "38.59",
+   "Adj Close": "38.59",
+   "Volume": "11000"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "ticker": "FDMO",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2582,
+ "totalRows": 2583,
  "headers": [
   "Date",
   "Close",
@@ -3501,6 +3501,12 @@
    "Close": "84.980003",
    "Adj Close": "84.98",
    "Volume": "101500"
+  },
+  {
+   "Date": "Dec 23 2026",
+   "Close": "85.739998",
+   "Adj Close": "85.74",
+   "Volume": "44700"
   }
  ]
 }

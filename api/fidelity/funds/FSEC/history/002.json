@@ -2,7 +2,7 @@
  "ticker": "FSEC",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1457,
+ "totalRows": 1458,
  "headers": [
   "Date",
   "Close",
@@ -2751,6 +2751,12 @@
    "Close": "42.485001",
    "Adj Close": "42.49",
    "Volume": "240500"
+  },
+  {
+   "Date": "Dec 23 2026",
+   "Close": "42.5",
+   "Adj Close": "42.5",
+   "Volume": "175000"
   }
  ]
 }
