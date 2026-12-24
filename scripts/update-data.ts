@@ -1892,7 +1892,8 @@ async function processFund(
 
   // The shared "younger than one year" rule on the final returns: no 1y or since-inception figure before the first
   // anniversary of the inception date, no 3, 5 or 10-year one before those (calendar anniversary, inclusive).
-  const inception = chart?.firstTradeDate ? epochToIsoDate(chart.firstTradeDate) : seed.inception;
+  // The known inception date wins over Yahoo's first trade date, which can be years late (FDFF, FDIF, FMED, FMET, FPRO).
+  const inception = seed.inception || (chart?.firstTradeDate ? epochToIsoDate(chart.firstTradeDate) : null);
   const fresh = chart ? priceReturns(chart.days) : null;
   const returns = fresh ? withoutYoungReturns(fresh, inception, fresh.asOfDate, { yr1: 1, cagr3y: 3, cagr5y: 5, cagr10y: 10, siAnn: 1 }) : null;
   const metrics: JsonRecord = chart && returns
@@ -2079,7 +2080,7 @@ async function processFund(
     aum: netAssets === null ? '—' : formatAumDisplay(netAssets),
     aumValue: netAssets,
     asOfDate: returns ? formatEdgarDate(returns.asOfDate) : (previous.asOfDate || '—'),
-    inceptionDate: chart?.firstTradeDate ? formatEpochDate(chart.firstTradeDate) : (previous.inceptionDate || '—'),
+    inceptionDate: inception ? formatEdgarDate(inception) : (previous.inceptionDate || '—'),
     exchange: chart?.exchangeName || (previous.exchange || ''),
     closePrice: price === null ? '—' : `$${price.toFixed(2)}`,
     closePriceValue: price,
