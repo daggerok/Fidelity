@@ -832,8 +832,9 @@ describe('pipeline', () => {
         expect(Object.keys(fund.metrics).slice(-34, -2)).toEqual(['perf1y', 'perf3y', 'perf5y', 'perf10y', 'perfSi', 'maxDrawdown1y', 'maxDrawdown3y', 'maxDrawdown5y', 'maxDrawdown10y',
           'vsSpy1y', 'vsSpy3y', 'vsSpy5y', 'vsSpy10y', 'beta1ySpy', 'corr1ySpy', 'upCapture3ySpy', 'downCapture3ySpy', 'relStrength3mSpy', 'stressReturnSpy', 'stressBasisSpy',
           'vsQqq1y', 'vsQqq3y', 'vsQqq5y', 'vsQqq10y', 'beta1yQqq', 'corr1yQqq', 'upCapture3yQqq', 'downCapture3yQqq', 'relStrength3mQqq', 'stressReturnQqq', 'stressBasisQqq', 'benchmarkAsOf']);
-        // 0.12 + 0.13 in the last 12 months of the mock, the growth keys null (never 0)
-        expect([fund.metrics.dividendRate, fund.metrics.dividendGrowth, fund.metrics.dividendGrowth3y, fund.metrics.dividendGrowth5y, fund.metrics.dividendStreak, fund.metrics.dividendCut10y, fund.metrics.paymentsPerYear, fund.metrics.payFrequency]).toEqual([0.25, null, null, null, null, null, 2, 'semiannual']);
+        // 0.12 + 0.13 in the last 12 months of the mock, the growth keys null (never 0). The chart starts 2025-01-02 and FBND is older,
+        // so 2025 is a complete year (dividends block, listing year rule): streak 0 and no cut instead of null
+        expect([fund.metrics.dividendRate, fund.metrics.dividendGrowth, fund.metrics.dividendGrowth3y, fund.metrics.dividendGrowth5y, fund.metrics.dividendStreak, fund.metrics.dividendCut10y, fund.metrics.paymentsPerYear, fund.metrics.payFrequency]).toEqual([0.25, null, null, null, 0, false, 2, 'semiannual']);
         // the benchmarks answer the same bars as the fund: no difference, beta 1
         expect([fund.metrics.vsSpy1y, fund.metrics.beta1ySpy, fund.metrics.corr1yQqq, fund.metrics.perf1y, fund.metrics.benchmarkAsOf]).toEqual([0, 1, 1, 33.67, '2026-03-27']);
       }
