@@ -1275,7 +1275,14 @@ const HOLDINGS_HEADERS = ['Name', 'Ticker', 'Identifier', 'Weight', 'Market Valu
 /** Funds whose holdings legitimately fail a holdingsGuard check (geared, futures, look-through, top-N lists): ticker, or '*' for every fund -> relaxed checks. */
 export const HOLDINGS_GUARD_RELAX: Record<string, string[]> = {};
 /** Funds the issuer closed, each confirmed from an SEC filing or the issuer notice (`source`): never fetched or guarded, last published data kept, index row marked closed. */
-export const CLOSED_FUNDS: ClosedFund[] = [];
+export const CLOSED_FUNDS: ClosedFund[] = [
+  // liquidated: last trading day 2026-11-12, liquidation on or about 2026-11-19 (497 supplement of 2026-10-15)
+  { ticker: 'FDFF', closed: '2026-11-12', source: 'https://www.sec.gov/Archives/edgar/data/945908/000094590826000363/filing13610.htm' },
+  { ticker: 'FDIF', closed: '2026-11-12', source: 'https://www.sec.gov/Archives/edgar/data/945908/000094590826000363/filing13610.htm' },
+  { ticker: 'FMED', closed: '2026-11-12', source: 'https://www.sec.gov/Archives/edgar/data/945908/000094590826000363/filing13610.htm' },
+  { ticker: 'FMET', closed: '2026-11-12', source: 'https://www.sec.gov/Archives/edgar/data/945908/000094590826000363/filing13610.htm' },
+  { ticker: 'FPRO', closed: '2026-11-12', source: 'https://www.sec.gov/Archives/edgar/data/945908/000094590826000363/filing13610.htm' },
+];
 
 /** One run's SEC state: the two SEC ticker tables (each loaded once) and the N-PORT reader cache (submissions and documents). */
 let secState: { funds: Promise<Map<string, NportSeriesRef>> | null; names: Promise<Map<string, string>> | null; reader: Map<string, unknown> } = { funds: null, names: null, reader: new Map() };
