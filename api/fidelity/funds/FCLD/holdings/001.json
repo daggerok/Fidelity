@@ -2,7 +2,7 @@
  "ticker": "FCLD",
  "page": 1,
  "pageSize": 250,
- "totalRows": 53,
+ "totalRows": 54,
  "headers": [
   "Name",
   "Ticker",
@@ -14,481 +14,490 @@
  ],
  "rows": [
   {
-   "Name": "AMAZON.COM INC",
-   "Ticker": "AMZN",
-   "Identifier": "023135106",
-   "Weight": "1.8945398059",
-   "Market Value": "2789981.7",
-   "Shares Held": "11198",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "BOX INC",
-   "Ticker": "BOX",
-   "Identifier": "10316T104",
-   "Weight": "1.0582968771",
-   "Market Value": "1558494",
-   "Shares Held": "46550",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "COMMVAULT SYSTEMS INC",
-   "Ticker": "CVLT",
-   "Identifier": "204166102",
-   "Weight": "1.3030825323",
-   "Market Value": "1918976",
-   "Shares Held": "12800",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "DIGITAL REALTY TRUST INC",
-   "Ticker": "DLR",
-   "Identifier": "253868103",
-   "Weight": "2.7245323014",
-   "Market Value": "4012264.74",
-   "Shares Held": "22858",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "EQUINIX INC",
-   "Ticker": "EQIX",
-   "Identifier": "29444U700",
-   "Weight": "3.3761842256",
-   "Market Value": "4971915.7",
-   "Shares Held": "4915",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Fidelity Revere Street Trust",
-   "Ticker": "-",
-   "Identifier": "31635A105",
-   "Weight": "0.0388169918",
-   "Market Value": "57163.59",
-   "Shares Held": "57152.164",
-   "Asset Category": "STIV"
-  },
-  {
-   "Name": "Fidelity Revere Street Trust",
-   "Ticker": "-",
-   "Identifier": "31635A303",
-   "Weight": "3.5287018326",
-   "Market Value": "5196519.76",
-   "Shares Held": "5196000.162",
-   "Asset Category": "STIV"
-  },
-  {
-   "Name": "FIVE9 INC",
-   "Ticker": "FIVN",
-   "Identifier": "338307101",
-   "Weight": "0.8875918336",
-   "Market Value": "1307106.33",
-   "Shares Held": "38433",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "HUBSPOT INC",
-   "Ticker": "HUBS",
-   "Identifier": "443573100",
-   "Weight": "1.2940668132",
-   "Market Value": "1905699.06",
-   "Shares Held": "9297",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "DROPBOX INC",
-   "Ticker": "DBX",
-   "Identifier": "26210C104",
-   "Weight": "1.1023106528",
-   "Market Value": "1623310.6",
-   "Shares Held": "47956",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "HON HAI PRECISION INDUSTRY CO LTD",
-   "Ticker": "-",
-   "Identifier": "TW0002317005",
-   "Weight": "1.936947076",
-   "Market Value": "2852432.49",
-   "Shares Held": "361000",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "MICROSOFT CORP",
-   "Ticker": "MSFT",
-   "Identifier": "594918104",
-   "Weight": "4.5036765334",
-   "Market Value": "6632309.9",
-   "Shares Held": "12931",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "MONGODB INC",
-   "Ticker": "MDB",
-   "Identifier": "60937P106",
-   "Weight": "1.9908485199",
-   "Market Value": "2931810.1",
-   "Shares Held": "8410",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "NETAPP INC",
-   "Ticker": "NTAP",
-   "Identifier": "64110D104",
-   "Weight": "2.6536688635",
-   "Market Value": "3907908.16",
-   "Shares Held": "18602",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "NICE LTD",
-   "Ticker": "-",
-   "Identifier": "IL0002730112",
-   "Weight": "1.2062606391",
-   "Market Value": "1776391.87",
-   "Shares Held": "16590",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "PEGASYSTEMS INC",
-   "Ticker": "PEGA",
-   "Identifier": "705573103",
-   "Weight": "0.8600431631",
-   "Market Value": "1266536.96",
-   "Shares Held": "38057",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "EVERPURE INC",
-   "Ticker": "P",
-   "Identifier": "74624M102",
-   "Weight": "2.9949032257",
-   "Market Value": "4410424.72",
-   "Shares Held": "33724",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "TWILIO INC",
-   "Ticker": "TWLO",
-   "Identifier": "90138F102",
-   "Weight": "2.905249904",
-   "Market Value": "4278397.34",
-   "Shares Held": "14629",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "RINGCENTRAL INC",
-   "Ticker": "RNG",
-   "Identifier": "76680R206",
-   "Weight": "1.172916676",
-   "Market Value": "1727288.1",
-   "Shares Held": "23123",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "KINGDEE INTERNATIONAL SOFTWARE GROUP CO LTD",
-   "Ticker": "-",
-   "Identifier": "KYG525681477",
-   "Weight": "0.8304505493",
-   "Market Value": "1222957.59",
-   "Shares Held": "1306500",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "SALESFORCE INC",
-   "Ticker": "CRM",
-   "Identifier": "79466L302",
-   "Weight": "3.8978668925",
-   "Market Value": "5740168.28",
-   "Shares Held": "25004",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "ATLASSIAN CORP PLC",
-   "Ticker": "TEAM",
-   "Identifier": "049468101",
-   "Weight": "2.050950806",
-   "Market Value": "3020319.34",
-   "Shares Held": "16846",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "SERVICENOW INC",
-   "Ticker": "NOW",
-   "Identifier": "81762P102",
-   "Weight": "3.8119741552",
-   "Market Value": "5613678.9",
-   "Shares Held": "41890",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "TERADATA CORP DEL",
-   "Ticker": "TDC",
-   "Identifier": "88076W103",
-   "Weight": "0.9052625531",
-   "Market Value": "1333129",
-   "Shares Held": "46225",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "WESTERN DIGITAL CORP",
-   "Ticker": "WDC",
-   "Identifier": "958102105",
-   "Weight": "4.0858839673",
-   "Market Value": "6017050.4",
-   "Shares Held": "13240",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "WORKDAY INC",
-   "Ticker": "WDAY",
-   "Identifier": "98138H101",
-   "Weight": "2.2805120295",
-   "Market Value": "3358381.18",
-   "Shares Held": "17633",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "TRADE DESK INC (THE)",
-   "Ticker": "TTD",
-   "Identifier": "88339J105",
-   "Weight": "1.0040242776",
-   "Market Value": "1478569.81",
-   "Shares Held": "121493",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "NUTANIX INC",
-   "Ticker": "NTNX",
-   "Identifier": "67059N108",
-   "Weight": "1.8523795202",
-   "Market Value": "2727894.63",
-   "Shares Held": "38743",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "APPIAN CORP",
-   "Ticker": "APPN",
-   "Identifier": "03782L101",
-   "Weight": "0.6539821964",
-   "Market Value": "963082.62",
-   "Shares Held": "27306",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "DATADOG INC",
-   "Ticker": "DDOG",
-   "Identifier": "23804L103",
-   "Weight": "3.8498907661",
-   "Market Value": "5669516.55",
-   "Shares Held": "20703",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "DOCUSIGN INC",
-   "Ticker": "DOCU",
-   "Identifier": "256163106",
-   "Weight": "1.5977634953",
-   "Market Value": "2352936",
-   "Shares Held": "35040",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "ELASTIC NV",
-   "Ticker": "ESTC",
-   "Identifier": "NL0013056914",
-   "Weight": "1.3555955817",
-   "Market Value": "1996309",
-   "Shares Held": "21770",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "DELL TECHNOLOGIES INC",
-   "Ticker": "DELL",
-   "Identifier": "24703L202",
-   "Weight": "4.2670164362",
-   "Market Value": "6283793.95",
-   "Shares Held": "11681",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "UIPATH INC",
-   "Ticker": "PATH",
-   "Identifier": "90364P105",
-   "Weight": "0.9248869091",
-   "Market Value": "1362028.68",
-   "Shares Held": "106077",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "ZOOM COMMUNICATIONS INC",
-   "Ticker": "ZM",
-   "Identifier": "98980L101",
-   "Weight": "1.9060150952",
-   "Market Value": "2806880.71",
-   "Shares Held": "30923",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "DYNATRACE INC",
-   "Ticker": "DT",
-   "Identifier": "268150109",
-   "Weight": "1.8764357772",
-   "Market Value": "2763320.92",
-   "Shares Held": "47858",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "SNOWFLAKE INC",
-   "Ticker": "SNOW",
-   "Identifier": "833445109",
-   "Weight": "3.8525064229",
-   "Market Value": "5673368.48",
-   "Shares Held": "16708",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "KINGSOFT CLOUD HOLDINGS LTD",
-   "Ticker": "-",
-   "Identifier": "KYG5264S1012",
-   "Weight": "0.6822451402",
-   "Market Value": "1004703.86",
-   "Shares Held": "1604000",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "ZOOMINFO TECHNOLOGIES INC",
-   "Ticker": "GTM",
-   "Identifier": "98980F104",
-   "Weight": "0.5954185447",
-   "Market Value": "876839.24",
-   "Shares Held": "231356",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "JFROG LTD",
-   "Ticker": "FROG",
-   "Identifier": "IL0011684185",
-   "Weight": "1.48975658",
-   "Market Value": "2193880.32",
-   "Shares Held": "22608",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "DIGITALOCEAN HOLDINGS INC",
-   "Ticker": "DOCN",
-   "Identifier": "25402D102",
-   "Weight": "1.7123886248",
-   "Market Value": "2521737.95",
-   "Shares Held": "18905",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "APPLOVIN CORP",
+   "Name": "AppLovin Corp. Class A",
    "Ticker": "APP",
    "Identifier": "03831W108",
-   "Weight": "2.910919613",
-   "Market Value": "4286746.8",
-   "Shares Held": "14760",
+   "Weight": "4.561326",
+   "Market Value": "5987172.91",
+   "Shares Held": "12059",
    "Asset Category": "EC"
   },
   {
-   "Name": "MONDAY.COM LTD",
-   "Ticker": "MNDY",
-   "Identifier": "IL0011762130",
-   "Weight": "0.8415313778",
-   "Market Value": "1239275.7",
-   "Shares Held": "15795",
+   "Name": "Microsoft Corporation",
+   "Ticker": "MSFT",
+   "Identifier": "594918104",
+   "Weight": "4.423657",
+   "Market Value": "5806469.57",
+   "Shares Held": "12617",
    "Asset Category": "EC"
   },
   {
-   "Name": "ZETA GLOBAL HOLDINGS CORP",
-   "Ticker": "ZETA",
-   "Identifier": "98956A105",
-   "Weight": "1.2475205508",
-   "Market Value": "1837153.01",
-   "Shares Held": "58193",
+   "Name": "Western Digital Corporation",
+   "Ticker": "WDC",
+   "Identifier": "958102105",
+   "Weight": "4.196971",
+   "Market Value": "5508923.04",
+   "Shares Held": "15192",
    "Asset Category": "EC"
   },
   {
-   "Name": "SEAGATE TECHNOLOGY HOLDINGS PLC",
+   "Name": "Seagate Technology Holdings PLC",
    "Ticker": "STX",
    "Identifier": "IE00BKVD2N49",
-   "Weight": "4.9059322908",
-   "Market Value": "7224689.22",
-   "Shares Held": "7833",
+   "Weight": "4.143876",
+   "Market Value": "5439231.14",
+   "Shares Held": "8974",
    "Asset Category": "EC"
   },
   {
-   "Name": "INTAPP INC",
-   "Ticker": "INTA",
-   "Identifier": "45827U109",
-   "Weight": "0.7247687385",
-   "Market Value": "1067325.96",
-   "Shares Held": "29476",
+   "Name": "Equinix, Inc.",
+   "Ticker": "EQIX",
+   "Identifier": "29444U700",
+   "Weight": "3.727206",
+   "Market Value": "4892311.51",
+   "Shares Held": "4607",
    "Asset Category": "EC"
   },
   {
-   "Name": "GITLAB INC",
-   "Ticker": "GTLB",
-   "Identifier": "37637K108",
-   "Weight": "1.2050864785",
-   "Market Value": "1774662.75",
-   "Shares Held": "37559",
+   "Name": "Snowflake, Inc.",
+   "Ticker": "SNOW",
+   "Identifier": "833445109",
+   "Weight": "3.657091",
+   "Market Value": "4800278.7",
+   "Shares Held": "16386",
    "Asset Category": "EC"
   },
   {
-   "Name": "OVH GROUPE SAS",
-   "Ticker": "-",
-   "Identifier": "FR0014005HJ9",
-   "Weight": "0.5236237884",
-   "Market Value": "771111.16",
-   "Shares Held": "40946",
+   "Name": "Dell Technologies, Inc. Class C",
+   "Ticker": "DELL",
+   "Identifier": "24703L202",
+   "Weight": "3.59617",
+   "Market Value": "4720314.68",
+   "Shares Held": "13084",
    "Asset Category": "EC"
   },
   {
-   "Name": "IONOS SE",
-   "Ticker": "-",
-   "Identifier": "DE000A3E00M1",
-   "Weight": "0.7234605536",
-   "Market Value": "1065399.47",
-   "Shares Held": "29777",
+   "Name": "Salesforce, Inc.",
+   "Ticker": "CRM",
+   "Identifier": "79466L302",
+   "Weight": "3.519744",
+   "Market Value": "4619998.2",
+   "Shares Held": "30039",
    "Asset Category": "EC"
   },
   {
-   "Name": "COREWEAVE INC",
-   "Ticker": "CRWV",
-   "Identifier": "21873S108",
-   "Weight": "2.0288552069",
-   "Market Value": "2987780.4",
-   "Shares Held": "34295",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "SANDISK CORP/DE",
+   "Name": "Sandisk Corporation",
    "Ticker": "SNDK",
    "Identifier": "80004C200",
-   "Weight": "4.8865764994",
-   "Market Value": "7196185.04",
-   "Shares Held": "4136",
+   "Weight": "3.286864",
+   "Market Value": "4314321.47",
+   "Shares Held": "49411",
    "Asset Category": "EC"
   },
   {
-   "Name": "NIQ GLOBAL INTELLIGENCE PLC",
+   "Name": "Datadog, Inc. Class A",
+   "Ticker": "DDOG",
+   "Identifier": "23804L103",
+   "Weight": "3.064381",
+   "Market Value": "4022291.2",
+   "Shares Held": "20606",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "ServiceNow, Inc.",
+   "Ticker": "NOW",
+   "Identifier": "81762P102",
+   "Weight": "3.052484",
+   "Market Value": "4006675.2",
+   "Shares Held": "51315",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Digital Realty Trust, Inc.",
+   "Ticker": "DLR",
+   "Identifier": "253868103",
+   "Weight": "2.967805",
+   "Market Value": "3895525.44",
+   "Shares Held": "22419",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Everpure, Inc. Class A",
+   "Ticker": "P",
+   "Identifier": "74624M102",
+   "Weight": "2.907668",
+   "Market Value": "3816589.8",
+   "Shares Held": "27420",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "NetApp, Inc.",
+   "Ticker": "NTAP",
+   "Identifier": "64110D104",
+   "Weight": "2.733564",
+   "Market Value": "3588062.7",
+   "Shares Held": "17690",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Workday, Inc. Class A",
+   "Ticker": "WDAY",
+   "Identifier": "98138H101",
+   "Weight": "2.251086",
+   "Market Value": "2954763.81",
+   "Shares Held": "18153",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "MongoDB, Inc. Class A",
+   "Ticker": "MDB",
+   "Identifier": "60937P106",
+   "Weight": "2.126494",
+   "Market Value": "2791225.64",
+   "Shares Held": "9892",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Amazon.com, Inc.",
+   "Ticker": "AMZN",
+   "Identifier": "023135106",
+   "Weight": "2.107074",
+   "Market Value": "2765735.28",
+   "Shares Held": "10122",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Twilio, Inc. Class A",
+   "Ticker": "TWLO",
+   "Identifier": "90138F102",
+   "Weight": "2.02107",
+   "Market Value": "2652846",
+   "Shares Held": "15220",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Zoom Communications, Inc. Class A",
+   "Ticker": "ZM",
+   "Identifier": "98980L101",
+   "Weight": "2.008378",
+   "Market Value": "2636186.73",
+   "Shares Held": "29811",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "CoreWeave, Inc. Class A",
+   "Ticker": "CRWV",
+   "Identifier": "21873S108",
+   "Weight": "2.004584",
+   "Market Value": "2631206.7",
+   "Shares Held": "47205",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Hon Hai Precision Industry Co., Ltd.",
+   "Ticker": "2317",
+   "Identifier": "",
+   "Weight": "1.909653",
+   "Market Value": "2506601.01",
+   "Shares Held": "378000",
+   "Asset Category": ""
+  },
+  {
+   "Name": "Super Micro Computer, Inc.",
+   "Ticker": "SMCI",
+   "Identifier": "",
+   "Weight": "1.812256",
+   "Market Value": "2378758.4",
+   "Shares Held": "86816",
+   "Asset Category": ""
+  },
+  {
+   "Name": "Dynatrace, Inc.",
+   "Ticker": "DT",
+   "Identifier": "268150109",
+   "Weight": "1.786599",
+   "Market Value": "2345081.18",
+   "Shares Held": "44762",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "DocuSign, Inc.",
+   "Ticker": "DOCU",
+   "Identifier": "256163106",
+   "Weight": "1.780882",
+   "Market Value": "2337576.75",
+   "Shares Held": "29385",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Atlassian Corp Class A",
+   "Ticker": "TEAM",
+   "Identifier": "049468101",
+   "Weight": "1.779701",
+   "Market Value": "2336025.87",
+   "Shares Held": "18639",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Nutanix, Inc. Class A",
+   "Ticker": "NTNX",
+   "Identifier": "67059N108",
+   "Weight": "1.735856",
+   "Market Value": "2278475.68",
+   "Shares Held": "45172",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Sage Group plc",
+   "Ticker": "SGE",
+   "Identifier": "",
+   "Weight": "1.670817",
+   "Market Value": "2193106.41",
+   "Shares Held": "147855",
+   "Asset Category": ""
+  },
+  {
+   "Name": "JFrog Ltd.",
+   "Ticker": "FROG",
+   "Identifier": "IL0011684185",
+   "Weight": "1.62369",
+   "Market Value": "2131247.7",
+   "Shares Held": "18146",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Zeta Global Holdings Corp. Class A",
+   "Ticker": "ZETA",
+   "Identifier": "98956A105",
+   "Weight": "1.412093",
+   "Market Value": "1853505.6",
+   "Shares Held": "50367",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Commvault Systems, Inc.",
+   "Ticker": "CVLT",
+   "Identifier": "204166102",
+   "Weight": "1.38522",
+   "Market Value": "1818233.22",
+   "Shares Held": "9987",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "DigitalOcean Holdings, Inc.",
+   "Ticker": "DOCN",
+   "Identifier": "25402D102",
+   "Weight": "1.363173",
+   "Market Value": "1789294.18",
+   "Shares Held": "21818",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Gitlab, Inc. Class A",
+   "Ticker": "GTLB",
+   "Identifier": "37637K108",
+   "Weight": "1.352568",
+   "Market Value": "1775374",
+   "Shares Held": "33650",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Trade Desk, Inc. Class A",
+   "Ticker": "TTD",
+   "Identifier": "88339J105",
+   "Weight": "1.284223",
+   "Market Value": "1685664.56",
+   "Shares Held": "112228",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Elastic NV",
+   "Ticker": "ESTC",
+   "Identifier": "NL0013056914",
+   "Weight": "1.280637",
+   "Market Value": "1680958.15",
+   "Shares Held": "21715",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Box, Inc. Class A",
+   "Ticker": "BOX",
+   "Identifier": "10316T104",
+   "Weight": "1.233751",
+   "Market Value": "1619415.6",
+   "Shares Held": "35220",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "HubSpot, Inc.",
+   "Ticker": "HUBS",
+   "Identifier": "443573100",
+   "Weight": "1.203667",
+   "Market Value": "1579926.79",
+   "Shares Held": "10069",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "NICE Ltd.",
+   "Ticker": "NICE",
+   "Identifier": "",
+   "Weight": "1.198252",
+   "Market Value": "1572819.93",
+   "Shares Held": "17583",
+   "Asset Category": ""
+  },
+  {
+   "Name": "RingCentral, Inc. Class A",
+   "Ticker": "RNG",
+   "Identifier": "76680R206",
+   "Weight": "1.156889",
+   "Market Value": "1518526.24",
+   "Shares Held": "21436",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Dropbox, Inc. Class A",
+   "Ticker": "DBX",
+   "Identifier": "26210C104",
+   "Weight": "1.149254",
+   "Market Value": "1508504.6",
+   "Shares Held": "42137",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Kingdee International Software Group Co., Ltd.",
+   "Ticker": "268",
+   "Identifier": "",
+   "Weight": "1.078888",
+   "Market Value": "1416142.38",
+   "Shares Held": "1267500",
+   "Asset Category": ""
+  },
+  {
+   "Name": "Teradata Corporation",
+   "Ticker": "TDC",
+   "Identifier": "88076W103",
+   "Weight": "0.901258",
+   "Market Value": "1182987.03",
+   "Shares Held": "36591",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "UiPath, Inc. Class A",
+   "Ticker": "PATH",
+   "Identifier": "90364P105",
+   "Weight": "0.896442",
+   "Market Value": "1176665.14",
+   "Shares Held": "130886",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Fidelity Revere Street Trust Central Cash Collateral Fund",
+   "Ticker": "-",
+   "Identifier": "",
+   "Weight": "0.894141",
+   "Market Value": "1173644.66",
+   "Shares Held": "1173527",
+   "Asset Category": ""
+  },
+  {
+   "Name": "Five9, Inc.",
+   "Ticker": "FIVN",
+   "Identifier": "338307101",
+   "Weight": "0.882626",
+   "Market Value": "1158530.1",
+   "Shares Held": "42437",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Pegasystems Inc.",
+   "Ticker": "PEGA",
+   "Identifier": "705573103",
+   "Weight": "0.868236",
+   "Market Value": "1139642.42",
+   "Shares Held": "41083",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "monday.com Ltd.",
+   "Ticker": "MNDY",
+   "Identifier": "IL0011762130",
+   "Weight": "0.857598",
+   "Market Value": "1125678.56",
+   "Shares Held": "16976",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "IONOS Group SE",
+   "Ticker": "IOS",
+   "Identifier": "",
+   "Weight": "0.850934",
+   "Market Value": "1116932.13",
+   "Shares Held": "27390",
+   "Asset Category": ""
+  },
+  {
+   "Name": "Appian Corporation Class A",
+   "Ticker": "APPN",
+   "Identifier": "03782L101",
+   "Weight": "0.850411",
+   "Market Value": "1116245.12",
+   "Shares Held": "19597",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Intapp, Inc.",
+   "Ticker": "INTA",
+   "Identifier": "45827U109",
+   "Weight": "0.783038",
+   "Market Value": "1027811.46",
+   "Shares Held": "25422",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Kingsoft Cloud Holdings Ltd.",
+   "Ticker": "3896",
+   "Identifier": "",
+   "Weight": "0.683704",
+   "Market Value": "897426.64",
+   "Shares Held": "1948000",
+   "Asset Category": ""
+  },
+  {
+   "Name": "NIQ Global Intelligence PLC",
    "Ticker": "NIQ",
    "Identifier": "IE000JMT8VI3",
-   "Weight": "0.566952456",
-   "Market Value": "834918.84",
-   "Shares Held": "49084",
+   "Weight": "0.681395",
+   "Market Value": "894395.1",
+   "Shares Held": "54042",
    "Asset Category": "EC"
   },
   {
-   "Name": "CHICAGO MERCANTILE EXCH INC",
+   "Name": "DERIVATIVE SECURITIES (OTHER)",
    "Ticker": "-",
-   "Identifier": "-",
-   "Weight": "-0.0001857883",
-   "Market Value": "-273.6",
-   "Shares Held": "2",
-   "Asset Category": "DE"
+   "Identifier": "",
+   "Weight": "0.004038",
+   "Market Value": "5300.51",
+   "Shares Held": "5300.51",
+   "Asset Category": ""
+  },
+  {
+   "Name": "FUTURES",
+   "Ticker": "-",
+   "Identifier": "",
+   "Weight": "0.00295",
+   "Market Value": "3872.65",
+   "Shares Held": "3872.65",
+   "Asset Category": ""
+  },
+  {
+   "Name": "U.S. Dollar",
+   "Ticker": "-",
+   "Identifier": "",
+   "Weight": "-0.712334",
+   "Market Value": "-935005.93",
+   "Shares Held": "-935005.93",
+   "Asset Category": ""
   }
  ]
 }

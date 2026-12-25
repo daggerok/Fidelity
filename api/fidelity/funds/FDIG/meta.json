@@ -20,7 +20,7 @@
  },
  "marketPrice": {
   "display": "$29.10",
-  "value": 29.101,
+  "value": 29.1015,
   "asOfDate": "Dec 24 2026"
  },
  "premiumDiscount": {
@@ -121,8 +121,9 @@
    "holdings/001.json"
   ],
   "pageSize": 250,
-  "totalRows": 61,
-  "asOf": "Sep 30 2026"
+  "totalRows": 52,
+  "asOf": "Dec 23 2026",
+  "source": "TradingView"
  },
  "history": {
   "pages": [

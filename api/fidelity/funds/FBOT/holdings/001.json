@@ -2,7 +2,7 @@
  "ticker": "FBOT",
  "page": 1,
  "pageSize": 250,
- "totalRows": 51,
+ "totalRows": 49,
  "headers": [
   "Name",
   "Ticker",
@@ -14,463 +14,445 @@
  ],
  "rows": [
   {
-   "Name": "TERADYNE INC",
-   "Ticker": "TER",
-   "Identifier": "880770102",
-   "Weight": "5.5163683104",
-   "Market Value": "12031003.53",
-   "Shares Held": "34391",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "SYNOPSYS INC",
-   "Ticker": "SNPS",
-   "Identifier": "871607107",
-   "Weight": "1.356482731",
-   "Market Value": "2958440.7",
-   "Shares Held": "6730",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "RECRUIT HOLDINGS CO LTD",
-   "Ticker": "-",
-   "Identifier": "JP3970300004",
-   "Weight": "2.0431741103",
-   "Market Value": "4456090.23",
-   "Shares Held": "39081",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "AMAZON.COM INC",
-   "Ticker": "AMZN",
-   "Identifier": "023135106",
-   "Weight": "2.1227401504",
-   "Market Value": "4629620.94",
-   "Shares Held": "17822",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "SMC CORP",
-   "Ticker": "-",
-   "Identifier": "JP3162600005",
-   "Weight": "2.3867047249",
-   "Market Value": "5205318.31",
-   "Shares Held": "11760",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "MICROSOFT CORP",
-   "Ticker": "MSFT",
-   "Identifier": "594918104",
-   "Weight": "1.1339197563",
-   "Market Value": "2473038.75",
-   "Shares Held": "4875",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "ALPHABET INC",
-   "Ticker": "GOOGL",
-   "Identifier": "02079K107",
-   "Weight": "2.7928219654",
-   "Market Value": "6091045.6",
-   "Shares Held": "18160",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "AXON ENTERPRISE INC",
-   "Ticker": "AXON",
-   "Identifier": "05464C101",
-   "Weight": "4.3117450195",
-   "Market Value": "9403762.88",
-   "Shares Held": "16598",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "SYMBOTIC INC",
-   "Ticker": "SYM",
-   "Identifier": "87151X101",
-   "Weight": "0.9743772613",
-   "Market Value": "2125082.23",
-   "Shares Held": "53569",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "DEERE and CO",
+   "Name": "Deere & Company",
    "Ticker": "DE",
    "Identifier": "244199105",
-   "Weight": "5.1829117478",
-   "Market Value": "11303746.6",
-   "Shares Held": "17260",
+   "Weight": "5.598886",
+   "Market Value": "9569285.76",
+   "Shares Held": "14997",
    "Asset Category": "EC"
   },
   {
-   "Name": "PALANTIR TECHNOLOGIES INC",
+   "Name": "Taiwan Semiconductor Manufacturing Co., Ltd.",
+   "Ticker": "2330",
+   "Identifier": "",
+   "Weight": "5.598499",
+   "Market Value": "9568624.28",
+   "Shares Held": "153237",
+   "Asset Category": ""
+  },
+  {
+   "Name": "Palantir Technologies Inc. Class A",
    "Ticker": "PLTR",
    "Identifier": "69608A108",
-   "Weight": "3.7517596954",
-   "Market Value": "8182454.76",
-   "Shares Held": "43902",
+   "Weight": "4.638276",
+   "Market Value": "7927467.52",
+   "Shares Held": "38144",
    "Asset Category": "EC"
   },
   {
-   "Name": "AUTODESK INC",
-   "Ticker": "ADSK",
-   "Identifier": "052769106",
-   "Weight": "0.9500924645",
-   "Market Value": "2072117.95",
-   "Shares Held": "8015",
+   "Name": "Axon Enterprise Inc",
+   "Ticker": "AXON",
+   "Identifier": "05464C101",
+   "Weight": "3.577188",
+   "Market Value": "6113918.46",
+   "Shares Held": "14422",
    "Asset Category": "EC"
   },
   {
-   "Name": "BYD CO LTD",
-   "Ticker": "-",
-   "Identifier": "CNE100000296",
-   "Weight": "1.2655781387",
-   "Market Value": "2760181.01",
-   "Shares Held": "248114",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "ROCKET LAB CORP",
-   "Ticker": "RKLB",
-   "Identifier": "773121108",
-   "Weight": "0.9428426675",
-   "Market Value": "2056306.4",
-   "Shares Held": "32170",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "DASSAULT SYSTEMES SA",
-   "Ticker": "-",
-   "Identifier": "FR0014003TT8",
-   "Weight": "1.8504625107",
-   "Market Value": "4035793.07",
-   "Shares Held": "152123",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "HESAI GROUP",
-   "Ticker": "HSAI",
-   "Identifier": "428050108",
-   "Weight": "0.4457426216",
-   "Market Value": "972148.84",
-   "Shares Held": "60307",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "EMERSON ELECTRIC CO",
-   "Ticker": "EMR",
-   "Identifier": "291011104",
-   "Weight": "2.5235835637",
-   "Market Value": "5503846.2",
-   "Shares Held": "36105",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "MANHATTAN ASSOCS INC",
-   "Ticker": "-",
-   "Identifier": "562750109",
-   "Weight": "0.843960513",
-   "Market Value": "1840647.93",
-   "Shares Held": "8247",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "TESLA INC",
-   "Ticker": "TSLA",
-   "Identifier": "88160R101",
-   "Weight": "1.5531420519",
-   "Market Value": "3387347.7",
-   "Shares Held": "9206",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "FANUC CORPORATION",
-   "Ticker": "-",
-   "Identifier": "JP3802400006",
-   "Weight": "1.5418471409",
-   "Market Value": "3362713.9",
-   "Shares Held": "88719",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "MISUMI GROUP INC",
-   "Ticker": "-",
-   "Identifier": "JP3885400006",
-   "Weight": "2.2272023361",
-   "Market Value": "4857449.26",
-   "Shares Held": "206377",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "ESTUN AUTOMATION CO LTD",
-   "Ticker": "-",
-   "Identifier": "CNE100001X35",
-   "Weight": "0.725576143",
-   "Market Value": "1582455.82",
-   "Shares Held": "335872",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "RENISHAW PLC",
-   "Ticker": "-",
-   "Identifier": "GB0007323586",
-   "Weight": "2.0819718988",
-   "Market Value": "4540706.83",
-   "Shares Held": "65643",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "HEXAGON AB",
-   "Ticker": "-",
-   "Identifier": "SE0015961909",
-   "Weight": "1.6715860423",
-   "Market Value": "3645669.84",
-   "Shares Held": "348995",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "KEYENCE CORP",
-   "Ticker": "-",
-   "Identifier": "JP3236200006",
-   "Weight": "2.7601797791",
-   "Market Value": "6019854.15",
-   "Shares Held": "11495",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "KARDEX HOLDING AG",
-   "Ticker": "-",
-   "Identifier": "CH0100837282",
-   "Weight": "1.2690524685",
-   "Market Value": "2767758.4",
-   "Shares Held": "8655",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "PONY AI INC",
-   "Ticker": "PONY",
-   "Identifier": "732908108",
-   "Weight": "0.478028516",
-   "Market Value": "1042563.23",
-   "Shares Held": "147047",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "CATERPILLAR INC",
-   "Ticker": "CAT",
-   "Identifier": "149123101",
-   "Weight": "1.5594978866",
-   "Market Value": "3401209.55",
-   "Shares Held": "4265",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "SHENZHEN INOVANCE TECHNOLOGY CO LTD",
-   "Ticker": "-",
-   "Identifier": "CNE100000V46",
-   "Weight": "1.7082503023",
-   "Market Value": "3725633.29",
-   "Shares Held": "404644",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "BETA TECHNOLOGIES INC",
-   "Ticker": "BETA",
-   "Identifier": "086921103",
-   "Weight": "1.0257525906",
-   "Market Value": "2237130",
-   "Shares Held": "111300",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "INTUITIVE SURGICAL INC",
-   "Ticker": "ISRG",
-   "Identifier": "46120E602",
-   "Weight": "0.7188276517",
-   "Market Value": "1567737.6",
-   "Shares Held": "4160",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "TAIWAN SEMICONDUCTOR MFG CO LTD",
-   "Ticker": "-",
-   "Identifier": "TW0002330008",
-   "Weight": "6.5098367764",
-   "Market Value": "14197723",
-   "Shares Held": "187162",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "KOMATSU LTD",
-   "Ticker": "-",
-   "Identifier": "JP3304200003",
-   "Weight": "1.842394108",
-   "Market Value": "4018196.17",
-   "Shares Held": "86301",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "SANDVIK AB",
-   "Ticker": "-",
-   "Identifier": "SE0000667891",
-   "Weight": "1.8609668907",
-   "Market Value": "4058702.75",
-   "Shares Held": "101126",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Fidelity Revere Street Trust",
-   "Ticker": "-",
-   "Identifier": "31635A105",
-   "Weight": "0.8070851996",
-   "Market Value": "1760224.18",
-   "Shares Held": "1759872.205",
-   "Asset Category": "STIV"
-  },
-  {
-   "Name": "TELEDYNE TECHNOLOGIES INC",
-   "Ticker": "TDY",
-   "Identifier": "879360105",
-   "Weight": "0.9923712359",
-   "Market Value": "2164326.45",
-   "Shares Held": "3531",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "SIEMENS AG",
-   "Ticker": "-",
-   "Identifier": "DE0007236101",
-   "Weight": "3.3340203768",
-   "Market Value": "7271380.13",
-   "Shares Held": "21919",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "AIRTAC INTERNATIONAL GROUP",
-   "Ticker": "-",
-   "Identifier": "KYG014081064",
-   "Weight": "2.4718372426",
-   "Market Value": "5390989.31",
-   "Shares Held": "119941",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "PTC INC",
+   "Name": "PTC Inc.",
    "Ticker": "PTC",
    "Identifier": "69370C100",
-   "Weight": "1.6059118972",
-   "Market Value": "3502436.86",
-   "Shares Held": "22489",
+   "Weight": "3.424312",
+   "Market Value": "5852631.85",
+   "Shares Held": "29795",
    "Asset Category": "EC"
   },
   {
-   "Name": "THK CO LTD",
-   "Ticker": "-",
-   "Identifier": "JP3539250005",
-   "Weight": "3.0922316834",
-   "Market Value": "6744047.57",
-   "Shares Held": "162400",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Fidelity Revere Street Trust",
-   "Ticker": "-",
-   "Identifier": "31635A303",
-   "Weight": "0.0387901772",
-   "Market Value": "84600",
-   "Shares Held": "84591.543",
-   "Asset Category": "STIV"
-  },
-  {
-   "Name": "NVIDIA CORP",
+   "Name": "NVIDIA Corporation",
    "Ticker": "NVDA",
    "Identifier": "67066G104",
-   "Weight": "4.8333486461",
-   "Market Value": "10541361.88",
-   "Shares Held": "47746",
+   "Weight": "3.417553",
+   "Market Value": "5841080.42",
+   "Shares Held": "41482",
    "Asset Category": "EC"
   },
   {
-   "Name": "ATS CORP",
+   "Name": "Fidelity Revere Street Trust Central Cash Collateral Fund",
    "Ticker": "-",
-   "Identifier": "00217Y104",
-   "Weight": "1.1126601257",
-   "Market Value": "2426672.25",
-   "Shares Held": "125870",
+   "Identifier": "",
+   "Weight": "3.367472",
+   "Market Value": "5755484.99",
+   "Shares Held": "5754910",
+   "Asset Category": ""
+  },
+  {
+   "Name": "Siemens AG",
+   "Ticker": "SIE",
+   "Identifier": "",
+   "Weight": "3.135103",
+   "Market Value": "5358333.75",
+   "Shares Held": "19044",
+   "Asset Category": ""
+  },
+  {
+   "Name": "Emerson Electric Co.",
+   "Ticker": "EMR",
+   "Identifier": "291011104",
+   "Weight": "3.017631",
+   "Market Value": "5157556.8",
+   "Shares Held": "31372",
    "Asset Category": "EC"
   },
   {
-   "Name": "DAIFUKU CO LTD",
-   "Ticker": "-",
-   "Identifier": "JP3497400006",
-   "Weight": "2.6631069801",
-   "Market Value": "5808141.82",
-   "Shares Held": "159864",
+   "Name": "Teradyne, Inc.",
+   "Ticker": "TER",
+   "Identifier": "880770102",
+   "Weight": "2.933555",
+   "Market Value": "5013859.33",
+   "Shares Held": "22147",
    "Asset Category": "EC"
   },
   {
-   "Name": "HIWIN TECHNOLOGIES CORP",
-   "Ticker": "-",
-   "Identifier": "TW0002049004",
-   "Weight": "1.5676054876",
-   "Market Value": "3418891.94",
-   "Shares Held": "309693",
+   "Name": "THK Co., Ltd.",
+   "Ticker": "6481",
+   "Identifier": "",
+   "Weight": "2.798835",
+   "Market Value": "4783604.32",
+   "Shares Held": "141329",
+   "Asset Category": ""
+  },
+  {
+   "Name": "Keyence Corporation",
+   "Ticker": "6861",
+   "Identifier": "",
+   "Weight": "2.774688",
+   "Market Value": "4742333.78",
+   "Shares Held": "50172",
+   "Asset Category": ""
+  },
+  {
+   "Name": "Alphabet Inc. Class C",
+   "Ticker": "GOOG",
+   "Identifier": "",
+   "Weight": "2.636105",
+   "Market Value": "4505475.5",
+   "Shares Held": "15781",
+   "Asset Category": ""
+  },
+  {
+   "Name": "Hexagon AB Class B",
+   "Ticker": "HEXA_B",
+   "Identifier": "",
+   "Weight": "2.567488",
+   "Market Value": "4388198.36",
+   "Shares Held": "425087",
+   "Asset Category": ""
+  },
+  {
+   "Name": "Amazon.com, Inc.",
+   "Ticker": "AMZN",
+   "Identifier": "023135106",
+   "Weight": "2.475903",
+   "Market Value": "4231667.88",
+   "Shares Held": "15487",
    "Asset Category": "EC"
   },
   {
-   "Name": "AMETEK INC NEW",
+   "Name": "Fanuc Corporation",
+   "Ticker": "6954",
+   "Identifier": "",
+   "Weight": "2.475696",
+   "Market Value": "4231313.83",
+   "Shares Held": "113472",
+   "Asset Category": ""
+  },
+  {
+   "Name": "SMC Corporation",
+   "Ticker": "6273",
+   "Identifier": "",
+   "Weight": "2.418148",
+   "Market Value": "4132955.29",
+   "Shares Held": "10292",
+   "Asset Category": ""
+  },
+  {
+   "Name": "Manhattan Associates, Inc.",
+   "Ticker": "MANH",
+   "Identifier": "",
+   "Weight": "2.349208",
+   "Market Value": "4015128",
+   "Shares Held": "17680",
+   "Asset Category": ""
+  },
+  {
+   "Name": "Daifuku Co., Ltd.",
+   "Ticker": "6383",
+   "Identifier": "",
+   "Weight": "2.348871",
+   "Market Value": "4014551.34",
+   "Shares Held": "138955",
+   "Asset Category": ""
+  },
+  {
+   "Name": "Renishaw plc",
+   "Ticker": "RSW",
+   "Identifier": "",
+   "Weight": "2.335926",
+   "Market Value": "3992427.09",
+   "Shares Held": "57030",
+   "Asset Category": ""
+  },
+  {
+   "Name": "MISUMI Group Inc.",
+   "Ticker": "9962",
+   "Identifier": "",
+   "Weight": "2.334727",
+   "Market Value": "3990377.65",
+   "Shares Held": "165480",
+   "Asset Category": ""
+  },
+  {
+   "Name": "Epiroc AB Class A",
+   "Ticker": "EPI_A",
+   "Identifier": "",
+   "Weight": "2.313802",
+   "Market Value": "3954614.1",
+   "Shares Held": "173331",
+   "Asset Category": ""
+  },
+  {
+   "Name": "Shenzhen Inovance Technology Co., Ltd Class A",
+   "Ticker": "300124",
+   "Identifier": "",
+   "Weight": "2.044979",
+   "Market Value": "3495157.51",
+   "Shares Held": "404644",
+   "Asset Category": ""
+  },
+  {
+   "Name": "HIWIN Technologies Corp.",
+   "Ticker": "2049",
+   "Identifier": "",
+   "Weight": "2.024767",
+   "Market Value": "3460612.67",
+   "Shares Held": "301959",
+   "Asset Category": ""
+  },
+  {
+   "Name": "Recruit Holdings Co., Ltd.",
+   "Ticker": "6098",
+   "Identifier": "",
+   "Weight": "2.020068",
+   "Market Value": "3452580.69",
+   "Shares Held": "34097",
+   "Asset Category": ""
+  },
+  {
+   "Name": "Airtac International Group",
+   "Ticker": "1590",
+   "Identifier": "",
+   "Weight": "2.010061",
+   "Market Value": "3435477.17",
+   "Shares Held": "113046",
+   "Asset Category": ""
+  },
+  {
+   "Name": "Samsara, Inc. Class A",
+   "Ticker": "IOT",
+   "Identifier": "",
+   "Weight": "1.840194",
+   "Market Value": "3145151.12",
+   "Shares Held": "73588",
+   "Asset Category": ""
+  },
+  {
+   "Name": "AMETEK, Inc.",
    "Ticker": "AME",
    "Identifier": "031100100",
-   "Weight": "1.5580131215",
-   "Market Value": "3397971.33",
-   "Shares Held": "14449",
+   "Weight": "1.770918",
+   "Market Value": "3026749.36",
+   "Shares Held": "12556",
    "Asset Category": "EC"
   },
   {
-   "Name": "NEMETSCHEK SE",
-   "Ticker": "-",
-   "Identifier": "DE0006452907",
-   "Weight": "0.5107668249",
-   "Market Value": "1113964.32",
-   "Shares Held": "13642",
-   "Asset Category": "EC"
+   "Name": "Bloom Energy Corporation Class A",
+   "Ticker": "BE",
+   "Identifier": "",
+   "Weight": "1.725047",
+   "Market Value": "2948348.05",
+   "Shares Held": "13555",
+   "Asset Category": ""
   },
   {
-   "Name": "OCTAVE INTELLIGENCE PLC",
-   "Ticker": "OCTV",
-   "Identifier": "IE0003YHD8K8",
-   "Weight": "0.3200143769",
-   "Market Value": "697940",
-   "Shares Held": "34897",
-   "Asset Category": "EC"
+   "Name": "Komatsu Ltd.",
+   "Ticker": "6301",
+   "Identifier": "",
+   "Weight": "1.669712",
+   "Market Value": "2853773.61",
+   "Shares Held": "75344",
+   "Asset Category": ""
   },
   {
-   "Name": "ROCKWELL AUTOMATION INC",
-   "Ticker": "ROK",
-   "Identifier": "773903109",
-   "Weight": "1.6979422299",
-   "Market Value": "3703151.75",
-   "Shares Held": "8725",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "EPIROC AB",
-   "Ticker": "-",
-   "Identifier": "SE0015658109",
-   "Weight": "1.5151168848",
-   "Market Value": "3304416.16",
-   "Shares Held": "119609",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "UBER TECHNOLOGIES INC",
+   "Name": "Uber Technologies, Inc.",
    "Ticker": "UBER",
    "Identifier": "90353T100",
-   "Weight": "1.8219077958",
-   "Market Value": "3973516.25",
-   "Shares Held": "52525",
+   "Weight": "1.634536",
+   "Market Value": "2793652.26",
+   "Shares Held": "45633",
    "Asset Category": "EC"
+  },
+  {
+   "Name": "Rockwell Automation, Inc.",
+   "Ticker": "ROK",
+   "Identifier": "773903109",
+   "Weight": "1.521577",
+   "Market Value": "2600590.4",
+   "Shares Held": "6455",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Synopsys, Inc.",
+   "Ticker": "SNPS",
+   "Identifier": "871607107",
+   "Weight": "1.445319",
+   "Market Value": "2470253.68",
+   "Shares Held": "5848",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Symbotic, Inc. Class A",
+   "Ticker": "SYM",
+   "Identifier": "87151X101",
+   "Weight": "1.311996",
+   "Market Value": "2242386.76",
+   "Shares Held": "66698",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Dassault Systemes SE",
+   "Ticker": "DSY",
+   "Identifier": "",
+   "Weight": "1.268355",
+   "Market Value": "2167797.45",
+   "Shares Held": "86553",
+   "Asset Category": ""
+  },
+  {
+   "Name": "Teledyne Technologies Incorporated",
+   "Ticker": "TDY",
+   "Identifier": "879360105",
+   "Weight": "1.202578",
+   "Market Value": "2055375.92",
+   "Shares Held": "3068",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "ATS Corporation",
+   "Ticker": "ATS",
+   "Identifier": "",
+   "Weight": "1.169541",
+   "Market Value": "1998911.35",
+   "Shares Held": "109354",
+   "Asset Category": ""
+  },
+  {
+   "Name": "Microsoft Corporation",
+   "Ticker": "MSFT",
+   "Identifier": "594918104",
+   "Weight": "1.14114",
+   "Market Value": "1950369.98",
+   "Shares Held": "4238",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Kardex Holding AG",
+   "Ticker": "KARN",
+   "Identifier": "",
+   "Weight": "1.138796",
+   "Market Value": "1946363.16",
+   "Shares Held": "7520",
+   "Asset Category": ""
+  },
+  {
+   "Name": "Caterpillar Inc.",
+   "Ticker": "CAT",
+   "Identifier": "149123101",
+   "Weight": "1.093448",
+   "Market Value": "1868856.8",
+   "Shares Held": "3187",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "BETA Technologies, Inc. Class A",
+   "Ticker": "BETA",
+   "Identifier": "086921103",
+   "Weight": "1.081172",
+   "Market Value": "1847876",
+   "Shares Held": "117400",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "BYD Company Limited Class H",
+   "Ticker": "1211",
+   "Identifier": "",
+   "Weight": "1.021594",
+   "Market Value": "1746048.28",
+   "Shares Held": "241918",
+   "Asset Category": ""
+  },
+  {
+   "Name": "Rocket Lab Corporation",
+   "Ticker": "RKLB",
+   "Identifier": "773121108",
+   "Weight": "0.938628",
+   "Market Value": "1604247.65",
+   "Shares Held": "27951",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Intuitive Surgical, Inc.",
+   "Ticker": "ISRG",
+   "Identifier": "46120E602",
+   "Weight": "0.922693",
+   "Market Value": "1577012",
+   "Shares Held": "3617",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Autodesk, Inc.",
+   "Ticker": "ADSK",
+   "Identifier": "052769106",
+   "Weight": "0.879669",
+   "Market Value": "1503478.6",
+   "Shares Held": "6967",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Estun Automation Co. Ltd. Class A",
+   "Ticker": "002747",
+   "Identifier": "",
+   "Weight": "0.779649",
+   "Market Value": "1332530.59",
+   "Shares Held": "327486",
+   "Asset Category": ""
+  },
+  {
+   "Name": "Hesai Group Sponsored ADR",
+   "Ticker": "HSAI",
+   "Identifier": "428050108",
+   "Weight": "0.515323",
+   "Market Value": "880759.95",
+   "Shares Held": "52395",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Pony AI Inc. Sponsored ADR",
+   "Ticker": "PONY",
+   "Identifier": "732908108",
+   "Weight": "0.219759",
+   "Market Value": "375599.7",
+   "Shares Held": "127755",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "U.S. Dollar",
+   "Ticker": "-",
+   "Identifier": "",
+   "Weight": "-2.929393",
+   "Market Value": "-5006745.84",
+   "Shares Held": "-5006745.84",
+   "Asset Category": ""
   }
  ]
 }

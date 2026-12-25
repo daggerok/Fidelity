@@ -2,7 +2,7 @@
  "ticker": "FUTY",
  "page": 1,
  "pageSize": 250,
- "totalRows": 66,
+ "totalRows": 64,
  "headers": [
   "Name",
   "Ticker",
@@ -14,598 +14,580 @@
  ],
  "rows": [
   {
-   "Name": "AES CORP",
-   "Ticker": "AES",
-   "Identifier": "00130H105",
-   "Weight": "0.6995381692",
-   "Market Value": "14470298.35",
-   "Shares Held": "975745",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "ALLIANT ENERGY CORP",
-   "Ticker": "LNT",
-   "Identifier": "018802108",
-   "Weight": "1.2240300833",
-   "Market Value": "25319677",
-   "Shares Held": "353380",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "AMEREN CORP",
-   "Ticker": "AEE",
-   "Identifier": "023608102",
-   "Weight": "2.0235783528",
-   "Market Value": "41858734.5",
-   "Shares Held": "378675",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "AMERICAN ELECTRIC POWER CO INC",
-   "Ticker": "AEP",
-   "Identifier": "025537101",
-   "Weight": "4.6861557693",
-   "Market Value": "96935485.55",
-   "Shares Held": "744455",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "AMERICAN STATES WATER CO",
-   "Ticker": "AWR",
-   "Identifier": "029899101",
-   "Weight": "0.223575265",
-   "Market Value": "4624766.64",
-   "Shares Held": "53577",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "AMERICAN WATER WORKS CO INC",
-   "Ticker": "AWK",
-   "Identifier": "030420103",
-   "Weight": "1.864522769",
-   "Market Value": "38568589.87",
-   "Shares Held": "267151",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "ESSENTIAL UTILITIES INC",
-   "Ticker": "WTRG",
-   "Identifier": "29670G102",
-   "Weight": "0.7755755269",
-   "Market Value": "16043169.28",
-   "Shares Held": "368639",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "ATMOS ENERGY CORP",
-   "Ticker": "ATO",
-   "Identifier": "049560105",
-   "Weight": "1.9034568718",
-   "Market Value": "39373961.34",
-   "Shares Held": "228374",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "AVISTA CORP",
-   "Ticker": "AVA",
-   "Identifier": "05379B107",
-   "Weight": "0.2056083437",
-   "Market Value": "4253111.85",
-   "Shares Held": "113205",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "BLACK HILLS CORP",
-   "Ticker": "BKH",
-   "Identifier": "092113109",
-   "Weight": "0.412910424",
-   "Market Value": "8541259.49",
-   "Shares Held": "104149",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "CMS ENERGY CORP",
-   "Ticker": "CMS",
-   "Identifier": "125896100",
-   "Weight": "1.4322825857",
-   "Market Value": "29627484.6",
-   "Shares Held": "422646",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "CALIFORNIA WATER SERVICE GROUP",
-   "Ticker": "CWT",
-   "Identifier": "130788102",
-   "Weight": "0.1917983648",
-   "Market Value": "3967445.5",
-   "Shares Held": "81803",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "CENTERPOINT ENERGY INC",
-   "Ticker": "CNP",
-   "Identifier": "15189T107",
-   "Weight": "1.8362830258",
-   "Market Value": "37984436.6",
-   "Shares Held": "895015",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "CHESAPEAKE UTILITIES CORP",
-   "Ticker": "CPK",
-   "Identifier": "165303108",
-   "Weight": "0.2168460781",
-   "Market Value": "4485570.03",
-   "Shares Held": "32883",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "CONSOLIDATED EDISON INC",
-   "Ticker": "ED",
-   "Identifier": "209115104",
-   "Weight": "2.8432346726",
-   "Market Value": "58813737.12",
-   "Shares Held": "504233",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "DTE ENERGY CO",
-   "Ticker": "DTE",
-   "Identifier": "233331107",
-   "Weight": "1.8643128563",
-   "Market Value": "38564247.72",
-   "Shares Held": "284628",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "DOMINION ENERGY INC",
-   "Ticker": "D",
-   "Identifier": "25746U109",
-   "Weight": "3.8754990429",
-   "Market Value": "80166644.04",
-   "Shares Held": "1203342",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "DUKE ENERGY CORP NEW",
-   "Ticker": "DUK",
-   "Identifier": "26441C204",
-   "Weight": "6.5688165645",
-   "Market Value": "135879269.6",
-   "Shares Held": "1066640",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "EDISON INTERNATIONAL",
-   "Ticker": "EIX",
-   "Identifier": "281020107",
-   "Weight": "1.4963645677",
-   "Market Value": "30953052.58",
-   "Shares Held": "526502",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "ENTERGY CORP NEW",
-   "Ticker": "ETR",
-   "Identifier": "29364G103",
-   "Weight": "3.3980286761",
-   "Market Value": "70289929.71",
-   "Shares Held": "638361",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "EVERSOURCE ENERGY",
-   "Ticker": "ES",
-   "Identifier": "30040W108",
-   "Weight": "1.7052115139",
-   "Market Value": "35273156.55",
-   "Shares Held": "514561",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "EXELON CORP",
-   "Ticker": "EXC",
-   "Identifier": "30161N101",
-   "Weight": "3.1239909984",
-   "Market Value": "64621322.72",
-   "Shares Held": "1399942",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Fidelity Revere Street Trust",
-   "Ticker": "-",
-   "Identifier": "31635A303",
-   "Weight": "2.0776785863",
-   "Market Value": "42977825",
-   "Shares Held": "42973527.643",
-   "Asset Category": "STIV"
-  },
-  {
-   "Name": "FIRSTENERGY CORP",
-   "Ticker": "FE",
-   "Identifier": "337932107",
-   "Weight": "1.7050174756",
-   "Market Value": "35269142.77",
-   "Shares Held": "751847",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "HALLADOR ENERGY COMPANY",
-   "Ticker": "HNRG",
-   "Identifier": "40609P105",
-   "Weight": "0.0259445013",
-   "Market Value": "536675.04",
-   "Shares Held": "47832",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "HAWAIIAN ELECTRIC INDUSTRIES INC",
-   "Ticker": "HE",
-   "Identifier": "419870100",
-   "Weight": "0.0990514167",
-   "Market Value": "2048928.3",
-   "Shares Held": "235509",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "IDACORP INC",
-   "Ticker": "IDA",
-   "Identifier": "451107106",
-   "Weight": "0.5325058935",
-   "Market Value": "11015151.84",
-   "Shares Held": "75768",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "SPIRE INC",
-   "Ticker": "SR",
-   "Identifier": "84857L101",
-   "Weight": "0.3440488863",
-   "Market Value": "7116824",
-   "Shares Held": "80873",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "MDU RESOURCES GROUP INC",
-   "Ticker": "MDU",
-   "Identifier": "552690109",
-   "Weight": "0.2587590141",
-   "Market Value": "5352560.16",
-   "Shares Held": "271428",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "MGE ENERGY INC",
-   "Ticker": "MGEE",
-   "Identifier": "55277P104",
-   "Weight": "0.1846395326",
-   "Market Value": "3819361.46",
-   "Shares Held": "51802",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "MIDDLESEX WATER CO",
-   "Ticker": "MSEX",
-   "Identifier": "596680108",
-   "Weight": "0.0696535706",
-   "Market Value": "1440819.09",
-   "Shares Held": "25371",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "NRG ENERGY INC",
-   "Ticker": "NRG",
-   "Identifier": "629377508",
-   "Weight": "1.2735105943",
-   "Market Value": "26343206.22",
-   "Shares Held": "274237",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "CLEARWAY ENERGY INC",
-   "Ticker": "CWEN",
-   "Identifier": "18539C204",
-   "Weight": "0.2499951645",
-   "Market Value": "5171275.53",
-   "Shares Held": "161451",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "NATIONAL FUEL GAS CO NJ",
-   "Ticker": "NFG",
-   "Identifier": "636180101",
-   "Weight": "0.4750809865",
-   "Market Value": "9827288.8",
-   "Shares Held": "123536",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "NEW JERSEY RESOURCES CORP",
-   "Ticker": "NJR",
-   "Identifier": "646025106",
-   "Weight": "0.3551388665",
-   "Market Value": "7346225.81",
-   "Shares Held": "138061",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "NEXTERA ENERGY INC",
+   "Name": "NextEra Energy, Inc.",
    "Ticker": "NEE",
    "Identifier": "65339F101",
-   "Weight": "11.5473330411",
-   "Market Value": "238862383.21",
-   "Shares Held": "2853451",
+   "Weight": "11.587626",
+   "Market Value": "239430642.59",
+   "Shares Held": "2866403",
    "Asset Category": "EC"
   },
   {
-   "Name": "XPLR Infrastructure LP",
-   "Ticker": "XIFR",
-   "Identifier": "65341B106",
-   "Weight": "0.0577887869",
-   "Market Value": "1195390.08",
-   "Shares Held": "126096",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "NISOURCE INC",
-   "Ticker": "NI",
-   "Identifier": "65473P105",
-   "Weight": "1.4132753232",
-   "Market Value": "29234309.83",
-   "Shares Held": "655919",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "NORTHWESTERN ENERGY GROUP INC",
-   "Ticker": "NWE",
-   "Identifier": "668074305",
-   "Weight": "0.3243135748",
-   "Market Value": "6708589.17",
-   "Shares Held": "84057",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "OGE ENERGY CORP",
-   "Ticker": "OGE",
-   "Identifier": "670837103",
-   "Weight": "0.6752748144",
-   "Market Value": "13968398.67",
-   "Shares Held": "282361",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "ONE GAS INC",
-   "Ticker": "OGS",
-   "Identifier": "68235P108",
-   "Weight": "0.3260897072",
-   "Market Value": "6745329.36",
-   "Shares Held": "85884",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "ORMAT TECHNOLOGIES INC",
-   "Ticker": "ORA",
-   "Identifier": "686688102",
-   "Weight": "0.3644529812",
-   "Market Value": "7538892.95",
-   "Shares Held": "84055",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "OTTER TAIL CORP",
-   "Ticker": "OTTR",
-   "Identifier": "689648103",
-   "Weight": "0.226273537",
-   "Market Value": "4680581.75",
-   "Shares Held": "51805",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "PG and E CORP",
-   "Ticker": "PCG",
-   "Identifier": "69331C108",
-   "Weight": "1.9197642322",
-   "Market Value": "39711287.28",
-   "Shares Held": "3012996",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "TXNM ENERGY INC",
-   "Ticker": "TXNM",
-   "Identifier": "69349H107",
-   "Weight": "0.3847906373",
-   "Market Value": "7959587.58",
-   "Shares Held": "136341",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "PPL CORPORATION",
-   "Ticker": "PPL",
-   "Identifier": "69351T106",
-   "Weight": "1.7739584936",
-   "Market Value": "36695222.35",
-   "Shares Held": "1029319",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "PINNACLE WEST CAPITAL CORP",
-   "Ticker": "PNW",
-   "Identifier": "723484101",
-   "Weight": "0.8520638627",
-   "Market Value": "17625368.92",
-   "Shares Held": "165839",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "PORTLAND GENERAL ELECTRIC CO",
-   "Ticker": "POR",
-   "Identifier": "736508847",
-   "Weight": "0.3400683429",
-   "Market Value": "7034484.46",
-   "Shares Held": "158363",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "PUBLIC SERVICE ENTERPRISE GROUP INC",
-   "Ticker": "PEG",
-   "Identifier": "744573106",
-   "Weight": "2.4484146888",
-   "Market Value": "50646687.47",
-   "Shares Held": "681743",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "H2O AMERICA",
-   "Ticker": "HTO",
-   "Identifier": "784305104",
-   "Weight": "0.1368109534",
-   "Market Value": "2830003.28",
-   "Shares Held": "47372",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "SEMPRA",
-   "Ticker": "SRE",
-   "Identifier": "816851109",
-   "Weight": "3.7210633417",
-   "Market Value": "76972064",
-   "Shares Held": "894400",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "SOUTHERN COMPANY",
+   "Name": "Southern Company",
    "Ticker": "SO",
    "Identifier": "842587107",
-   "Weight": "6.9870853485",
-   "Market Value": "144531369.46",
-   "Shares Held": "1542326",
+   "Weight": "7.147635",
+   "Market Value": "147688818.49",
+   "Shares Held": "1580743",
    "Asset Category": "EC"
   },
   {
-   "Name": "SOUTHWEST GAS HOLDINGS INC",
-   "Ticker": "SWX",
-   "Identifier": "844895102",
-   "Weight": "0.4121339241",
-   "Market Value": "8525197.2",
-   "Shares Held": "91590",
+   "Name": "Duke Energy Corporation",
+   "Ticker": "DUK",
+   "Identifier": "26441C204",
+   "Weight": "6.61589",
+   "Market Value": "136701584.67",
+   "Shares Held": "1071413",
    "Asset Category": "EC"
   },
   {
-   "Name": "UGI CORP",
-   "Ticker": "UGI",
-   "Identifier": "902681105",
-   "Weight": "0.5483398122",
-   "Market Value": "11342684.4",
-   "Shares Held": "293320",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "UNITIL CORP",
-   "Ticker": "UTL",
-   "Identifier": "913259107",
-   "Weight": "0.0660421558",
-   "Market Value": "1366115.16",
-   "Shares Held": "24628",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "WEC ENERGY GROUP INC",
-   "Ticker": "WEC",
-   "Identifier": "92939U106",
-   "Weight": "2.5006095003",
-   "Market Value": "51726363.36",
-   "Shares Held": "445648",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "XCEL ENERGY INC",
-   "Ticker": "XEL",
-   "Identifier": "98389B100",
-   "Weight": "3.2956621226",
-   "Market Value": "68172426.14",
-   "Shares Held": "854077",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "STATE STREET 60 DAY MONEY MARKET FUND85749Q",
-   "Ticker": "-",
-   "Identifier": "85749Q448",
-   "Weight": "0.273085331",
-   "Market Value": "5648907.22",
-   "Shares Held": "5648907.22",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "VISTRA CORP",
-   "Ticker": "VST",
-   "Identifier": "92840M102",
-   "Weight": "3.0860342966",
-   "Market Value": "63836169.28",
-   "Shares Held": "461344",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "EVERGY INC",
-   "Ticker": "EVRG",
-   "Identifier": "30034W106",
-   "Weight": "1.3100382378",
-   "Market Value": "27098798.87",
-   "Shares Held": "315359",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "NORTHWEST NATURAL HOLDING CO",
-   "Ticker": "NWN",
-   "Identifier": "66765N105",
-   "Weight": "0.1359265084",
-   "Market Value": "2811708.09",
-   "Shares Held": "56313",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "OKLO INC",
-   "Ticker": "OKLO",
-   "Identifier": "02156V109",
-   "Weight": "0.2547057086",
-   "Market Value": "5268715.5",
-   "Shares Held": "208662",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "CONSTELLATION ENERGY CORP",
+   "Name": "Constellation Energy Corporation",
    "Ticker": "CEG",
    "Identifier": "21037T109",
-   "Weight": "5.4226039808",
-   "Market Value": "112169286.66",
-   "Shares Held": "427507",
+   "Weight": "5.80701",
+   "Market Value": "119988004.98",
+   "Shares Held": "426003",
    "Asset Category": "EC"
   },
   {
-   "Name": "TALEN ENERGY CORP",
+   "Name": "American Electric Power Company, Inc.",
+   "Ticker": "AEP",
+   "Identifier": "025537101",
+   "Weight": "4.542189",
+   "Market Value": "93853489.5",
+   "Shares Held": "748075",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Dominion Energy Inc",
+   "Ticker": "D",
+   "Identifier": "25746U109",
+   "Weight": "3.897853",
+   "Market Value": "80539837.84",
+   "Shares Held": "1208581",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Sempra",
+   "Ticker": "SRE",
+   "Identifier": "816851109",
+   "Weight": "3.425421",
+   "Market Value": "70778153.34",
+   "Shares Held": "898542",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Entergy Corporation",
+   "Ticker": "ETR",
+   "Identifier": "29364G103",
+   "Weight": "3.34956",
+   "Market Value": "69210654.66",
+   "Shares Held": "656523",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Vistra Corp.",
+   "Ticker": "VST",
+   "Identifier": "92840M102",
+   "Weight": "3.301671",
+   "Market Value": "68221147.76",
+   "Shares Held": "461203",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Xcel Energy Inc.",
+   "Ticker": "XEL",
+   "Identifier": "98389B100",
+   "Weight": "3.298272",
+   "Market Value": "68150925.6",
+   "Shares Held": "858324",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Exelon Corporation",
+   "Ticker": "EXC",
+   "Identifier": "30161N101",
+   "Weight": "2.999237",
+   "Market Value": "61972080.5",
+   "Shares Held": "1418450",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Consolidated Edison, Inc.",
+   "Ticker": "ED",
+   "Identifier": "209115104",
+   "Weight": "2.857448",
+   "Market Value": "59042341.9",
+   "Shares Held": "506410",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "WEC Energy Group Inc",
+   "Ticker": "WEC",
+   "Identifier": "92939U106",
+   "Weight": "2.527373",
+   "Market Value": "52222132.17",
+   "Shares Held": "447759",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Public Service Enterprise Group Inc",
+   "Ticker": "PEG",
+   "Identifier": "744573106",
+   "Weight": "2.486657",
+   "Market Value": "51380822.9",
+   "Shares Held": "684895",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "PG&E Corporation",
+   "Ticker": "PCG",
+   "Identifier": "69331C108",
+   "Weight": "2.166206",
+   "Market Value": "44759479.86",
+   "Shares Held": "3026334",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "American Water Works Company, Inc.",
+   "Ticker": "AWK",
+   "Identifier": "030420103",
+   "Weight": "2.012561",
+   "Market Value": "41584774.68",
+   "Shares Held": "273081",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Ameren Corporation",
+   "Ticker": "AEE",
+   "Identifier": "023608102",
+   "Weight": "1.999448",
+   "Market Value": "41313829.2",
+   "Shares Held": "380422",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Fidelity Revere Street Trust Central Cash Collateral Fund",
+   "Ticker": "-",
+   "Identifier": "",
+   "Weight": "1.884171",
+   "Market Value": "38931888.75",
+   "Shares Held": "38927996",
+   "Asset Category": ""
+  },
+  {
+   "Name": "DTE Energy Company",
+   "Ticker": "DTE",
+   "Identifier": "233331107",
+   "Weight": "1.883811",
+   "Market Value": "38924467.68",
+   "Shares Held": "285936",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Atmos Energy Corporation",
+   "Ticker": "ATO",
+   "Identifier": "049560105",
+   "Weight": "1.859468",
+   "Market Value": "38421466.6",
+   "Shares Held": "232210",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "CenterPoint Energy, Inc.",
+   "Ticker": "CNP",
+   "Identifier": "15189T107",
+   "Weight": "1.770675",
+   "Market Value": "36586769.3",
+   "Shares Held": "905165",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Eversource Energy",
+   "Ticker": "ES",
+   "Identifier": "30040W108",
+   "Weight": "1.735219",
+   "Market Value": "35854152",
+   "Shares Held": "517600",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "PPL Corporation",
+   "Ticker": "PPL",
+   "Identifier": "69351T106",
+   "Weight": "1.663044",
+   "Market Value": "34362843.93",
+   "Shares Held": "1034091",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "FirstEnergy Corp.",
+   "Ticker": "FE",
+   "Identifier": "337932107",
+   "Weight": "1.660806",
+   "Market Value": "34316595.39",
+   "Shares Held": "755373",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Edison International",
+   "Ticker": "EIX",
+   "Identifier": "281020107",
+   "Weight": "1.647062",
+   "Market Value": "34032602.6",
+   "Shares Held": "528785",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "CMS Energy Corporation",
+   "Ticker": "CMS",
+   "Identifier": "125896100",
+   "Weight": "1.463311",
+   "Market Value": "30235831.98",
+   "Shares Held": "430894",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "NRG Energy, Inc.",
+   "Ticker": "NRG",
+   "Identifier": "629377508",
+   "Weight": "1.444823",
+   "Market Value": "29853825.43",
+   "Shares Held": "274417",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "NiSource Inc",
+   "Ticker": "NI",
+   "Identifier": "65473P105",
+   "Weight": "1.377115",
+   "Market Value": "28454799.58",
+   "Shares Held": "658981",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Evergy, Inc.",
+   "Ticker": "EVRG",
+   "Identifier": "30034W106",
+   "Weight": "1.284934",
+   "Market Value": "26550102.6",
+   "Shares Held": "316827",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Alliant Energy Corporation",
+   "Ticker": "LNT",
+   "Identifier": "018802108",
+   "Weight": "1.213926",
+   "Market Value": "25082886.4",
+   "Shares Held": "356291",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Talen Energy Corp",
    "Ticker": "TLN",
    "Identifier": "87422Q109",
-   "Weight": "0.9244690683",
-   "Market Value": "19123106.96",
-   "Shares Held": "55733",
+   "Weight": "1.169901",
+   "Market Value": "24173209.92",
+   "Shares Held": "55248",
    "Asset Category": "EC"
   },
   {
-   "Name": "FERVO ENERGY",
+   "Name": "Essential Utilities, Inc.",
+   "Ticker": "WTRG",
+   "Identifier": "29670G102",
+   "Weight": "0.872451",
+   "Market Value": "18027111.12",
+   "Shares Held": "389944",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Pinnacle West Capital Corp",
+   "Ticker": "PNW",
+   "Identifier": "723484101",
+   "Weight": "0.796239",
+   "Market Value": "16452387.81",
+   "Shares Held": "166539",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "OGE Energy Corp.",
+   "Ticker": "OGE",
+   "Identifier": "670837103",
+   "Weight": "0.689792",
+   "Market Value": "14252911.86",
+   "Shares Held": "283866",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Bright Horizon Energy Corporation",
+   "Ticker": "HZN",
+   "Identifier": "",
+   "Weight": "0.675498",
+   "Market Value": "13957559",
+   "Shares Held": "182930",
+   "Asset Category": ""
+  },
+  {
+   "Name": "IDACORP, Inc.",
+   "Ticker": "IDA",
+   "Identifier": "451107106",
+   "Weight": "0.527838",
+   "Market Value": "10906520.04",
+   "Shares Held": "79482",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "UGI Corporation",
+   "Ticker": "UGI",
+   "Identifier": "902681105",
+   "Weight": "0.46117",
+   "Market Value": "9528976.53",
+   "Shares Held": "294741",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "National Fuel Gas Company",
+   "Ticker": "NFG",
+   "Identifier": "636180101",
+   "Weight": "0.432199",
+   "Market Value": "8930354.2",
+   "Shares Held": "127340",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Ormat Technologies, Inc.",
+   "Ticker": "ORA",
+   "Identifier": "686688102",
+   "Weight": "0.403052",
+   "Market Value": "8328105.72",
+   "Shares Held": "94284",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "TXNM Energy, Inc.",
+   "Ticker": "TXNM",
+   "Identifier": "69349H107",
+   "Weight": "0.390143",
+   "Market Value": "8061382.05",
+   "Shares Held": "136195",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Southwest Gas Holdings, Inc.",
+   "Ticker": "SWX",
+   "Identifier": "844895102",
+   "Weight": "0.366009",
+   "Market Value": "7562694.66",
+   "Shares Held": "92082",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "ONE Gas, Inc.",
+   "Ticker": "OGS",
+   "Identifier": "68235P108",
+   "Weight": "0.354469",
+   "Market Value": "7324260.8",
+   "Shares Held": "86371",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Portland General Electric Company",
+   "Ticker": "POR",
+   "Identifier": "736508847",
+   "Weight": "0.351164",
+   "Market Value": "7255974.7",
+   "Shares Held": "161603",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "New Jersey Resources Corporation",
+   "Ticker": "NJR",
+   "Identifier": "646025106",
+   "Weight": "0.349061",
+   "Market Value": "7212506.98",
+   "Shares Held": "139426",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Spire Inc.",
+   "Ticker": "SR",
+   "Identifier": "84857L101",
+   "Weight": "0.311599",
+   "Market Value": "6438448.32",
+   "Shares Held": "81232",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Clearway Energy, Inc. Class C",
+   "Ticker": "CWEN",
+   "Identifier": "18539C204",
+   "Weight": "0.253853",
+   "Market Value": "5245270.02",
+   "Shares Held": "162342",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "MDU Resources Group, Inc.",
+   "Ticker": "MDU",
+   "Identifier": "552690109",
+   "Weight": "0.243198",
+   "Market Value": "5025106.8",
+   "Shares Held": "274596",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "American States Water Company",
+   "Ticker": "AWR",
+   "Identifier": "029899101",
+   "Weight": "0.232097",
+   "Market Value": "4795731.3",
+   "Shares Held": "54466",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Chesapeake Utilities Corporation",
+   "Ticker": "CPK",
+   "Identifier": "165303108",
+   "Weight": "0.21231",
+   "Market Value": "4386876.18",
+   "Shares Held": "33126",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Oklo Inc. Class A",
+   "Ticker": "OKLO",
+   "Identifier": "02156V109",
+   "Weight": "0.208957",
+   "Market Value": "4317593.6",
+   "Shares Held": "210820",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Avista Corporation",
+   "Ticker": "AVA",
+   "Identifier": "05379B107",
+   "Weight": "0.202957",
+   "Market Value": "4193624.52",
+   "Shares Held": "115083",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Watermark Utilities",
+   "Ticker": "CWT",
+   "Identifier": "130788102",
+   "Weight": "0.198133",
+   "Market Value": "4093950.96",
+   "Shares Held": "84972",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "MGE Energy, Inc.",
+   "Ticker": "MGEE",
+   "Identifier": "55277P104",
+   "Weight": "0.189126",
+   "Market Value": "3907844.1",
+   "Shares Held": "51897",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Otter Tail Corporation",
+   "Ticker": "OTTR",
+   "Identifier": "689648103",
+   "Weight": "0.183102",
+   "Market Value": "3783364.2",
+   "Shares Held": "51898",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "STATE STR INSTL INVT TR INSTL TREAS TR",
+   "Ticker": "-",
+   "Identifier": "",
+   "Weight": "0.135433",
+   "Market Value": "2798407.41",
+   "Shares Held": "2798408",
+   "Asset Category": ""
+  },
+  {
+   "Name": "Northwest Natural Holding Co.",
+   "Ticker": "NWN",
+   "Identifier": "66765N105",
+   "Weight": "0.13214",
+   "Market Value": "2730355.38",
+   "Shares Held": "56389",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "H2O America",
+   "Ticker": "HTO",
+   "Identifier": "784305104",
+   "Weight": "0.125815",
+   "Market Value": "2599657.2",
+   "Shares Held": "47439",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Fervo Energy Company Class A",
    "Ticker": "FRVO",
    "Identifier": "31556C106",
-   "Weight": "0.0433093826",
-   "Market Value": "895876.33",
-   "Shares Held": "108263",
+   "Weight": "0.092545",
+   "Market Value": "1912228.92",
+   "Shares Held": "108403",
    "Asset Category": "EC"
   },
   {
-   "Name": "CHICAGO MERCANTILE EXCH INC",
+   "Name": "Hawaiian Electric Industries, Inc.",
+   "Ticker": "HE",
+   "Identifier": "419870100",
+   "Weight": "0.089212",
+   "Market Value": "1843349.91",
+   "Shares Held": "238467",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Middlesex Water Company",
+   "Ticker": "MSEX",
+   "Identifier": "596680108",
+   "Weight": "0.069054",
+   "Market Value": "1426832.07",
+   "Shares Held": "25797",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Unitil Corporation",
+   "Ticker": "UTL",
+   "Identifier": "913259107",
+   "Weight": "0.065847",
+   "Market Value": "1360565.08",
+   "Shares Held": "25177",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "XPLR Infrastructure, LP",
+   "Ticker": "XIFR",
+   "Identifier": "65341B106",
+   "Weight": "0.033671",
+   "Market Value": "695731.17",
+   "Shares Held": "126267",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "FUTURES",
    "Ticker": "-",
-   "Identifier": "-",
-   "Weight": "0.0117130257",
-   "Market Value": "242289.82",
-   "Shares Held": "76",
-   "Asset Category": "DE"
+   "Identifier": "",
+   "Weight": "0.005907",
+   "Market Value": "122059.73",
+   "Shares Held": "122059.73",
+   "Asset Category": ""
+  },
+  {
+   "Name": "U.S. Dollar",
+   "Ticker": "-",
+   "Identifier": "",
+   "Weight": "-1.734367",
+   "Market Value": "-35836548.65",
+   "Shares Held": "-35836548.65",
+   "Asset Category": ""
   }
  ]
 }
