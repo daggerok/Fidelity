@@ -1,4 +1,5 @@
 name: Update Fidelity ETF data
+run-name: ${{ github.event_name == 'workflow_dispatch' && format('Update Fidelity ETF data [{0}]', join(inputs.*, ' ')) || 'Update Fidelity ETF data' }}
 
 on:
   schedule:

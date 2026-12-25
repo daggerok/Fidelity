@@ -1022,6 +1022,8 @@ describe('pipeline 3', () => {
   test('a closed fund is never fetched or reported failed: its files stay as published, its index row says closed, a rerun writes nothing', async () => {
     const entry = { ticker: 'FBND', closed: '2026-10-01', source: 'https://www.sec.gov/Archives/edgar/data/1/notice.htm' };
     expect(() => closedFund([{ ...entry, closed: 'soon' }], 'FBND')).toThrow('CLOSED_FUNDS');
+    // the five funds of the 497 of 2026-10-15; every real entry is well-formed
+    expect(['FDFF', 'FDIF', 'FMED', 'FMET', 'FPRO'].map((ticker) => closedFund(CLOSED_FUNDS, ticker)?.closed)).toEqual(Array(5).fill('2026-11-12'));
     expect(closedFund([entry], 'fbnd')).toEqual(entry);
     await inWorld(async (root) => {
       world.positions = 4;
