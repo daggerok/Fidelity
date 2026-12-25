@@ -2,7 +2,7 @@
  "ticker": "FREI",
  "page": 3,
  "pageSize": 250,
- "totalRows": 561,
+ "totalRows": 591,
  "headers": [
   "Name",
   "Ticker",
@@ -14,553 +14,823 @@
  ],
  "rows": [
   {
-   "Name": "Bank 2022-BNK42  D 2.5% 15-JUN-2055",
+   "Name": "EXTENDED STAY AMERICA TRUST 2025-ESH",
    "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.023288",
-   "Market Value": "951089.68",
-   "Shares Held": "1355000",
-   "Asset Category": ""
+   "Identifier": "30227TAJ9",
+   "Weight": "0.1237565532",
+   "Market Value": "5192418.75",
+   "Shares Held": "5181085.1234",
+   "Asset Category": "ABS-MBS"
   },
   {
-   "Name": "BX Commercial Mortgage Trust 2026-XL6  D 6.28396% 15-MAR-2043",
+   "Name": "EXTENDED STAY AMERICA TRUST 2025-ESH",
    "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.023253",
+   "Identifier": "30227TAL4",
+   "Weight": "0.0922817919",
+   "Market Value": "3871841.08",
+   "Shares Held": "3885097.0301",
+   "Asset Category": "ABS-MBS"
+  },
+  {
+   "Name": "BX TR 2025-OMG",
+   "Ticker": "-",
+   "Identifier": "05619HAL8",
+   "Weight": "0.1288863861",
+   "Market Value": "5407649.7",
+   "Shares Held": "5421000",
+   "Asset Category": "ABS-MBS"
+  },
+  {
+   "Name": "BX TR 2025-OMG",
+   "Ticker": "-",
+   "Identifier": "05619HAJ3",
+   "Weight": "0.1447928592",
+   "Market Value": "6075033.1",
+   "Shares Held": "6098000",
+   "Asset Category": "ABS-MBS"
+  },
+  {
+   "Name": "WELLS FARGO COMMERCIAL MORTGAGE TRUST 2025-C65",
+   "Ticker": "-",
+   "Identifier": "95004WAH8",
+   "Weight": "0.1104313983",
+   "Market Value": "4633338.99",
+   "Shares Held": "4743000",
+   "Asset Category": "ABS-MBS"
+  },
+  {
+   "Name": "PRM7 TRUST 2025-PRM7",
+   "Ticker": "-",
+   "Identifier": "74290HAC0",
+   "Weight": "0.0615334583",
+   "Market Value": "2581741.93",
+   "Shares Held": "2710000",
+   "Asset Category": "ABS-MBS"
+  },
+  {
+   "Name": "BRES COML MTG TR 2025-ATCAP",
+   "Ticker": "-",
+   "Identifier": "05619GAJ5",
+   "Weight": "0.1604083005",
+   "Market Value": "6730205.76",
+   "Shares Held": "6776000",
+   "Asset Category": "ABS-MBS"
+  },
+  {
+   "Name": "BEIGNET INVESTOR LLC",
+   "Ticker": "-",
+   "Identifier": "076912AA2",
+   "Weight": "0.3919118238",
+   "Market Value": "16443333.7",
+   "Shares Held": "17835000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "TAYLOR MORRISON COMMUNITIES INC",
+   "Ticker": "-",
+   "Identifier": "87724RAK8",
+   "Weight": "0.0768771352",
+   "Market Value": "3225512.25",
+   "Shares Held": "3195000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "CIPHER COMPUTE LLC",
+   "Ticker": "-",
+   "Identifier": "17253NAA5",
+   "Weight": "0.0585923202",
+   "Market Value": "2458341.43",
+   "Shares Held": "2470000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "ELP 2025-ELP",
+   "Ticker": "-",
+   "Identifier": "290154AJ2",
+   "Weight": "0.2342780878",
+   "Market Value": "9829539.56",
+   "Shares Held": "10140000",
+   "Asset Category": "ABS-MBS"
+  },
+  {
+   "Name": "CHIRON REAL ESTATE INC",
+   "Ticker": "-",
+   "Identifier": "37954A402",
+   "Weight": "0.0667288292",
+   "Market Value": "2799722.64",
+   "Shares Held": "111012",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "FIDIUM FIBER FINANCE HOLDCO LLC",
+   "Ticker": "-",
+   "Identifier": "315961AE2",
+   "Weight": "0.1179375387",
+   "Market Value": "4948272",
+   "Shares Held": "5000000",
+   "Asset Category": "ABS-CBDO"
+  },
+  {
+   "Name": "HILTON DOMESTIC OPERATING CO INC",
+   "Ticker": "-",
+   "Identifier": "432833AT8",
+   "Weight": "0.1446147052",
+   "Market Value": "6067558.34",
+   "Shares Held": "6340000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "VENTAS RLTY LTD PARTNERSHIP",
+   "Ticker": "-",
+   "Identifier": "92277GBC0",
+   "Weight": "0.5394517659",
+   "Market Value": "22633625.38",
+   "Shares Held": "24100000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "ESSEX PORTFOLIO LP",
+   "Ticker": "-",
+   "Identifier": "29717PBD8",
+   "Weight": "0.6140330478",
+   "Market Value": "25762811.16",
+   "Shares Held": "27655000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "NYC COML MTG TR 2025-77C",
+   "Ticker": "-",
+   "Identifier": "67123LAC8",
+   "Weight": "0.0356800333",
+   "Market Value": "1497017.08",
+   "Shares Held": "1548000",
+   "Asset Category": "ABS-MBS"
+  },
+  {
+   "Name": "NYC COML MTG TR 2025-77C",
+   "Ticker": "-",
+   "Identifier": "67123LAJ3",
+   "Weight": "0.0703150997",
+   "Market Value": "2950190.78",
+   "Shares Held": "3110000",
+   "Asset Category": "ABS-MBS"
+  },
+  {
+   "Name": "LMDV ISSUER CO LLC",
+   "Ticker": "-",
+   "Identifier": "538908AE4",
+   "Weight": "0.0873114231",
+   "Market Value": "3663300.72",
+   "Shares Held": "3727000",
+   "Asset Category": "ABS-CBDO"
+  },
+  {
+   "Name": "BANK 2025-BNK51",
+   "Ticker": "-",
+   "Identifier": "06541HAJ4",
+   "Weight": "0.0617401282",
+   "Market Value": "2590413.12",
+   "Shares Held": "2710000",
+   "Asset Category": "ABS-MBS"
+  },
+  {
+   "Name": "VORNADO REALTY L P",
+   "Ticker": "-",
+   "Identifier": "929043AN7",
+   "Weight": "0.0461586972",
+   "Market Value": "1936667.42",
+   "Shares Held": "2000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "CQP HOLDCO LP",
+   "Ticker": "-",
+   "Identifier": "12657QAF0",
+   "Weight": "0.1587349039",
+   "Market Value": "6659995.53",
+   "Shares Held": "6690437.02",
+   "Asset Category": "LON"
+  },
+  {
+   "Name": "EXTENDED STAY AMER TR 2026-ESH2",
+   "Ticker": "-",
+   "Identifier": "30227WAL7",
+   "Weight": "0.2982043362",
+   "Market Value": "12511675.11",
+   "Shares Held": "12569723.352",
+   "Asset Category": "ABS-MBS"
+  },
+  {
+   "Name": "BX TRUST 2026-CART",
+   "Ticker": "-",
+   "Identifier": "12433MAG8",
+   "Weight": "0.0312308747",
+   "Market Value": "1310344.99",
+   "Shares Held": "1330299.48",
+   "Asset Category": "ABS-MBS"
+  },
+  {
+   "Name": "BX COMMERCIAL MORTGAGE TRUST 2026-XL6",
+   "Ticker": "-",
+   "Identifier": "12433NAJ0",
+   "Weight": "0.1005582444",
+   "Market Value": "4219093.86",
+   "Shares Held": "4207000",
+   "Asset Category": "ABS-MBS"
+  },
+  {
+   "Name": "LINEAGE OP LP",
+   "Ticker": "-",
+   "Identifier": "53567YAB5",
+   "Weight": "0.1669052742",
+   "Market Value": "7002797.45",
+   "Shares Held": "7115000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "BX COMMERCIAL MORTGAGE TRUST 2026-XL6",
+   "Ticker": "-",
+   "Identifier": "12433NAG6",
+   "Weight": "0.0226348886",
    "Market Value": "949685.63",
    "Shares Held": "948500",
-   "Asset Category": ""
+   "Asset Category": "ABS-MBS"
   },
   {
-   "Name": "BBCMS Mortgage Trust 2022-C17  D 2.5% 15-SEP-2055",
+   "Name": "BX TRUST 2025-DIME",
    "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.023064",
-   "Market Value": "941965.51",
-   "Shares Held": "1355000",
-   "Asset Category": ""
+   "Identifier": "05613UAL5",
+   "Weight": "0.1586871006",
+   "Market Value": "6657989.86",
+   "Shares Held": "6776000",
+   "Asset Category": "ABS-MBS"
   },
   {
-   "Name": "GS Mortgage Securities Trust 2012-GCJ9  E 4.389145% 10-NOV-2045",
+   "Name": "METRONET INFRASTRUCTURE ISSUER LLC",
    "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.022969",
-   "Market Value": "938060.37",
-   "Shares Held": "977329",
-   "Asset Category": ""
+   "Identifier": "59170JBL1",
+   "Weight": "0.170574556",
+   "Market Value": "7156748.47",
+   "Shares Held": "7453000",
+   "Asset Category": "ABS-CBDO"
   },
   {
-   "Name": "Agree LP 2.9% 01-OCT-2030",
-   "Ticker": "AGREC5029894",
-   "Identifier": "",
-   "Weight": "0.022531",
-   "Market Value": "920189.04",
-   "Shares Held": "1015000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Ventas Realty Limited Partnership 2.5% 01-SEP-2031",
-   "Ticker": "US92277GAW78",
-   "Identifier": "",
-   "Weight": "0.021673",
-   "Market Value": "885136.94",
-   "Shares Held": "1015000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Braemar Hotels & Resorts, Inc. 8.25 % Cum Conv Red Pfd Registered Shs Series D",
-   "Ticker": "BHR/PD",
-   "Identifier": "",
-   "Weight": "0.021515",
-   "Market Value": "878684.64",
-   "Shares Held": "51566",
-   "Asset Category": ""
-  },
-  {
-   "Name": "EPR Properties 5 3/4 % Cum Conv Pfd Shs Series C",
-   "Ticker": "EPR/PC",
-   "Identifier": "",
-   "Weight": "0.020923",
-   "Market Value": "854532.25",
-   "Shares Held": "32065",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Bank 2020-BNK30  MCDG 2.91823% 15-DEC-2053",
+   "Name": "BX TR 2026-RISE",
    "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.020639",
-   "Market Value": "842920.3",
-   "Shares Held": "1355000",
-   "Asset Category": ""
+   "Identifier": "05595AAJ6",
+   "Weight": "0.2382552807",
+   "Market Value": "9996409.52",
+   "Shares Held": "10055000",
+   "Asset Category": "ABS-MBS"
   },
   {
-   "Name": "Providence Place Group Limited Partnership  A2 7.75% 20-JUL-2028",
+   "Name": "PCY 2026-FCMT",
    "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.020537",
-   "Market Value": "838751.37",
-   "Shares Held": "838169",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Citigroup Commercial Mortgage Trust 2022-GC48  E 2.5% 15-MAY-2054",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.020512",
-   "Market Value": "837719.94",
-   "Shares Held": "1355000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Agree LP 4.8% 01-OCT-2032",
-   "Ticker": "US008513AD57",
-   "Identifier": "",
-   "Weight": "0.020287",
-   "Market Value": "828541.05",
-   "Shares Held": "873000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "MSJP 2015-HAUL, Commercial Mortgage Pass-Through Certificates, Series 2015-HAUL  E 4.851% 05-SEP-2047",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.019969",
-   "Market Value": "815534.46",
-   "Shares Held": "1016000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Saul Centers Inc Deposit Shs Repr 1/100th 6.125 % Cum Conv Red Perp Pfd Registered Shs",
-   "Ticker": "BFS/PD",
-   "Identifier": "",
-   "Weight": "0.018662",
-   "Market Value": "762192.09",
-   "Shares Held": "39147",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Public Storage Depositary Shs of Benef Interest Repr 1/1000th 4.7% Cum Red Pfd Shs of Benef Int. Series J",
-   "Ticker": "PSA/PJ",
-   "Identifier": "",
-   "Weight": "0.018582",
-   "Market Value": "758890.48",
-   "Shares Held": "47669",
-   "Asset Category": ""
-  },
-  {
-   "Name": "WillScot Holdings Corporation Class A",
-   "Ticker": "WSC",
-   "Identifier": "971378104",
-   "Weight": "0.017237",
-   "Market Value": "703994.76",
-   "Shares Held": "39909",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "WP Glimcher Mall Trust 2015-WPG  PR1 3.6332% 05-JUN-2035",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.016737",
-   "Market Value": "683550",
-   "Shares Held": "4557000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "COMM 2012-CCRE1 Mortgage Trust  D 5.103433% 15-MAY-2045",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.01667",
-   "Market Value": "680820.62",
-   "Shares Held": "748185",
-   "Asset Category": ""
-  },
-  {
-   "Name": "PCY Trust 2026-FCMT  B 5.52483% 05-APR-2041",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.016054",
-   "Market Value": "655651.15",
+   "Identifier": "704929AC2",
+   "Weight": "0.0156202625",
+   "Market Value": "655374.94",
    "Shares Held": "678000",
-   "Asset Category": ""
+   "Asset Category": "ABS-MBS"
   },
   {
-   "Name": "Sabra Health Care LP 3.9% 15-OCT-2029",
-   "Ticker": "SBRA4891413",
-   "Identifier": "",
-   "Weight": "0.015562",
-   "Market Value": "635549.04",
-   "Shares Held": "669000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "BBCMS Mortgage Trust 2020-C6  C 3.045% 15-FEB-2053",
+   "Name": "PCY 2026-FCMT",
    "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.015395",
-   "Market Value": "628738.12",
-   "Shares Held": "765000",
-   "Asset Category": ""
+   "Identifier": "704929AE8",
+   "Weight": "0.1011080269",
+   "Market Value": "4242160.93",
+   "Shares Held": "4404000",
+   "Asset Category": "ABS-MBS"
   },
   {
-   "Name": "Kimco Realty Corporation Depositary Shs Repr 1/1000th 5.125 % Cum Red Pfd RegisteredShs Ser L",
-   "Ticker": "KIM/PL",
-   "Identifier": "",
-   "Weight": "0.014909",
-   "Market Value": "608906.34",
-   "Shares Held": "33201",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Digital Realty Trust Inc 5.85 % Cum Conv Red Perp Pfd Registered Shs Series K",
-   "Ticker": "DLR/PK",
-   "Identifier": "",
-   "Weight": "0.014347",
-   "Market Value": "585959.5",
-   "Shares Held": "28865",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Morgan Stanley Capital I Trust 2011-C2  D 5.38501% 15-JUN-2044",
+   "Name": "BX 2026-ALOHA",
    "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.01419",
-   "Market Value": "579525.12",
-   "Shares Held": "585314",
-   "Asset Category": ""
+   "Identifier": "12434HAJ2",
+   "Weight": "0.0415769412",
+   "Market Value": "1744431.98",
+   "Shares Held": "1762000",
+   "Asset Category": "ABS-MBS"
   },
   {
-   "Name": "Wells Fargo Commercial Mortgage Trust 2019-C52  C 3.561% 15-AUG-2052",
+   "Name": "BX TRUST 2026-LP3",
    "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.012553",
-   "Market Value": "512691.89",
-   "Shares Held": "598000",
-   "Asset Category": ""
+   "Identifier": "05620HAJ0",
+   "Weight": "0.2283731173",
+   "Market Value": "9581786.38",
+   "Shares Held": "9626292.581",
+   "Asset Category": "ABS-MBS"
   },
   {
-   "Name": "RLJ Lodging Trust USD 1.95 Cum Conv Pfd Registered Shs Series A",
-   "Ticker": "RLJ/PA",
-   "Identifier": "",
-   "Weight": "0.012403",
-   "Market Value": "506561.67",
-   "Shares Held": "21401",
-   "Asset Category": ""
-  },
-  {
-   "Name": "UBS Commercial Mortgage Trust 2012-C1  F 5.0% 10-MAY-2045",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.011201",
-   "Market Value": "457445.46",
-   "Shares Held": "1505350",
-   "Asset Category": ""
-  },
-  {
-   "Name": "VASA Trust 2021-VASA  G 9.29848% 15-JUL-2039",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.011047",
-   "Market Value": "451169.63",
-   "Shares Held": "542000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Hilton Grand Vacations Borrower Llc Term Loan 17-Jul-2033",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.01093",
-   "Market Value": "446376.95",
-   "Shares Held": "452101",
-   "Asset Category": ""
-  },
-  {
-   "Name": "PKHL Commercial Mortgage Trust 2021-MF  G 8.64848% 15-JUL-2038",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.010767",
-   "Market Value": "439727.09",
-   "Shares Held": "4028000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "DigitalBridge Group, Inc. 7.15 % Cum Red Perp Pfd Registered Shs Series I",
-   "Ticker": "DBRIP",
-   "Identifier": "",
-   "Weight": "0.009821",
-   "Market Value": "401083.36",
-   "Shares Held": "33368",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Arbor Realty Trust Inc Fixed-to-Fltg Cum Conv Red Perp Pfd Registered Shs Series F",
-   "Ticker": "ABR/PF",
-   "Identifier": "",
-   "Weight": "0.009682",
-   "Market Value": "395436.86",
-   "Shares Held": "62078",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Cedar Realty Trust Inc 7.25 % Cum Red Pfd Registered Series B",
-   "Ticker": "CDR/PB",
-   "Identifier": "",
-   "Weight": "0.009388",
-   "Market Value": "383402.13",
-   "Shares Held": "21300",
-   "Asset Category": ""
-  },
-  {
-   "Name": "VICI Properties L.P. 5.75% 01-APR-2034",
-   "Ticker": "VICI5769244",
-   "Identifier": "",
-   "Weight": "0.00923",
-   "Market Value": "376949.06",
-   "Shares Held": "390000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Public Storage Depositary Shs of Benef Interest Repr 1/1000th 3.9% Cum Red Pfd Rg Shs of Benef Int Ser O",
-   "Ticker": "PSA/PO",
-   "Identifier": "",
-   "Weight": "0.009203",
-   "Market Value": "375854.5",
-   "Shares Held": "28175",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Brookfield Property Partners LP 5.75 % Cum Red Perp Pref Units Series 3",
-   "Ticker": "BPYPN",
-   "Identifier": "",
-   "Weight": "0.008711",
-   "Market Value": "355750.56",
-   "Shares Held": "29136",
-   "Asset Category": ""
-  },
-  {
-   "Name": "JP Morgan Chase Commercial Mortgage Securities Trust 2012-CIBX  G 4.0% 15-JUN-2045",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.008084",
-   "Market Value": "330170",
-   "Shares Held": "2740000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Brookfield Property Partners LP 6.5% Cum Red Perp Pfd Partnership Units A Series 1",
-   "Ticker": "BPYPP",
-   "Identifier": "",
-   "Weight": "0.007785",
-   "Market Value": "317927.5",
-   "Shares Held": "23122",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Benchmark 2021-B28 Mortgage Trust  A5 2.2237% 15-AUG-2054",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.007094",
-   "Market Value": "289718.86",
-   "Shares Held": "339000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "JP Morgan Chase Commercial Mortgage Securities Trust 2018-AON  F 4.766973% 05-JUL-2031",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.006227",
-   "Market Value": "254308.86",
-   "Shares Held": "3414000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Morgan Stanley Bank of America Merrill Lynch Trust 2012-C6  F 4.34455% 15-NOV-2045",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.005388",
-   "Market Value": "220067.54",
-   "Shares Held": "1694000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Public Storage Depositary Shs of Benef Interest Repr 1/1000th 3.875% Cum Red Pfd Rg Shs of Benef Int Ser N",
-   "Ticker": "PSA/PN",
-   "Identifier": "",
-   "Weight": "0.005053",
-   "Market Value": "206389.25",
-   "Shares Held": "15695",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Morgan Stanley Capital I Trust 2011-C3  E 5.068913% 15-JUL-2049",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.004698",
-   "Market Value": "191885.99",
-   "Shares Held": "196050",
-   "Asset Category": ""
-  },
-  {
-   "Name": "SITE Centers Corp.",
-   "Ticker": "SITC",
-   "Identifier": "82981J851",
-   "Weight": "0.003787",
-   "Market Value": "154673.75",
-   "Shares Held": "200875",
+   "Name": "NATIONAL HEALTHCARE PROPERTIES INC",
+   "Ticker": "NHP",
+   "Identifier": "42226B600",
+   "Weight": "0.0889200161",
+   "Market Value": "3730792",
+   "Shares Held": "247400",
    "Asset Category": "EC"
   },
   {
-   "Name": "COMM 2014-UBS2  D 4.960723% 10-MAR-2047",
+   "Name": "PROLOGIS LP",
    "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.003681",
-   "Market Value": "150322.67",
-   "Shares Held": "340644",
-   "Asset Category": ""
+   "Identifier": "74340XCV1",
+   "Weight": "0.6163225951",
+   "Market Value": "25858873.05",
+   "Shares Held": "27605000",
+   "Asset Category": "DBT"
   },
   {
-   "Name": "WFRBS Commercial Mortgage Trust 2011-C3  D 6.049661% 15-MAR-2044",
+   "Name": "HUT 8 DC LLC",
    "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.002944",
-   "Market Value": "120248.92",
-   "Shares Held": "341141",
-   "Asset Category": ""
+   "Identifier": "44813DAA4",
+   "Weight": "0.3769658281",
+   "Market Value": "15816248.78",
+   "Shares Held": "16907000",
+   "Asset Category": "DBT"
   },
   {
-   "Name": "COMM 2018-HCLV Mortgage Trust  F 7.52997% 15-SEP-2033",
+   "Name": "CBRE SERVICES INC",
    "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.002645",
-   "Market Value": "108016.06",
-   "Shares Held": "2890000",
-   "Asset Category": ""
+   "Identifier": "12505BAM2",
+   "Weight": "0.2532264533",
+   "Market Value": "10624550.78",
+   "Shares Held": "11310000",
+   "Asset Category": "DBT"
   },
   {
-   "Name": "PKHL Commercial Mortgage Trust 2021-MF  E 6.89848% 15-JUL-2038",
+   "Name": "ESTN 2026-TOWN",
    "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.002566",
-   "Market Value": "104807.82",
-   "Shares Held": "339000",
-   "Asset Category": ""
+   "Identifier": "26916MAG4",
+   "Weight": "0.0225115787",
+   "Market Value": "944511.95",
+   "Shares Held": "980000",
+   "Asset Category": "ABS-MBS"
   },
   {
-   "Name": "JP Morgan Chase Commercial Mortgage Securities Trust 2020-NNN  FFX 4.6254% 16-JAN-2037",
+   "Name": "ESTN 2026-TOWN",
    "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.001991",
-   "Market Value": "81300",
-   "Shares Held": "1355000",
-   "Asset Category": ""
+   "Identifier": "26916MAC3",
+   "Weight": "0.0810744338",
+   "Market Value": "3401617.12",
+   "Shares Held": "3520000",
+   "Asset Category": "ABS-MBS"
   },
   {
-   "Name": "Morgan Stanley Capital I Trust 2011-C2  XB 0.564776% 15-JUN-2044",
+   "Name": "ESTN 2026-TOWN",
    "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.001633",
-   "Market Value": "66688.51",
-   "Shares Held": "17010638",
-   "Asset Category": ""
+   "Identifier": "26916MAE9",
+   "Weight": "0.09215842",
+   "Market Value": "3866664.8",
+   "Shares Held": "4000000",
+   "Asset Category": "ABS-MBS"
   },
   {
-   "Name": "New Fortress Energy Inc. Class A",
-   "Ticker": "NFE",
-   "Identifier": "644393308",
-   "Weight": "0.001624",
-   "Market Value": "66320.64",
-   "Shares Held": "16416",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "WP Glimcher Mall Trust 2015-WPG  PR2 3.6332% 05-JUN-2035",
+   "Name": "ESTN 2026-TOWN",
    "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.000843",
-   "Market Value": "34440",
-   "Shares Held": "1722000",
-   "Asset Category": ""
+   "Identifier": "26916MAA7",
+   "Weight": "0.3729725719",
+   "Market Value": "15648704.86",
+   "Shares Held": "16140000",
+   "Asset Category": "ABS-MBS"
   },
   {
-   "Name": "COMM 2018-HCLV Mortgage Trust  G 9.536297% 15-SEP-2023",
+   "Name": "BX TRUST 2026-CIP",
    "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.000699",
-   "Market Value": "28541.06",
-   "Shares Held": "2890000",
-   "Asset Category": ""
+   "Identifier": "123917AJ5",
+   "Weight": "0.2070372342",
+   "Market Value": "8686602.76",
+   "Shares Held": "8737878.38",
+   "Asset Category": "ABS-MBS"
   },
   {
-   "Name": "Brixmor Operating Partnership LP 4.85% 15-FEB-2033",
-   "Ticker": "US11120VAP85",
-   "Identifier": "",
-   "Weight": "0.000699",
-   "Market Value": "28531.65",
-   "Shares Held": "30000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "American Homes 4 Rent, L.P. 4.95% 15-JUN-2030",
-   "Ticker": "US02666TAK34",
-   "Identifier": "",
-   "Weight": "0.000671",
-   "Market Value": "27398.12",
-   "Shares Held": "28000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Boston Properties Limited Partnership 6.75% 01-DEC-2027",
-   "Ticker": "US10112RBG83",
-   "Identifier": "",
-   "Weight": "0.000669",
-   "Market Value": "27315.99",
-   "Shares Held": "27000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "CD 2017-CD3 Mortgage Trust  D 3.25% 10-FEB-2050",
+   "Name": "STARWOOD PROPERTY TRUST INC",
    "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.000631",
-   "Market Value": "25757.8",
-   "Shares Held": "943509",
-   "Asset Category": ""
+   "Identifier": "85571BBH7",
+   "Weight": "0.0948069449",
+   "Market Value": "3977788.21",
+   "Shares Held": "4115000",
+   "Asset Category": "DBT"
   },
   {
-   "Name": "Fannie Mae REMIC Trust 2003-W10  2B3 3.868744% 25-JUN-2043",
+   "Name": "KENNEDY-WILSON INC",
    "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.000468",
-   "Market Value": "19107.52",
-   "Shares Held": "25616",
-   "Asset Category": ""
+   "Identifier": "489399AR6",
+   "Weight": "0.2220357454",
+   "Market Value": "9315891.06",
+   "Shares Held": "9400000",
+   "Asset Category": "DBT"
   },
   {
-   "Name": "GS Mortgage Securities Trust 2011-GC5  F 4.5% 10-AUG-2044",
+   "Name": "KENNEDY-WILSON INC",
    "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.000393",
-   "Market Value": "16053",
-   "Shares Held": "5351000",
-   "Asset Category": ""
+   "Identifier": "489399AS4",
+   "Weight": "0.3415753117",
+   "Market Value": "14331378.88",
+   "Shares Held": "14575000",
+   "Asset Category": "DBT"
   },
   {
-   "Name": "Fannie Mae REMIC Trust 2002-W1  3B3 3.804405% 25-FEB-2042",
+   "Name": "GGP COML MTG TR 2026-SSP",
    "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.000095",
-   "Market Value": "3883.99",
-   "Shares Held": "15103",
-   "Asset Category": ""
+   "Identifier": "36275VAC7",
+   "Weight": "0.0751623698",
+   "Market Value": "3153566.32",
+   "Shares Held": "3235000",
+   "Asset Category": "ABS-MBS"
   },
   {
-   "Name": "GS Mortgage Securities Corporation Trust 2018-RIVR  G 7.081% 15-JUL-2035",
+   "Name": "BRIDGE COML MTG TR 2026-MF",
    "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.000042",
-   "Market Value": "1715.7",
-   "Shares Held": "2580000",
-   "Asset Category": ""
+   "Identifier": "10804AAJ3",
+   "Weight": "0.2273530005",
+   "Market Value": "9538985.63",
+   "Shares Held": "9535000",
+   "Asset Category": "ABS-MBS"
+  },
+  {
+   "Name": "CUSHMAN and WAKEFIELD US BORROWER LLC",
+   "Ticker": "-",
+   "Identifier": "23340DAY8",
+   "Weight": "0.0313342651",
+   "Market Value": "1314682.91",
+   "Shares Held": "1315775",
+   "Asset Category": "LON"
+  },
+  {
+   "Name": "OUTFRONT MEDIA CAP LLC / OUTFRONT MEDIA CAP CORP",
+   "Ticker": "-",
+   "Identifier": "69007TAH7",
+   "Weight": "0.0721778877",
+   "Market Value": "3028347.25",
+   "Shares Held": "3125000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "HUDSON YARDS 2026-10HY MORTGAGE TRUST",
+   "Ticker": "-",
+   "Identifier": "44420QAC6",
+   "Weight": "0.180661623",
+   "Market Value": "7579968.69",
+   "Shares Held": "7795000",
+   "Asset Category": "ABS-MBS"
+  },
+  {
+   "Name": "BEACON POINT DC LLC",
+   "Ticker": "-",
+   "Identifier": "07367AAA7",
+   "Weight": "0.1352927197",
+   "Market Value": "5676438.43",
+   "Shares Held": "6205000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "ESSENTIAL PROPERTIES LP",
+   "Ticker": "-",
+   "Identifier": "29670VAC3",
+   "Weight": "0.1230212054",
+   "Market Value": "5161565.97",
+   "Shares Held": "5500000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "BX COML MTG TR 2026-VLT10",
+   "Ticker": "-",
+   "Identifier": "05620TAJ4",
+   "Weight": "0.1320369121",
+   "Market Value": "5539835.43",
+   "Shares Held": "6210000",
+   "Asset Category": "ABS-MBS"
+  },
+  {
+   "Name": "BX COML MTG TR 2026-VLT10",
+   "Ticker": "-",
+   "Identifier": "05620TAE5",
+   "Weight": "0.1073430493",
+   "Market Value": "4503762",
+   "Shares Held": "5000000",
+   "Asset Category": "ABS-MBS"
+  },
+  {
+   "Name": "MLTI TRUST 2026-MLTI",
+   "Ticker": "-",
+   "Identifier": "55292MAS1",
+   "Weight": "0.1563388723",
+   "Market Value": "6559465.91",
+   "Shares Held": "6575000",
+   "Asset Category": "ABS-MBS"
+  },
+  {
+   "Name": "MLTI TRUST 2026-MLTI",
+   "Ticker": "-",
+   "Identifier": "55292MAA0",
+   "Weight": "0.1188725022",
+   "Market Value": "4987500",
+   "Shares Held": "5000000",
+   "Asset Category": "ABS-MBS"
+  },
+  {
+   "Name": "BEAZER HOMES USA INC",
+   "Ticker": "-",
+   "Identifier": "07556QBV6",
+   "Weight": "0.2049724254",
+   "Market Value": "8599970.16",
+   "Shares Held": "10255000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "BX 2026-ORBT",
+   "Ticker": "-",
+   "Identifier": "12434JAJ8",
+   "Weight": "0.3473571243",
+   "Market Value": "14573964.76",
+   "Shares Held": "14565000",
+   "Asset Category": "ABS-MBS"
+  },
+  {
+   "Name": "NFE FLNG 2 PARENT LLC",
+   "Ticker": "-",
+   "Identifier": "62910WAB4",
+   "Weight": "0.0132184807",
+   "Market Value": "554604.06",
+   "Shares Held": "1205661",
+   "Asset Category": "LON"
+  },
+  {
+   "Name": "NEW FORTRESS ENERGY INC",
+   "Ticker": "-",
+   "Identifier": "64439HAG4",
+   "Weight": "0.0353454137",
+   "Market Value": "1482977.54",
+   "Shares Held": "1650816",
+   "Asset Category": "LON"
+  },
+  {
+   "Name": "NEW FORTRESS ENERGY INC",
+   "Ticker": "-",
+   "Identifier": "643926207",
+   "Weight": "0.0245443414",
+   "Market Value": "1029800",
+   "Shares Held": "3800",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "NFE FLNG 2 PARENT LLC",
+   "Ticker": "-",
+   "Identifier": "62890P107",
+   "Weight": "0.0000000002",
+   "Market Value": "0.01",
+   "Shares Held": "603",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "HILTON GRAND VACATIONS BORROWER LLC",
+   "Ticker": "-",
+   "Identifier": "43283LAN1",
+   "Weight": "0.0105629121",
+   "Market Value": "443185.12",
+   "Shares Held": "452100.54",
+   "Asset Category": "LON"
+  },
+  {
+   "Name": "LBA TRUST 2026-LBA6",
+   "Ticker": "-",
+   "Identifier": "50177CAG0",
+   "Weight": "0.0708670042",
+   "Market Value": "2973346.88",
+   "Shares Held": "2978000",
+   "Asset Category": "ABS-MBS"
+  },
+  {
+   "Name": "NEW FORTRESS ENERGY INC",
+   "Ticker": "-",
+   "Identifier": "64439HAJ8",
+   "Weight": "0.0039919241",
+   "Market Value": "167488.03",
+   "Shares Held": "235898.64",
+   "Asset Category": "LON"
+  },
+  {
+   "Name": "LBA TRUST 2026-LBA6",
+   "Ticker": "-",
+   "Identifier": "50177CAJ4",
+   "Weight": "0.1605599566",
+   "Market Value": "6736568.75",
+   "Shares Held": "6745000",
+   "Asset Category": "ABS-MBS"
+  },
+  {
+   "Name": "PUBLIC STORAGE OPERATING CO",
+   "Ticker": "-",
+   "Identifier": "74464AAH4",
+   "Weight": "0.3422921902",
+   "Market Value": "14361456.75",
+   "Shares Held": "15000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "NEW FORTRESS ENERGY INC",
+   "Ticker": "-",
+   "Identifier": "64439HAH2",
+   "Weight": "0.0023314355",
+   "Market Value": "97819.38",
+   "Shares Held": "108890.25",
+   "Asset Category": "LON"
+  },
+  {
+   "Name": "SBA COMMUNICATIONS CORP",
+   "Ticker": "-",
+   "Identifier": "78410GAJ3",
+   "Weight": "0.1161450963",
+   "Market Value": "4873067",
+   "Shares Held": "5000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "KELR 2026-MF E",
+   "Ticker": "-",
+   "Identifier": "48190HAJ0",
+   "Weight": "0.1008617248",
+   "Market Value": "4231826.9",
+   "Shares Held": "4420000",
+   "Asset Category": "ABS-MBS"
+  },
+  {
+   "Name": "PUBLIC STORAGE",
+   "Ticker": "-",
+   "Identifier": "74460W370",
+   "Weight": "0.2077712106",
+   "Market Value": "8717398",
+   "Shares Held": "414325",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "SOPAIPILLA INVESTOR LLC",
+   "Ticker": "-",
+   "Identifier": "83577VAA8",
+   "Weight": "0.1478064565",
+   "Market Value": "6201473.75",
+   "Shares Held": "6250000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "SCG COMMERCIAL MORTGAGE TRUST 2026-MFP2",
+   "Ticker": "-",
+   "Identifier": "78398PAJ9",
+   "Weight": "0.097060661",
+   "Market Value": "4072346.74",
+   "Shares Held": "4090000",
+   "Asset Category": "ABS-MBS"
+  },
+  {
+   "Name": "BX 2026-LBTY",
+   "Ticker": "-",
+   "Identifier": "05620WAJ7",
+   "Weight": "0.2583371312",
+   "Market Value": "10838978.05",
+   "Shares Held": "11030000",
+   "Asset Category": "ABS-MBS"
+  },
+  {
+   "Name": "ERP OPERATING LP",
+   "Ticker": "-",
+   "Identifier": "26884ABS1",
+   "Weight": "0.2563565461",
+   "Market Value": "10755879.2",
+   "Shares Held": "11000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "GGP COML MTG TR 2026-DALE",
+   "Ticker": "-",
+   "Identifier": "37441AAC0",
+   "Weight": "0.1619070674",
+   "Market Value": "6793089.1",
+   "Shares Held": "7000000",
+   "Asset Category": "ABS-MBS"
+  },
+  {
+   "Name": "MPT OPER PARTNERSHIP LP / MPT FIN CORP",
+   "Ticker": "-",
+   "Identifier": "55342UAR5",
+   "Weight": "0.2206678779",
+   "Market Value": "9258499.83",
+   "Shares Held": "10904819",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "ARES1 2026-RTL",
+   "Ticker": "-",
+   "Identifier": "00193LAJ9",
+   "Weight": "0.461128115",
+   "Market Value": "19347422.08",
+   "Shares Held": "19525000",
+   "Asset Category": "ABS-MBS"
+  },
+  {
+   "Name": "PRM5 TR 2025-PRM5",
+   "Ticker": "-",
+   "Identifier": "693980AL8",
+   "Weight": "0.2254753086",
+   "Market Value": "9460203.84",
+   "Shares Held": "9475000",
+   "Asset Category": "ABS-MBS"
+  },
+  {
+   "Name": "ALEXANDRIA REAL ESTATE EQUITIES INC",
+   "Ticker": "-",
+   "Identifier": "015271BG3",
+   "Weight": "0.4989876781",
+   "Market Value": "20935885.08",
+   "Shares Held": "21617000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "BMO 2026-C15 MTG TR",
+   "Ticker": "-",
+   "Identifier": "05620XAH9",
+   "Weight": "0.0843711073",
+   "Market Value": "3539934.72",
+   "Shares Held": "3525000",
+   "Asset Category": "ABS-MBS"
+  },
+  {
+   "Name": "VISTA COMMERCIAL MORTGAGE TRUST 2026-MF19",
+   "Ticker": "-",
+   "Identifier": "92842WAJ7",
+   "Weight": "0.3007323531",
+   "Market Value": "12617742.4",
+   "Shares Held": "12810000",
+   "Asset Category": "ABS-MBS"
+  },
+  {
+   "Name": "AMERICAN TOWER CORP",
+   "Ticker": "-",
+   "Identifier": "03027XCV0",
+   "Weight": "0.0942972699",
+   "Market Value": "3956403.92",
+   "Shares Held": "4000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "WYNN RESORTS FINANCE LLC / WYNN RESORTS CAPITAL CORP",
+   "Ticker": "-",
+   "Identifier": "983133AE9",
+   "Weight": "0.146023277",
+   "Market Value": "6126657.39",
+   "Shares Held": "6300000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "CSDC FINANCE I LLC",
+   "Ticker": "-",
+   "Identifier": "126315AA8",
+   "Weight": "0.1448076695",
+   "Market Value": "6075654.49",
+   "Shares Held": "6130000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "BX TRUST 2026-SUMT",
+   "Ticker": "-",
+   "Identifier": "05595QAJ1",
+   "Weight": "0.1177985883",
+   "Market Value": "4942442.1",
+   "Shares Held": "4960000",
+   "Asset Category": "ABS-MBS"
+  },
+  {
+   "Name": "DYNEX CAPITAL INC",
+   "Ticker": "-",
+   "Identifier": "26817Q860",
+   "Weight": "0.112205658",
+   "Market Value": "4707781.1",
+   "Shares Held": "187561",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "SPG 2026-PGM",
+   "Ticker": "-",
+   "Identifier": "784950AJ6",
+   "Weight": "0.2281962884",
+   "Market Value": "9574367.22",
+   "Shares Held": "9445000",
+   "Asset Category": "ABS-MBS"
+  },
+  {
+   "Name": "SPG 2026-PGM",
+   "Ticker": "-",
+   "Identifier": "784950AS6",
+   "Weight": "0.1110984498",
+   "Market Value": "4661326.28",
+   "Shares Held": "4600000",
+   "Asset Category": "ABS-MBS"
+  },
+  {
+   "Name": "SPG 2026-PGM",
+   "Ticker": "-",
+   "Identifier": "784950AG2",
+   "Weight": "0.0949074232",
+   "Market Value": "3982003.95",
+   "Shares Held": "3925000",
+   "Asset Category": "ABS-MBS"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "ticker": "FCOM",
  "page": 1,
  "pageSize": 250,
- "totalRows": 88,
+ "totalRows": 92,
  "headers": [
   "Name",
   "Ticker",
@@ -14,796 +14,832 @@
  ],
  "rows": [
   {
-   "Name": "Meta Platforms Inc Class A",
-   "Ticker": "META",
-   "Identifier": "30303M102",
-   "Weight": "24.128341",
-   "Market Value": "529325524.7",
-   "Shares Held": "724885",
+   "Name": "AMC ENTERTAINMENT HOLDING INC",
+   "Ticker": "-",
+   "Identifier": "00165C302",
+   "Weight": "0.1856078316",
+   "Market Value": "2795928.12",
+   "Shares Held": "913702",
    "Asset Category": "EC"
   },
   {
-   "Name": "Alphabet Inc. Class A",
-   "Ticker": "GOOGL",
-   "Identifier": "02079K305",
-   "Weight": "13.165401",
-   "Market Value": "288821479.44",
-   "Shares Held": "997932",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Alphabet Inc. Class C",
-   "Ticker": "GOOG",
-   "Identifier": "02079K107",
-   "Weight": "7.68854",
-   "Market Value": "168670545",
-   "Shares Held": "590790",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Walt Disney Company",
-   "Ticker": "DIS",
-   "Identifier": "254687106",
-   "Weight": "4.492145",
-   "Market Value": "98548301.28",
-   "Shares Held": "730312",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Verizon Communications Inc.",
-   "Ticker": "VZ",
-   "Identifier": "92343V104",
-   "Weight": "4.491021",
-   "Market Value": "98523652.44",
-   "Shares Held": "1937154",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Netflix, Inc.",
-   "Ticker": "NFLX",
-   "Identifier": "64110L106",
-   "Weight": "4.409058",
-   "Market Value": "96725557.25",
-   "Shares Held": "1493831",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "AT&T Inc",
+   "Name": "AT and T INC",
    "Ticker": "T",
    "Identifier": "00206R102",
-   "Weight": "4.028714",
-   "Market Value": "88381599.54",
-   "Shares Held": "3655153",
+   "Weight": "4.1802951118",
+   "Market Value": "62970428.29",
+   "Shares Held": "2941169",
    "Asset Category": "EC"
   },
   {
-   "Name": "AppLovin Corp. Class A",
-   "Ticker": "APP",
-   "Identifier": "03831W108",
-   "Weight": "3.448444",
-   "Market Value": "75651670.77",
-   "Shares Held": "152373",
+   "Name": "ALPHABET INC",
+   "Ticker": "GOOG",
+   "Identifier": "02079K107",
+   "Weight": "7.2692105629",
+   "Market Value": "109500714.72",
+   "Shares Held": "393576",
    "Asset Category": "EC"
   },
   {
-   "Name": "Space Exploration Technologies Corp. Class A",
-   "Ticker": "SPCX",
-   "Identifier": "84615Q103",
-   "Weight": "3.079478",
-   "Market Value": "67557335.37",
-   "Shares Held": "436107",
+   "Name": "ALPHABET INC",
+   "Ticker": "GOOGL",
+   "Identifier": "02079K305",
+   "Weight": "13.1256783851",
+   "Market Value": "197720392.32",
+   "Shares Held": "706548",
    "Asset Category": "EC"
   },
   {
-   "Name": "Comcast Corporation Class A",
-   "Ticker": "CMCSA",
-   "Identifier": "20030N101",
-   "Weight": "2.915691",
-   "Market Value": "63964184.2",
-   "Shares Held": "2360302",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Roblox Corp. Class A",
-   "Ticker": "RBLX",
-   "Identifier": "771049103",
-   "Weight": "2.776707",
-   "Market Value": "60915170.25",
-   "Shares Held": "793683",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "T-Mobile US, Inc.",
-   "Ticker": "TMUS",
-   "Identifier": "872590104",
-   "Weight": "2.638407",
-   "Market Value": "57881148.56",
-   "Shares Held": "341522",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Live Nation Entertainment, Inc.",
-   "Ticker": "LYV",
-   "Identifier": "538034109",
-   "Weight": "1.841782",
-   "Market Value": "40404859.07",
-   "Shares Held": "206263",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Take-Two Interactive Software, Inc.",
-   "Ticker": "TTWO",
-   "Identifier": "",
-   "Weight": "1.838619",
-   "Market Value": "40335479.6",
-   "Shares Held": "190892",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Fidelity Revere Street Trust Central Cash Collateral Fund",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "1.812327",
-   "Market Value": "39758680.25",
-   "Shares Held": "39754704",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Omnicom Group Inc",
-   "Ticker": "OMC",
-   "Identifier": "681919106",
-   "Weight": "1.514391",
-   "Market Value": "33222572.88",
-   "Shares Held": "371119",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Fox Corporation Class A",
-   "Ticker": "FOXA",
-   "Identifier": "35137L105",
-   "Weight": "1.438762",
-   "Market Value": "31563448.74",
-   "Shares Held": "433683",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Liberty Media Corporation Series C",
-   "Ticker": "FWONK",
-   "Identifier": "",
-   "Weight": "1.424871",
-   "Market Value": "31258710",
-   "Shares Held": "279720",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Charter Communications, Inc. Class A",
-   "Ticker": "CHTR",
-   "Identifier": "16119P108",
-   "Weight": "1.201126",
-   "Market Value": "26350210.8",
-   "Shares Held": "147060",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Reddit, Inc. Class A",
-   "Ticker": "RDDT",
-   "Identifier": "75734B100",
-   "Weight": "0.936162",
-   "Market Value": "20537447.5",
-   "Shares Held": "177875",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "EchoStar Corporation Class A",
-   "Ticker": "ECHO",
-   "Identifier": "278768106",
-   "Weight": "0.835973",
-   "Market Value": "18339499.25",
-   "Shares Held": "177967",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "TKO Group Holdings, Inc. Class A",
-   "Ticker": "TKO",
-   "Identifier": "87256C101",
-   "Weight": "0.832633",
-   "Market Value": "18266224.91",
-   "Shares Held": "81593",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "New York Times Company Class A",
-   "Ticker": "NYT",
-   "Identifier": "650111107",
-   "Weight": "0.698327",
-   "Market Value": "15319830.4",
-   "Shares Held": "195406",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "News Corporation Class A",
-   "Ticker": "NWSA",
-   "Identifier": "65249B109",
-   "Weight": "0.591653",
-   "Market Value": "12979634.28",
-   "Shares Held": "486858",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Pinterest, Inc. Class A",
-   "Ticker": "PINS",
-   "Identifier": "72352L106",
-   "Weight": "0.57439",
-   "Market Value": "12600925.26",
-   "Shares Held": "615881",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Match Group, Inc.",
-   "Ticker": "MTCH",
-   "Identifier": "57667L107",
-   "Weight": "0.570552",
-   "Market Value": "12516722.71",
-   "Shares Held": "294997",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Fox Corporation Class B",
-   "Ticker": "FOX",
-   "Identifier": "",
-   "Weight": "0.52999",
-   "Market Value": "11626875.6",
-   "Shares Held": "178765",
-   "Asset Category": ""
-  },
-  {
-   "Name": "AST SpaceMobile, Inc. Class A",
-   "Ticker": "ASTS",
-   "Identifier": "00217D100",
-   "Weight": "0.461956",
-   "Market Value": "10134344.64",
-   "Shares Held": "354844",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Trade Desk, Inc. Class A",
-   "Ticker": "TTD",
-   "Identifier": "88339J105",
-   "Weight": "0.388012",
-   "Market Value": "8512179.46",
-   "Shares Held": "566723",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Snap, Inc. Class A",
-   "Ticker": "SNAP",
-   "Identifier": "83304A106",
-   "Weight": "0.386789",
-   "Market Value": "8485350.48",
-   "Shares Held": "1457964",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Nexstar Media Group, Inc.",
-   "Ticker": "NXST",
-   "Identifier": "65336K103",
-   "Weight": "0.380672",
-   "Market Value": "8351140.56",
-   "Shares Held": "39592",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "SiriusXM Holdings Inc.",
-   "Ticker": "SIRI",
-   "Identifier": "829933100",
-   "Weight": "0.378951",
-   "Market Value": "8313390.15",
-   "Shares Held": "250781",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Versant Media Group, Inc. Class A",
-   "Ticker": "VSNT",
-   "Identifier": "925283103",
-   "Weight": "0.352795",
-   "Market Value": "7739584.8",
-   "Shares Held": "187854",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "MSG Knickerbockers Corp. Class A",
-   "Ticker": "MSGK",
-   "Identifier": "55825T103",
-   "Weight": "0.324601",
-   "Market Value": "7121061.45",
-   "Shares Held": "21159",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Liberty Live Holdings, Inc. Series -C-",
-   "Ticker": "LLYVK",
-   "Identifier": "",
-   "Weight": "0.317808",
-   "Market Value": "6972048.36",
-   "Shares Held": "60516",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Lumen Technologies, Inc.",
+   "Name": "LUMEN TECHNOLOGIES INC",
    "Ticker": "LUMN",
    "Identifier": "550241103",
-   "Weight": "0.31553",
-   "Market Value": "6922075.52",
-   "Shares Held": "1291432",
+   "Weight": "0.317030862",
+   "Market Value": "4775636.32",
+   "Shares Held": "978614",
    "Asset Category": "EC"
   },
   {
-   "Name": "Globalstar, Inc.",
-   "Ticker": "GSAT",
-   "Identifier": "378973507",
-   "Weight": "0.280075",
-   "Market Value": "6144265.12",
-   "Shares Held": "70108",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Magnite, Inc.",
-   "Ticker": "MGNI",
-   "Identifier": "55955D100",
-   "Weight": "0.278582",
-   "Market Value": "6111504",
-   "Shares Held": "194016",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Cinemark Holdings, Inc.",
+   "Name": "CINEMARK HOLDINGS INC",
    "Ticker": "CNK",
    "Identifier": "17243V102",
-   "Weight": "0.252873",
-   "Market Value": "5547516.5",
-   "Shares Held": "141338",
+   "Weight": "0.2811087404",
+   "Market Value": "4234518.69",
+   "Shares Held": "108051",
    "Asset Category": "EC"
   },
   {
-   "Name": "Sphere Entertainment Co. Class A",
-   "Ticker": "SPHR",
-   "Identifier": "55826T102",
-   "Weight": "0.216812",
-   "Market Value": "4756412.64",
-   "Shares Held": "35448",
+   "Name": "COGENT COMMUNICATIONS HOLDINGS INC",
+   "Ticker": "CCOI",
+   "Identifier": "19239V302",
+   "Weight": "0.0219784667",
+   "Market Value": "331075.54",
+   "Shares Held": "49121",
    "Asset Category": "EC"
   },
   {
-   "Name": "Telephone and Data Systems, Inc.",
-   "Ticker": "TDS",
-   "Identifier": "879433829",
-   "Weight": "0.208295",
-   "Market Value": "4569553.2",
-   "Shares Held": "131309",
+   "Name": "COMCAST CORP",
+   "Ticker": "CMCSA",
+   "Identifier": "20030N101",
+   "Weight": "3.0644489146",
+   "Market Value": "46161731.52",
+   "Shares Held": "1988016",
    "Asset Category": "EC"
   },
   {
-   "Name": "AMC Entertainment Holdings, Inc. Class A",
-   "Ticker": "AMC",
-   "Identifier": "",
-   "Weight": "0.206976",
-   "Market Value": "4540629.47",
-   "Shares Held": "1204411",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Madison Square Garden Entertainment Corp.",
-   "Ticker": "MSGE",
-   "Identifier": "558256103",
-   "Weight": "0.193267",
-   "Market Value": "4239865.22",
-   "Shares Held": "52106",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Atlanta Braves Holdings Inc Class C",
-   "Ticker": "BATRK",
-   "Identifier": "",
-   "Weight": "0.174148",
-   "Market Value": "3820434.48",
-   "Shares Held": "64578",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Lionsgate Studios Corp.",
-   "Ticker": "LION",
-   "Identifier": "53626N102",
-   "Weight": "0.169348",
-   "Market Value": "3715137.28",
-   "Shares Held": "281024",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "MSG Rangers Corp Class A",
-   "Ticker": "MSGR",
-   "Identifier": "62477J102",
-   "Weight": "0.150031",
-   "Market Value": "3291367.64",
-   "Shares Held": "10618",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "People Incorporated",
-   "Ticker": "PPLI",
-   "Identifier": "44891N208",
-   "Weight": "0.149509",
-   "Market Value": "3279924.18",
-   "Shares Held": "81126",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "CarGurus, Inc. Class A",
-   "Ticker": "CARG",
-   "Identifier": "141788109",
-   "Weight": "0.142857",
-   "Market Value": "3133980.54",
-   "Shares Held": "96549",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "IMAX Corporation",
-   "Ticker": "IMAX",
-   "Identifier": "45245E109",
-   "Weight": "0.138888",
-   "Market Value": "3046907.39",
-   "Shares Held": "61097",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Liberty Live Holdings, Inc. Registered Series -A-",
-   "Ticker": "LLYVA",
-   "Identifier": "",
-   "Weight": "0.137842",
-   "Market Value": "3023956.18",
-   "Shares Held": "26882",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Liberty Global Ltd. Class A",
-   "Ticker": "LBTYA",
-   "Identifier": "BMG611881019",
-   "Weight": "0.127968",
-   "Market Value": "2807350.98",
-   "Shares Held": "226582",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "John Wiley & Sons, Inc. Class A",
-   "Ticker": "WLY",
-   "Identifier": "",
-   "Weight": "0.106837",
-   "Market Value": "2343784.4",
-   "Shares Held": "51320",
-   "Asset Category": ""
-  },
-  {
-   "Name": "IDT Corporation Class B",
-   "Ticker": "IDT",
-   "Identifier": "448947507",
-   "Weight": "0.097924",
-   "Market Value": "2148252.19",
-   "Shares Held": "27517",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Liberty Global Ltd. Class C",
-   "Ticker": "LBTYK",
-   "Identifier": "",
-   "Weight": "0.096973",
-   "Market Value": "2127384",
-   "Shares Held": "173664",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Ziff Davis, Inc.",
-   "Ticker": "ZD",
-   "Identifier": "48123V102",
-   "Weight": "0.091735",
-   "Market Value": "2012470.52",
-   "Shares Held": "41679",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Liberty Latin America Ltd. Class C",
-   "Ticker": "LILAK",
-   "Identifier": "BMG9001E1286",
-   "Weight": "0.082407",
-   "Market Value": "1807839.9",
-   "Shares Held": "168957",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Bandwidth Inc. Class A",
-   "Ticker": "BAND",
-   "Identifier": "05988J103",
-   "Weight": "0.07852",
-   "Market Value": "1722561",
-   "Shares Held": "39828",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Anterix Inc.",
-   "Ticker": "ATEX",
-   "Identifier": "03676C100",
-   "Weight": "0.074336",
-   "Market Value": "1630767.75",
-   "Shares Held": "14593",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "STATE STR INSTL INVT TR INSTL TREAS TR",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.070151",
-   "Market Value": "1538974.77",
-   "Shares Held": "1538975",
-   "Asset Category": ""
-  },
-  {
-   "Name": "QuinStreet, Inc.",
-   "Ticker": "QNST",
-   "Identifier": "74874Q100",
-   "Weight": "0.067396",
-   "Market Value": "1478520.5",
-   "Shares Held": "71254",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "NIQ Global Intelligence PLC",
-   "Ticker": "NIQ",
-   "Identifier": "IE000JMT8VI3",
-   "Weight": "0.060033",
-   "Market Value": "1316999.35",
-   "Shares Held": "79577",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Stagwell, Inc. Class A",
-   "Ticker": "STGW",
-   "Identifier": "85256A109",
-   "Weight": "0.056493",
-   "Market Value": "1239348.9",
-   "Shares Held": "115827",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Yelp Inc.",
-   "Ticker": "YELP",
-   "Identifier": "985817105",
-   "Weight": "0.05483",
-   "Market Value": "1202849.28",
-   "Shares Held": "67728",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "StubHub Holdings Incorporation Class A",
-   "Ticker": "STUB",
-   "Identifier": "86384P109",
-   "Weight": "0.054752",
-   "Market Value": "1201147.62",
-   "Shares Held": "265154",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Liberty Capital Corporation Class C",
-   "Ticker": "GLIBK",
-   "Identifier": "",
-   "Weight": "0.049387",
-   "Market Value": "1083445.92",
-   "Shares Held": "44752",
-   "Asset Category": ""
-  },
-  {
-   "Name": "USA TODAY Co., Inc.",
-   "Ticker": "TDAY",
-   "Identifier": "36472T109",
-   "Weight": "0.048284",
-   "Market Value": "1059242.29",
-   "Shares Held": "168401",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "TripAdvisor, Inc.",
-   "Ticker": "TRIP",
-   "Identifier": "896945201",
-   "Weight": "0.045858",
-   "Market Value": "1006022.6",
-   "Shares Held": "138380",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "EverQuote, Inc. Class A",
-   "Ticker": "EVER",
-   "Identifier": "30041R108",
-   "Weight": "0.04527",
-   "Market Value": "993119.4",
-   "Shares Held": "36378",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Entravision Communications Corporation Class A",
-   "Ticker": "EVC",
-   "Identifier": "29382R107",
-   "Weight": "0.043761",
-   "Market Value": "960015.1",
-   "Shares Held": "95051",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Cars.com Inc.",
-   "Ticker": "CARS",
-   "Identifier": "14575E105",
-   "Weight": "0.043375",
-   "Market Value": "951558",
-   "Shares Held": "55974",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Sinclair, Inc. Class A",
-   "Ticker": "SBGI",
-   "Identifier": "829242106",
-   "Weight": "0.042556",
-   "Market Value": "933600.2",
-   "Shares Held": "52420",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Nextdoor Holdings, Inc. Class A",
-   "Ticker": "NXDR",
-   "Identifier": "65345M108",
-   "Weight": "0.038052",
-   "Market Value": "834787.1",
-   "Shares Held": "315014",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Array Digital Infrastructure, Inc.",
-   "Ticker": "AD",
-   "Identifier": "911684108",
-   "Weight": "0.037191",
-   "Market Value": "815902.56",
-   "Shares Held": "21688",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Uniti Group Inc.",
+   "Name": "UNITI GROUP INC",
    "Ticker": "UNIT",
    "Identifier": "912932100",
-   "Weight": "0.036232",
-   "Market Value": "794853.88",
-   "Shares Held": "188354",
+   "Weight": "0.0480053355",
+   "Market Value": "723134.72",
+   "Shares Held": "142912",
    "Asset Category": "EC"
   },
   {
-   "Name": "ZoomInfo Technologies Inc",
-   "Ticker": "GTM",
-   "Identifier": "98980F104",
-   "Weight": "0.032522",
-   "Market Value": "713465.54",
-   "Shares Held": "314302",
+   "Name": "WALT DISNEY CO/THE",
+   "Ticker": "DIS",
+   "Identifier": "254687106",
+   "Weight": "5.2076569157",
+   "Market Value": "78446228.7",
+   "Shares Held": "707105",
    "Asset Category": "EC"
   },
   {
-   "Name": "Grindr Inc.",
-   "Ticker": "GRND",
-   "Identifier": "39854F101",
-   "Weight": "0.029643",
-   "Market Value": "650307.17",
-   "Shares Held": "36391",
+   "Name": "ECHOSTAR CORP",
+   "Ticker": "ECHO",
+   "Identifier": "278768106",
+   "Weight": "0.8630084324",
+   "Market Value": "13000041.66",
+   "Shares Held": "134103.999",
    "Asset Category": "EC"
   },
   {
-   "Name": "Shenandoah Telecommunications Company",
-   "Ticker": "SHEN",
-   "Identifier": "",
-   "Weight": "0.029101",
-   "Market Value": "638424.92",
-   "Shares Held": "60172",
-   "Asset Category": ""
+   "Name": "ENTRAVISION COMMUNICATIONS CORP",
+   "Ticker": "EVC",
+   "Identifier": "29382R107",
+   "Weight": "0.0268218815",
+   "Market Value": "404034.96",
+   "Shares Held": "66344",
+   "Asset Category": "EC"
   },
   {
-   "Name": "Scholastic Corporation",
+   "Name": "META PLATFORMS INC",
+   "Ticker": "META",
+   "Identifier": "30303M102",
+   "Weight": "24.9286876849",
+   "Market Value": "375516583.94",
+   "Shares Held": "610606",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Fidelity Revere Street Trust",
+   "Ticker": "-",
+   "Identifier": "31635A303",
+   "Weight": "2.0292579657",
+   "Market Value": "30567995.75",
+   "Shares Held": "30564939.26",
+   "Asset Category": "STIV"
+  },
+  {
+   "Name": "GLOBALSTAR INC",
+   "Ticker": "GSAT",
+   "Identifier": "378973507",
+   "Weight": "0.289160657",
+   "Market Value": "4355809.8",
+   "Shares Held": "52926",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "GOGO INC",
+   "Ticker": "GOGO",
+   "Identifier": "38046C109",
+   "Weight": "0.0120493913",
+   "Market Value": "181507.6",
+   "Shares Held": "76910",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "IDT CORP",
+   "Ticker": "IDT",
+   "Identifier": "448947507",
+   "Weight": "0.113569764",
+   "Market Value": "1710773.16",
+   "Shares Held": "20858",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "IMAX CORPORATION",
+   "Ticker": "IMAX",
+   "Identifier": "45245E109",
+   "Weight": "0.1556806174",
+   "Market Value": "2345115.57",
+   "Shares Held": "46337",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "IRIDIUM COMMUNICATIONS INC",
+   "Ticker": "IRDM",
+   "Identifier": "46269C102",
+   "Weight": "0.2840364486",
+   "Market Value": "4278620.61",
+   "Shares Held": "95271",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "ZIFF DAVIS INC",
+   "Ticker": "ZD",
+   "Identifier": "48123V102",
+   "Weight": "0.1234150873",
+   "Market Value": "1859079.49",
+   "Shares Held": "33931",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "LIVE NATION ENTERTAINMENT INC",
+   "Ticker": "LYV",
+   "Identifier": "538034109",
+   "Weight": "1.9028459398",
+   "Market Value": "28663771.48",
+   "Shares Held": "161132",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "MSG KNICKERBOCKERS CORP",
+   "Ticker": "MSGK",
+   "Identifier": "55825T103",
+   "Weight": "0.3329317335",
+   "Market Value": "5015161.2",
+   "Shares Held": "16028",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "ROKU INC",
+   "Ticker": "ROKU",
+   "Identifier": "77543R102",
+   "Weight": "1.394147231",
+   "Market Value": "21000921.2",
+   "Shares Held": "135385",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "PINTEREST INC",
+   "Ticker": "PINS",
+   "Identifier": "72352L106",
+   "Weight": "0.587505006",
+   "Market Value": "8849959.36",
+   "Shares Held": "457126",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "NETFLIX INC",
+   "Ticker": "NFLX",
+   "Identifier": "64110L106",
+   "Weight": "3.8842859651",
+   "Market Value": "58511455.36",
+   "Shares Held": "942517",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "USA TODAY CO INC",
+   "Ticker": "TDAY",
+   "Identifier": "36472T109",
+   "Weight": "0.0523667683",
+   "Market Value": "788833.74",
+   "Shares Held": "127643",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "NEW YORK TIMES CO",
+   "Ticker": "NYT",
+   "Identifier": "650111107",
+   "Weight": "0.6927826278",
+   "Market Value": "10435822.74",
+   "Shares Held": "148722",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "NEWS CORP NEW",
+   "Ticker": "NWSA",
+   "Identifier": "65249B109",
+   "Weight": "0.7172038281",
+   "Market Value": "10803694.72",
+   "Shares Held": "371006",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "NEXSTAR MEDIA GROUP INC",
+   "Ticker": "NXST",
+   "Identifier": "65336K103",
+   "Weight": "0.3391667662",
+   "Market Value": "5109083.44",
+   "Shares Held": "29801",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "OMNICOM GROUP INC",
+   "Ticker": "OMC",
+   "Identifier": "681919106",
+   "Weight": "1.577218288",
+   "Market Value": "23758636.28",
+   "Shares Held": "292378",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "ANTERIX INC",
+   "Ticker": "ATEX",
+   "Identifier": "03676C100",
+   "Weight": "0.065999789",
+   "Market Value": "994196.55",
+   "Shares Held": "10965",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "QUINSTREET INC",
+   "Ticker": "QNST",
+   "Identifier": "74874Q100",
+   "Weight": "0.0628212627",
+   "Market Value": "946316.4",
+   "Shares Held": "54386",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "SNAP INC",
+   "Ticker": "SNAP",
+   "Identifier": "83304A106",
+   "Weight": "0.3828608307",
+   "Market Value": "5767274.76",
+   "Shares Held": "1080014",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "MAGNITE INC",
+   "Ticker": "MGNI",
+   "Identifier": "55955D100",
+   "Weight": "0.2091274565",
+   "Market Value": "3150219.1",
+   "Shares Held": "146590",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "SCHOLASTIC CORP",
    "Ticker": "SCHL",
    "Identifier": "807066105",
-   "Weight": "0.028387",
-   "Market Value": "622746.39",
-   "Shares Held": "18193",
+   "Weight": "0.0375164496",
+   "Market Value": "565134",
+   "Shares Held": "14380",
    "Asset Category": "EC"
   },
   {
-   "Name": "Ibotta, Inc. Class A",
-   "Ticker": "IBTA",
-   "Identifier": "451051106",
-   "Weight": "0.02736",
-   "Market Value": "600226.72",
-   "Shares Held": "10811",
+   "Name": "SHENANDOAH TELECOM CO",
+   "Ticker": "-",
+   "Identifier": "82312B106",
+   "Weight": "0.0310204725",
+   "Market Value": "467280.99",
+   "Shares Held": "45947",
    "Asset Category": "EC"
   },
   {
-   "Name": "Atlanta Braves Holdings Inc Class A",
-   "Ticker": "BATRA",
-   "Identifier": "047726104",
-   "Weight": "0.026092",
-   "Market Value": "572400",
-   "Shares Held": "9000",
+   "Name": "T-MOBILE US INC",
+   "Ticker": "TMUS",
+   "Identifier": "872590104",
+   "Weight": "2.771103575",
+   "Market Value": "41742885.2",
+   "Shares Held": "266830",
    "Asset Category": "EC"
   },
   {
-   "Name": "RUM Group Inc. Class A",
-   "Ticker": "RUM",
-   "Identifier": "78137L105",
-   "Weight": "0.024427",
-   "Market Value": "535886.4",
-   "Shares Held": "130704",
+   "Name": "TAKE-TWO INTERACTV SOFTWR INC",
+   "Ticker": "-",
+   "Identifier": "874054109",
+   "Weight": "1.9498455617",
+   "Market Value": "29371756.5",
+   "Shares Held": "154450",
    "Asset Category": "EC"
   },
   {
-   "Name": "MediaAlpha, Inc. Class A",
-   "Ticker": "MAX",
-   "Identifier": "58450V104",
-   "Weight": "0.024404",
-   "Market Value": "535368.6",
-   "Shares Held": "39078",
+   "Name": "TELEPHONE and DATA SYSTEMS INC",
+   "Ticker": "TDS",
+   "Identifier": "879433829",
+   "Weight": "0.2230009829",
+   "Market Value": "3359204.8",
+   "Shares Held": "97936",
    "Asset Category": "EC"
   },
   {
-   "Name": "Trump Media & Technology Group Corp.",
-   "Ticker": "DJT",
-   "Identifier": "25400Q105",
-   "Weight": "0.020908",
-   "Market Value": "458681.08",
-   "Shares Held": "216359",
+   "Name": "TRIPADVISOR INC",
+   "Ticker": "TRIP",
+   "Identifier": "896945201",
+   "Weight": "0.0619739412",
+   "Market Value": "933552.66",
+   "Shares Held": "101253",
    "Asset Category": "EC"
   },
   {
-   "Name": "Liberty Latin America Ltd. Class A",
+   "Name": "ARRAY DIGITAL INFRASTRUCTURE INC",
+   "Ticker": "AD",
+   "Identifier": "911684108",
+   "Weight": "0.0357838953",
+   "Market Value": "539035.44",
+   "Shares Held": "16404",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "VERIZON COMMUNICATIONS INC",
+   "Ticker": "VZ",
+   "Identifier": "92343V104",
+   "Weight": "4.5485409508",
+   "Market Value": "68517548.19",
+   "Shares Held": "1531803",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "WILEY (JOHN) and SONS INC",
+   "Ticker": "-",
+   "Identifier": "968223206",
+   "Weight": "0.1314473353",
+   "Market Value": "1980074.32",
+   "Shares Held": "38696",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "YELP INC",
+   "Ticker": "YELP",
+   "Identifier": "985817105",
+   "Weight": "0.0659776847",
+   "Market Value": "993863.58",
+   "Shares Held": "52062",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "CHARTER COMMUNICATIONS INC",
+   "Ticker": "CHTR",
+   "Identifier": "16119P108",
+   "Weight": "0.8262036996",
+   "Market Value": "12445628.7",
+   "Shares Held": "111630",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "STATE STREET 60 DAY MONEY MARKET FUND85749Q",
+   "Ticker": "-",
+   "Identifier": "85749Q448",
+   "Weight": "0.1234034998",
+   "Market Value": "1858904.94",
+   "Shares Held": "1858904.94",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "CARGURUS INC",
+   "Ticker": "CARG",
+   "Identifier": "141788109",
+   "Weight": "0.1588232001",
+   "Market Value": "2392454.28",
+   "Shares Held": "74346",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "TRADE DESK INC (THE)",
+   "Ticker": "TTD",
+   "Identifier": "88339J105",
+   "Weight": "0.3488392474",
+   "Market Value": "5254786.14",
+   "Shares Held": "427566",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "CARS.COM INC",
+   "Ticker": "CARS",
+   "Identifier": "14575E105",
+   "Weight": "0.0366487863",
+   "Market Value": "552063.84",
+   "Shares Held": "49116",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "BANDWIDTH INC",
+   "Ticker": "BAND",
+   "Identifier": "05988J103",
+   "Weight": "0.0943083339",
+   "Market Value": "1420626.06",
+   "Shares Held": "30009",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "LIBERTY LATIN AMERICA LTD",
+   "Ticker": "LILAK",
+   "Identifier": "BMG9001E1286",
+   "Weight": "0.0665048006",
+   "Market Value": "1001803.86",
+   "Shares Held": "119547",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "LIBERTY LATIN AMERICA LTD",
    "Ticker": "LILA",
    "Identifier": "BMG9001E1021",
-   "Weight": "0.018028",
-   "Market Value": "395506.71",
-   "Shares Held": "36723",
+   "Weight": "0.01718577",
+   "Market Value": "258880.12",
+   "Shares Held": "30673",
    "Asset Category": "EC"
   },
   {
-   "Name": "Newsmax Inc. Class B",
-   "Ticker": "NMAX",
-   "Identifier": "65250K105",
-   "Weight": "0.017831",
-   "Market Value": "391171.2",
-   "Shares Held": "58210",
+   "Name": "ROBLOX CORP",
+   "Ticker": "RBLX",
+   "Identifier": "771049103",
+   "Weight": "1.7695109124",
+   "Market Value": "26655261.66",
+   "Shares Held": "620034",
    "Asset Category": "EC"
   },
   {
-   "Name": "Taboola.com Ltd.",
+   "Name": "EVERQUOTE INC",
+   "Ticker": "EVER",
+   "Identifier": "30041R108",
+   "Weight": "0.0433238198",
+   "Market Value": "652614.09",
+   "Shares Held": "27759",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "FOX CORPORATION",
+   "Ticker": "FOXA",
+   "Identifier": "35137L105",
+   "Weight": "0.8590715532",
+   "Market Value": "12940737.96",
+   "Shares Held": "204629",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "FOX CORPORATION",
+   "Ticker": "-",
+   "Identifier": "35137L204",
+   "Weight": "0.5062152786",
+   "Market Value": "7625440.8",
+   "Shares Held": "135684",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "AST SPACEMOBILE INC",
+   "Ticker": "ASTS",
+   "Identifier": "00217D100",
+   "Weight": "0.7293566938",
+   "Market Value": "10986761.02",
+   "Shares Held": "268166",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "SPHERE ENTERTAINMENT CO",
+   "Ticker": "SPHR",
+   "Identifier": "55826T102",
+   "Weight": "0.1931152799",
+   "Market Value": "2909017.56",
+   "Shares Held": "26654",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "ZOOMINFO TECHNOLOGIES INC",
+   "Ticker": "GTM",
+   "Identifier": "98980F104",
+   "Weight": "0.0676705075",
+   "Market Value": "1019363.64",
+   "Shares Held": "233799",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "PEOPLE INC",
+   "Ticker": "PPLI",
+   "Identifier": "44891N208",
+   "Weight": "0.1452784775",
+   "Market Value": "2188421.56",
+   "Shares Held": "61438",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "MATCH GROUP INC",
+   "Ticker": "MTCH",
+   "Identifier": "57667L107",
+   "Weight": "0.6249065597",
+   "Market Value": "9413362.61",
+   "Shares Held": "227321",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "MEDIAALPHA INC",
+   "Ticker": "MAX",
+   "Identifier": "58450V104",
+   "Weight": "0.0303153975",
+   "Market Value": "456660",
+   "Shares Held": "30960",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "GRINDR INC",
+   "Ticker": "GRND",
+   "Identifier": "39854F101",
+   "Weight": "0.0322203298",
+   "Market Value": "485355.2",
+   "Shares Held": "38368",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "APPLOVIN CORP",
+   "Ticker": "APP",
+   "Identifier": "03831W108",
+   "Weight": "2.1554064747",
+   "Market Value": "32468250.5",
+   "Shares Held": "142093",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "DOUBLEVERIFY HOLDINGS INC",
+   "Ticker": "DV",
+   "Identifier": "25862V105",
+   "Weight": "0.12373442",
+   "Market Value": "1863889.8",
+   "Shares Held": "137455",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "NEXTDOOR HOLDINGS INC",
+   "Ticker": "NXDR",
+   "Identifier": "65345M108",
+   "Weight": "0.0347822617",
+   "Market Value": "523947.2",
+   "Shares Held": "233905",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "RUM GROUP INC",
+   "Ticker": "RUM",
+   "Identifier": "78137L105",
+   "Weight": "0.0349544964",
+   "Market Value": "526541.68",
+   "Shares Held": "98974",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "IBOTTA INC",
+   "Ticker": "IBTA",
+   "Identifier": "451051106",
+   "Weight": "0.0338708667",
+   "Market Value": "510218.28",
+   "Shares Held": "10494",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "TABOOLA.COM LTD",
    "Ticker": "TBLA",
    "Identifier": "IL0011754137",
-   "Weight": "0.015384",
-   "Market Value": "337497.3",
-   "Shares Held": "178570",
+   "Weight": "0.0296839336",
+   "Market Value": "447147.86",
+   "Shares Held": "129047",
    "Asset Category": "EC"
   },
   {
-   "Name": "FUTURES",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.00917",
-   "Market Value": "201162.87",
-   "Shares Held": "201162.87",
-   "Asset Category": ""
+   "Name": "STAGWELL INC",
+   "Ticker": "STGW",
+   "Identifier": "85256A109",
+   "Weight": "0.0617122314",
+   "Market Value": "929610.36",
+   "Shares Held": "88788",
+   "Asset Category": "EC"
   },
   {
-   "Name": "U.S. Dollar",
+   "Name": "TRUMP MEDIA and TECHNOLOGY GROUP",
+   "Ticker": "DJT",
+   "Identifier": "25400Q105",
+   "Weight": "0.060491407",
+   "Market Value": "911220.31",
+   "Shares Held": "163009",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "MADISON SQUARE GARDEN ENTERTAINMENT CORP",
+   "Ticker": "MSGE",
+   "Identifier": "558256103",
+   "Weight": "0.2108438885",
+   "Market Value": "3176074.8",
+   "Shares Held": "39528",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "SINCLAIR INC",
+   "Ticker": "SBGI",
+   "Identifier": "829242106",
+   "Weight": "0.0315750671",
+   "Market Value": "475635.2",
+   "Shares Held": "37159",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "ATLANTA BRAVES HOLDINGS INC",
+   "Ticker": "BATRA",
+   "Identifier": "047726104",
+   "Weight": "0.0249123023",
+   "Market Value": "375269.76",
+   "Shares Held": "6858",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "ATLANTA BRAVES HOLDINGS INC",
    "Ticker": "-",
-   "Identifier": "",
-   "Weight": "-1.7637",
-   "Market Value": "-38691904.29",
-   "Shares Held": "-38691904.29",
-   "Asset Category": ""
+   "Identifier": "047726302",
+   "Weight": "0.1632496836",
+   "Market Value": "2459133.2",
+   "Shares Held": "48715",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "LIBERTY MEDIA CORP",
+   "Ticker": "FWONA",
+   "Identifier": "531229755",
+   "Weight": "1.341418625",
+   "Market Value": "20206636.87",
+   "Shares Held": "218521",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "TKO GROUP HOLDINGS INC",
+   "Ticker": "TKO",
+   "Identifier": "87256C101",
+   "Weight": "0.7610479202",
+   "Market Value": "11464146",
+   "Shares Held": "63450",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "LIBERTY GLOBAL LTD",
+   "Ticker": "LBTYA",
+   "Identifier": "BMG611881019",
+   "Weight": "0.0880145231",
+   "Market Value": "1325818.41",
+   "Shares Held": "170633",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "LIBERTY GLOBAL LTD",
+   "Ticker": "-",
+   "Identifier": "BMG611881274",
+   "Weight": "0.0664006863",
+   "Market Value": "1000235.52",
+   "Shares Held": "130239",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "REDDIT INC",
+   "Ticker": "RDDT",
+   "Identifier": "75734B100",
+   "Weight": "0.7316047997",
+   "Market Value": "11020625.66",
+   "Shares Held": "120142",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "SIRIUS XM HOLDINGS INC",
+   "Ticker": "SIRI",
+   "Identifier": "829933100",
+   "Weight": "0.3662216745",
+   "Market Value": "5516628.63",
+   "Shares Held": "190163",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "STUBHUB HOLDINGS INC",
+   "Ticker": "STUB",
+   "Identifier": "86384P109",
+   "Weight": "0.0688728523",
+   "Market Value": "1037475.32",
+   "Shares Held": "179494",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "NEWSMAX INC",
+   "Ticker": "NMAX",
+   "Identifier": "65250K105",
+   "Weight": "0.0234787875",
+   "Market Value": "353675.82",
+   "Shares Held": "43826",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "LIONSGATE STUDIOS CORP",
+   "Ticker": "LION",
+   "Identifier": "53626N102",
+   "Weight": "0.1721181788",
+   "Market Value": "2592724.95",
+   "Shares Held": "208251",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "NIQ GLOBAL INTELLIGENCE PLC",
+   "Ticker": "NIQ",
+   "Identifier": "IE000JMT8VI3",
+   "Weight": "0.0934747202",
+   "Market Value": "1408068.81",
+   "Shares Held": "71007",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "LIBERTY CAPITAL CORP",
+   "Ticker": "GLIBA",
+   "Identifier": "36164V800",
+   "Weight": "0.0511787188",
+   "Market Value": "770937.4",
+   "Shares Held": "33962",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "CHICAGO MERCANTILE EXCH INC",
+   "Ticker": "-",
+   "Identifier": "-",
+   "Weight": "-0.0300625116",
+   "Market Value": "-452850.62",
+   "Shares Held": "29",
+   "Asset Category": "DE"
+  },
+  {
+   "Name": "VERSANT MEDIA GROUP INC",
+   "Ticker": "VSNT",
+   "Identifier": "925283103",
+   "Weight": "0.3024311403",
+   "Market Value": "4555711.48",
+   "Shares Held": "144994",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "LIBERTY LIVE HOLDINGS INC",
+   "Ticker": "-",
+   "Identifier": "530909100",
+   "Weight": "0.1224649572",
+   "Market Value": "1844767.08",
+   "Shares Held": "18334",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "LIBERTY LIVE HOLDINGS INC",
+   "Ticker": "-",
+   "Identifier": "530909308",
+   "Weight": "0.3183695286",
+   "Market Value": "4795801.5",
+   "Shares Held": "45950",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "SPACE EXPLORATION TECHNOLOGIES CORP",
+   "Ticker": "SPCX",
+   "Identifier": "84615Q103",
+   "Weight": "3.0470501468",
+   "Market Value": "45899642.88",
+   "Shares Held": "340704",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "MSG RANGERS CORP",
+   "Ticker": "MSGR",
+   "Identifier": "62477J102",
+   "Weight": "0.1162388214",
+   "Market Value": "1750978.86",
+   "Shares Held": "8014",
+   "Asset Category": "EC"
   }
  ]
 }

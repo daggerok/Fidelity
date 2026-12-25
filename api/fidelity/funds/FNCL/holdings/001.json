@@ -2,7 +2,7 @@
  "ticker": "FNCL",
  "page": 1,
  "pageSize": 250,
- "totalRows": 378,
+ "totalRows": 385,
  "headers": [
   "Name",
   "Ticker",
@@ -14,2253 +14,2253 @@
  ],
  "rows": [
   {
-   "Name": "Berkshire Hathaway Inc. Class B",
-   "Ticker": "BRK.B",
-   "Identifier": "",
-   "Weight": "9.610801",
-   "Market Value": "213811775.76",
-   "Shares Held": "365228",
-   "Asset Category": ""
-  },
-  {
-   "Name": "JPMorgan Chase & Co.",
-   "Ticker": "JPM",
-   "Identifier": "46625H100",
-   "Weight": "9.576538",
-   "Market Value": "213049531.97",
-   "Shares Held": "689503",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Visa Inc. Class A",
-   "Ticker": "V",
-   "Identifier": "92826C839",
-   "Weight": "8.757496",
-   "Market Value": "194828261.28",
-   "Shares Held": "442028",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Mastercard Incorporated Class A",
-   "Ticker": "MA",
-   "Identifier": "57636Q104",
-   "Weight": "6.3143",
-   "Market Value": "140474409.18",
-   "Shares Held": "208614",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Bank of America Corp",
-   "Ticker": "BAC",
-   "Identifier": "060505104",
-   "Weight": "3.500872",
-   "Market Value": "77884008.66",
-   "Shares Held": "1660994",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Wells Fargo & Company",
-   "Ticker": "WFC",
-   "Identifier": "949746101",
-   "Weight": "2.779118",
-   "Market Value": "61827117.21",
-   "Shares Held": "778581",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Goldman Sachs Group, Inc.",
-   "Ticker": "GS",
-   "Identifier": "38141G104",
-   "Weight": "2.768935",
-   "Market Value": "61600576.47",
-   "Shares Held": "75527",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Morgan Stanley",
-   "Ticker": "MS",
-   "Identifier": "617446448",
-   "Weight": "2.295296",
-   "Market Value": "51063527.87",
-   "Shares Held": "304457",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Citigroup Inc.",
-   "Ticker": "C",
-   "Identifier": "172967424",
-   "Weight": "2.151425",
-   "Market Value": "47862823.2",
-   "Shares Held": "429340",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "BlackRock, Inc.",
-   "Ticker": "BLK",
-   "Identifier": "09290D101",
-   "Weight": "1.985475",
-   "Market Value": "44170922.28",
-   "Shares Held": "39099",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "American Express Company",
-   "Ticker": "AXP",
-   "Identifier": "025816109",
-   "Weight": "1.846148",
-   "Market Value": "41071317.7",
-   "Shares Held": "135755",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Charles Schwab Corp",
-   "Ticker": "SCHW",
-   "Identifier": "808513105",
-   "Weight": "1.826047",
-   "Market Value": "40624116.86",
-   "Shares Held": "426142",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "S&P Global, Inc.",
-   "Ticker": "SPGI",
-   "Identifier": "78409V104",
-   "Weight": "1.65034",
-   "Market Value": "36715158.24",
-   "Shares Held": "78324",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Progressive Corporation",
-   "Ticker": "PGR",
-   "Identifier": "743315103",
-   "Weight": "1.536941",
-   "Market Value": "34192380.52",
-   "Shares Held": "150316",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Chubb Limited",
-   "Ticker": "CB",
-   "Identifier": "CH0044328745",
-   "Weight": "1.446966",
-   "Market Value": "32190691.94",
-   "Shares Held": "89302",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "CME Group Inc. Class A",
-   "Ticker": "CME",
-   "Identifier": "12572Q105",
-   "Weight": "1.340123",
-   "Market Value": "29813755.5",
-   "Shares Held": "93270",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Intercontinental Exchange, Inc.",
-   "Ticker": "ICE",
-   "Identifier": "45866F104",
-   "Weight": "1.1799",
-   "Market Value": "26249280.94",
-   "Shares Held": "145619",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Marsh & McLennan Companies, Inc.",
-   "Ticker": "MRSH",
-   "Identifier": "571748102",
-   "Weight": "1.173883",
-   "Market Value": "26115413.39",
-   "Shares Held": "123343",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Capital One Financial Corp",
-   "Ticker": "COF",
-   "Identifier": "14040H105",
-   "Weight": "1.160832",
-   "Market Value": "25825054.42",
-   "Shares Held": "151174",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Bank of New York Mellon Corp",
-   "Ticker": "BNY",
-   "Identifier": "064058100",
-   "Weight": "1.117664",
-   "Market Value": "24864714.88",
-   "Shares Held": "175996",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Blackstone Inc.",
-   "Ticker": "BX",
-   "Identifier": "09260D107",
-   "Weight": "0.993692",
-   "Market Value": "22106692.16",
-   "Shares Held": "194704",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "U.S. Bancorp",
-   "Ticker": "USB",
-   "Identifier": "902973304",
-   "Weight": "0.96262",
-   "Market Value": "21415431.59",
-   "Shares Held": "404141",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Fidelity Revere Street Trust Central Cash Collateral Fund",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.950311",
-   "Market Value": "21141588.01",
-   "Shares Held": "21139474",
-   "Asset Category": ""
-  },
-  {
-   "Name": "PNC Financial Services Group, Inc.",
-   "Ticker": "PNC",
-   "Identifier": "693475105",
-   "Weight": "0.937128",
-   "Market Value": "20848317.07",
-   "Shares Held": "103481",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Travelers Companies, Inc.",
-   "Ticker": "TRV",
-   "Identifier": "89417E109",
-   "Weight": "0.915567",
-   "Market Value": "20368637.15",
-   "Shares Held": "53161",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Arthur J. Gallagher & Co.",
-   "Ticker": "AJG",
-   "Identifier": "363576109",
-   "Weight": "0.844735",
-   "Market Value": "18792849.08",
-   "Shares Held": "66481",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Moody's Corporation",
-   "Ticker": "MCO",
-   "Identifier": "615369105",
-   "Weight": "0.827335",
-   "Market Value": "18405752.13",
-   "Shares Held": "38187",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Allstate Corporation",
-   "Ticker": "ALL",
-   "Identifier": "020002101",
-   "Weight": "0.767688",
-   "Market Value": "17078774.9",
-   "Shares Held": "65461",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Aon Plc Class A",
-   "Ticker": "AON",
-   "Identifier": "IE00BLP1HW54",
-   "Weight": "0.761276",
-   "Market Value": "16936128",
-   "Shares Held": "52272",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "KKR & Co Inc",
-   "Ticker": "KKR",
-   "Identifier": "48251W104",
-   "Weight": "0.681336",
-   "Market Value": "15157698",
-   "Shares Held": "162986",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Robinhood Markets, Inc. Class A",
-   "Ticker": "HOOD",
-   "Identifier": "770700102",
-   "Weight": "0.663464",
-   "Market Value": "14760093.52",
-   "Shares Held": "194827",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Aflac Incorporated",
+   "Name": "AFLAC INC",
    "Ticker": "AFL",
    "Identifier": "001055102",
-   "Weight": "0.606417",
-   "Market Value": "13490970.26",
-   "Shares Held": "117038",
+   "Weight": "0.6402950644",
+   "Market Value": "14787138.73",
+   "Shares Held": "119357",
    "Asset Category": "EC"
   },
   {
-   "Name": "Nasdaq, Inc.",
-   "Ticker": "NDAQ",
-   "Identifier": "631103108",
-   "Weight": "0.595637",
-   "Market Value": "13251154.56",
-   "Shares Held": "115994",
+   "Name": "CHUBB LTD",
+   "Ticker": "CB",
+   "Identifier": "CH0044328745",
+   "Weight": "1.4342012291",
+   "Market Value": "33121811.68",
+   "Shares Held": "90964",
    "Asset Category": "EC"
   },
   {
-   "Name": "Truist Financial Corporation",
-   "Ticker": "TFC",
-   "Identifier": "89832Q109",
-   "Weight": "0.593045",
-   "Market Value": "13193492.56",
-   "Shares Held": "310874",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Apollo Global Management Inc",
-   "Ticker": "APO",
-   "Identifier": "03769M106",
-   "Weight": "0.577419",
-   "Market Value": "12845847.52",
-   "Shares Held": "111056",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "MetLife, Inc.",
-   "Ticker": "MET",
-   "Identifier": "59156R108",
-   "Weight": "0.574937",
-   "Market Value": "12790641.9",
-   "Shares Held": "140110",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "PayPal Holdings, Inc.",
-   "Ticker": "PYPL",
-   "Identifier": "70450Y103",
-   "Weight": "0.534608",
-   "Market Value": "11893448.84",
-   "Shares Held": "210802",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "MSCI Inc. Class A",
-   "Ticker": "MSCI",
-   "Identifier": "55354G100",
-   "Weight": "0.509681",
-   "Market Value": "11338883.64",
-   "Shares Held": "17619",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "State Street Corporation",
-   "Ticker": "STT",
-   "Identifier": "857477103",
-   "Weight": "0.501048",
-   "Market Value": "11146825.19",
-   "Shares Held": "70769",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Fifth Third Bancorp",
-   "Ticker": "FITB",
-   "Identifier": "316773100",
-   "Weight": "0.495705",
-   "Market Value": "11027957.67",
-   "Shares Held": "235238",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Ameriprise Financial, Inc.",
-   "Ticker": "AMP",
-   "Identifier": "03076C106",
-   "Weight": "0.492927",
-   "Market Value": "10966161.8",
-   "Shares Held": "22913",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "American International Group, Inc.",
-   "Ticker": "AIG",
-   "Identifier": "026874784",
-   "Weight": "0.466274",
-   "Market Value": "10373211.84",
-   "Shares Held": "135633",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Cboe Global Markets Inc",
-   "Ticker": "CBOE",
-   "Identifier": "12503M108",
-   "Weight": "0.454287",
-   "Market Value": "10106532.8",
-   "Shares Held": "27088",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Block, Inc. Class A",
-   "Ticker": "XYZ",
-   "Identifier": "852234103",
-   "Weight": "0.445614",
-   "Market Value": "9913587.8",
-   "Shares Held": "134185",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Prudential Financial, Inc.",
-   "Ticker": "PRU",
-   "Identifier": "744320102",
-   "Weight": "0.442678",
-   "Market Value": "9848264.45",
-   "Shares Held": "89489",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Interactive Brokers Group, Inc. Class A",
-   "Ticker": "IBKR",
-   "Identifier": "45841N107",
-   "Weight": "0.41217",
-   "Market Value": "9169568.11",
-   "Shares Held": "111647",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Hartford Insurance Group, Inc.",
-   "Ticker": "HIG",
-   "Identifier": "416515104",
-   "Weight": "0.403494",
-   "Market Value": "8976545.36",
-   "Shares Held": "70261",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Arch Capital Group Ltd.",
-   "Ticker": "ACGL",
-   "Identifier": "BMG0450A1053",
-   "Weight": "0.398413",
-   "Market Value": "8863501.71",
-   "Shares Held": "86583",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Willis Towers Watson Public Limited Company",
-   "Ticker": "WTW",
-   "Identifier": "IE00BDB6Q211",
-   "Weight": "0.379103",
-   "Market Value": "8433909",
-   "Shares Held": "24090",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Corpay, Inc.",
-   "Ticker": "CPAY",
-   "Identifier": "219948106",
-   "Weight": "0.338829",
-   "Market Value": "7537938.4",
-   "Shares Held": "16180",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Ares Management Corporation Class A",
-   "Ticker": "ARES",
-   "Identifier": "03990B101",
-   "Weight": "0.324196",
-   "Market Value": "7212389.03",
-   "Shares Held": "55187",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Cincinnati Financial Corporation",
-   "Ticker": "CINF",
-   "Identifier": "172062101",
-   "Weight": "0.319686",
-   "Market Value": "7112056.5",
-   "Shares Held": "39810",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "M&T Bank Corporation",
-   "Ticker": "MTB",
-   "Identifier": "55261F104",
-   "Weight": "0.319251",
-   "Market Value": "7102386.81",
-   "Shares Held": "37277",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Northern Trust Corporation",
-   "Ticker": "NTRS",
-   "Identifier": "665859104",
-   "Weight": "0.31561",
-   "Market Value": "7021382.16",
-   "Shares Held": "45084",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Huntington Bancshares Incorporated",
-   "Ticker": "HBAN",
-   "Identifier": "446150104",
-   "Weight": "0.315371",
-   "Market Value": "7016078.89",
-   "Shares Held": "523979",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Fiserv, Inc.",
-   "Ticker": "FISV",
-   "Identifier": "337738108",
-   "Weight": "0.313601",
-   "Market Value": "6976701.72",
-   "Shares Held": "137934",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Raymond James Financial, Inc.",
-   "Ticker": "RJF",
-   "Identifier": "754730109",
-   "Weight": "0.310313",
-   "Market Value": "6903553.11",
-   "Shares Held": "44907",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Citizens Financial Group, Inc.",
-   "Ticker": "CFG",
-   "Identifier": "174610105",
-   "Weight": "0.27161",
-   "Market Value": "6042506.82",
-   "Shares Held": "109248",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Markel Group Inc.",
-   "Ticker": "MKL",
-   "Identifier": "570535104",
-   "Weight": "0.26915",
-   "Market Value": "5987778.42",
-   "Shares Held": "3214",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Principal Financial Group, Inc.",
-   "Ticker": "PFG",
-   "Identifier": "74251V102",
-   "Weight": "0.244234",
-   "Market Value": "5433482.88",
-   "Shares Held": "55489",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Coinbase Global, Inc. Class A",
-   "Ticker": "COIN",
-   "Identifier": "19260Q107",
-   "Weight": "0.242133",
-   "Market Value": "5386736.74",
-   "Shares Held": "54838",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Brown & Brown, Inc.",
-   "Ticker": "BRO",
-   "Identifier": "115236101",
-   "Weight": "0.242102",
-   "Market Value": "5386056.26",
-   "Shares Held": "73721",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Regions Financial Corporation",
-   "Ticker": "RF",
-   "Identifier": "7591EP100",
-   "Weight": "0.241377",
-   "Market Value": "5369915.14",
-   "Shares Held": "220621",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Global Payments Inc.",
-   "Ticker": "GPN",
-   "Identifier": "37940X102",
-   "Weight": "0.234376",
-   "Market Value": "5214176.1",
-   "Shares Held": "58285",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "T. Rowe Price Group, Inc.",
-   "Ticker": "TROW",
-   "Identifier": "74144T108",
-   "Weight": "0.233719",
-   "Market Value": "5199548.04",
-   "Shares Held": "55332",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Synchrony Financial",
-   "Ticker": "SYF",
-   "Identifier": "87165B103",
-   "Weight": "0.231274",
-   "Market Value": "5145166.11",
-   "Shares Held": "81039",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "LPL Financial Holdings Inc.",
-   "Ticker": "LPLA",
-   "Identifier": "50212V100",
-   "Weight": "0.23078",
-   "Market Value": "5134163.3",
-   "Shares Held": "20402",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Affirm Holdings, Inc. Class A",
-   "Ticker": "AFRM",
-   "Identifier": "00827B106",
-   "Weight": "0.226621",
-   "Market Value": "5041651.22",
-   "Shares Held": "73078",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Loews Corporation",
-   "Ticker": "L",
-   "Identifier": "540424108",
-   "Weight": "0.207046",
-   "Market Value": "4606161.45",
-   "Shares Held": "43681",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "SoFi Technologies Inc",
-   "Ticker": "SOFI",
-   "Identifier": "83406F102",
-   "Weight": "0.20102",
-   "Market Value": "4472103.21",
-   "Shares Held": "336122",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Toast, Inc. Class A",
-   "Ticker": "TOST",
-   "Identifier": "888787108",
-   "Weight": "0.193719",
-   "Market Value": "4309674.45",
-   "Shares Held": "126569",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "KeyCorp",
-   "Ticker": "KEY",
-   "Identifier": "493267108",
-   "Weight": "0.190532",
-   "Market Value": "4238771.75",
-   "Shares Held": "234835",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Reinsurance Group of America, Incorporated",
-   "Ticker": "RGA",
-   "Identifier": "759351604",
-   "Weight": "0.18926",
-   "Market Value": "4210477.26",
-   "Shares Held": "16962",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "W. R. Berkley Corporation",
-   "Ticker": "WRB",
-   "Identifier": "084423102",
-   "Weight": "0.18412",
-   "Market Value": "4096124.64",
-   "Shares Held": "55368",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "East West Bancorp, Inc.",
-   "Ticker": "EWBC",
-   "Identifier": "27579R104",
-   "Weight": "0.181782",
-   "Market Value": "4044120.01",
-   "Shares Held": "35509",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Everest Group, Ltd.",
-   "Ticker": "EG",
-   "Identifier": "BMG3223R1088",
-   "Weight": "0.178372",
-   "Market Value": "3968251.98",
-   "Shares Held": "9977",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Assurant, Inc.",
-   "Ticker": "AIZ",
-   "Identifier": "04621X108",
-   "Weight": "0.174373",
-   "Market Value": "3879270.6",
-   "Shares Held": "12770",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Tradeweb Markets, Inc. Class A",
-   "Ticker": "TW",
-   "Identifier": "892672106",
-   "Weight": "0.166072",
-   "Market Value": "3694616.1",
-   "Shares Held": "29505",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "First Citizens BancShares, Inc. Class A",
-   "Ticker": "FCNCA",
-   "Identifier": "31946M103",
-   "Weight": "0.165882",
-   "Market Value": "3690390.63",
-   "Shares Held": "1873",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Annaly Capital Management, Inc.",
-   "Ticker": "NLY",
-   "Identifier": "035710839",
-   "Weight": "0.165131",
-   "Market Value": "3673665.83",
-   "Shares Held": "204206",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Rocket Companies, Inc. Class A",
-   "Ticker": "RKT",
-   "Identifier": "77311W101",
-   "Weight": "0.162559",
-   "Market Value": "3616465.92",
-   "Shares Held": "235447",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "RenaissanceRe Holdings Ltd.",
-   "Ticker": "RNR",
-   "Identifier": "BMG7496G1033",
-   "Weight": "0.159417",
-   "Market Value": "3546559.44",
-   "Shares Held": "10814",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Equitable Holdings, Inc.",
-   "Ticker": "EQH",
-   "Identifier": "29452E101",
-   "Weight": "0.153438",
-   "Market Value": "3413533.42",
-   "Shares Held": "68849",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Pinnacle Financial Partners, Inc.",
-   "Ticker": "PNFP",
-   "Identifier": "72348N109",
-   "Weight": "0.148532",
-   "Market Value": "3304399.39",
-   "Shares Held": "38343",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Fidelity National Information Services, Inc.",
-   "Ticker": "FIS",
-   "Identifier": "31620M106",
-   "Weight": "0.148362",
-   "Market Value": "3300606.6",
-   "Shares Held": "134171",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "STATE STR INSTL INVT TR INSTL TREAS TR",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.146194",
-   "Market Value": "3252372.69",
-   "Shares Held": "3252373",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Jack Henry & Associates, Inc.",
-   "Ticker": "JKHY",
-   "Identifier": "426281101",
-   "Weight": "0.12791",
-   "Market Value": "2845619.65",
-   "Shares Held": "18247",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Unum Group",
-   "Ticker": "UNM",
-   "Identifier": "91529Y106",
-   "Weight": "0.127819",
-   "Market Value": "2843588.51",
-   "Shares Held": "37079",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Globe Life Inc.",
-   "Ticker": "GL",
-   "Identifier": "37959E102",
-   "Weight": "0.127469",
-   "Market Value": "2835800",
-   "Shares Held": "20000",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "FactSet Research Systems Inc.",
-   "Ticker": "FDS",
-   "Identifier": "303075105",
-   "Weight": "0.125801",
-   "Market Value": "2798706.96",
-   "Shares Held": "9233",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Fidelity National Financial, Inc. - FNF Group",
-   "Ticker": "FNF",
-   "Identifier": "31620R303",
-   "Weight": "0.123036",
-   "Market Value": "2737184.26",
-   "Shares Held": "64223",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Ally Financial Inc",
-   "Ticker": "ALLY",
-   "Identifier": "02005N100",
-   "Weight": "0.120459",
-   "Market Value": "2679859.37",
-   "Shares Held": "70877",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Evercore Inc. Class A",
-   "Ticker": "EVR",
-   "Identifier": "29977A105",
-   "Weight": "0.117907",
-   "Market Value": "2623081.72",
-   "Shares Held": "9458",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "SEI Investments Company",
-   "Ticker": "SEIC",
-   "Identifier": "784117103",
-   "Weight": "0.115935",
-   "Market Value": "2579205.84",
-   "Shares Held": "25756",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Invesco Ltd.",
-   "Ticker": "IVZ",
-   "Identifier": "BMG491BT1088",
-   "Weight": "0.11575",
-   "Market Value": "2575104",
-   "Shares Held": "91968",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "AGNC Investment Corp.",
-   "Ticker": "AGNC",
-   "Identifier": "00123Q104",
-   "Weight": "0.112466",
-   "Market Value": "2502024.21",
-   "Shares Held": "308511",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "First Horizon Corporation",
-   "Ticker": "FHN",
-   "Identifier": "320517105",
-   "Weight": "0.11219",
-   "Market Value": "2495895.88",
-   "Shares Held": "122890",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Stifel Financial Corp",
-   "Ticker": "SF",
-   "Identifier": "860630102",
-   "Weight": "0.111499",
-   "Market Value": "2480513.1",
-   "Shares Held": "38315",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Carlyle Group Inc",
-   "Ticker": "CG",
-   "Identifier": "14316J108",
-   "Weight": "0.110274",
-   "Market Value": "2453259.19",
-   "Shares Held": "67231",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Affiliated Managers Group, Inc.",
+   "Name": "AFFILIATED MANAGERS GROUP INC",
    "Ticker": "AMG",
    "Identifier": "008252108",
-   "Weight": "0.109635",
-   "Market Value": "2439057.36",
-   "Shares Held": "6393",
+   "Weight": "0.1084027417",
+   "Market Value": "2503480.77",
+   "Shares Held": "6561",
    "Asset Category": "EC"
   },
   {
-   "Name": "American Financial Group, Inc.",
-   "Ticker": "AFG",
-   "Identifier": "025932104",
-   "Weight": "0.109514",
-   "Market Value": "2436352.32",
-   "Shares Held": "16724",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Circle Internet Group, Inc. Class A",
-   "Ticker": "CRCL",
-   "Identifier": "",
-   "Weight": "0.1066",
-   "Market Value": "2371526.64",
-   "Shares Held": "50652",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Wintrust Financial Corporation",
-   "Ticker": "WTFC",
-   "Identifier": "97650W108",
-   "Weight": "0.103406",
-   "Market Value": "2300479.44",
-   "Shares Held": "17612",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Kinsale Capital Group, Inc.",
-   "Ticker": "KNSL",
-   "Identifier": "49714P108",
-   "Weight": "0.102281",
-   "Market Value": "2275440.64",
-   "Shares Held": "5632",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Franklin Templeton, Inc.",
-   "Ticker": "BEN",
-   "Identifier": "354613101",
-   "Weight": "0.102121",
-   "Market Value": "2271897.76",
-   "Shares Held": "72724",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Old Republic International Corporation",
-   "Ticker": "ORI",
-   "Identifier": "680223104",
-   "Weight": "0.101122",
-   "Market Value": "2249662.56",
-   "Shares Held": "58524",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Corebridge Financial, Inc.",
-   "Ticker": "CRBG",
-   "Identifier": "21871X109",
-   "Weight": "0.099649",
-   "Market Value": "2216887.4",
-   "Shares Held": "69604",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Popular, Inc.",
-   "Ticker": "BPOP",
-   "Identifier": "733174700",
-   "Weight": "0.097939",
-   "Market Value": "2178840.96",
-   "Shares Held": "16668",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "UMB Financial Corporation",
-   "Ticker": "UMBF",
-   "Identifier": "902788108",
-   "Weight": "0.097208",
-   "Market Value": "2162593.84",
-   "Shares Held": "18766",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "SouthState Bank Corporation",
-   "Ticker": "SSB",
-   "Identifier": "84472E102",
-   "Weight": "0.09659",
-   "Market Value": "2148841.98",
-   "Shares Held": "24606",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Zions Bancorporation NA",
-   "Ticker": "ZION",
-   "Identifier": "989701107",
-   "Weight": "0.095078",
-   "Market Value": "2115204.3",
-   "Shares Held": "37785",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Voya Financial, Inc.",
-   "Ticker": "VOYA",
-   "Identifier": "929089100",
-   "Weight": "0.09385",
-   "Market Value": "2087878.56",
-   "Shares Held": "23536",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Primerica, Inc.",
-   "Ticker": "PRI",
-   "Identifier": "74164M108",
-   "Weight": "0.09327",
-   "Market Value": "2074990.5",
-   "Shares Held": "8010",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Hanover Insurance Group, Inc.",
-   "Ticker": "THG",
-   "Identifier": "410867105",
-   "Weight": "0.09183",
-   "Market Value": "2042937.28",
-   "Shares Held": "9062",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Cullen/Frost Bankers, Inc.",
-   "Ticker": "CFZ0",
-   "Identifier": "",
-   "Weight": "0.089231",
-   "Market Value": "1985133.54",
-   "Shares Held": "15366",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Axis Capital Holdings Limited",
-   "Ticker": "AXS",
-   "Identifier": "BMG0692U1099",
-   "Weight": "0.08553",
-   "Market Value": "1902789.7",
-   "Shares Held": "18890",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Columbia Banking System, Inc.",
-   "Ticker": "COLB",
-   "Identifier": "",
-   "Weight": "0.084668",
-   "Market Value": "1883618.87",
-   "Shares Held": "73622",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Prosperity Bancshares, Inc.(R)",
-   "Ticker": "PB",
-   "Identifier": "743606105",
-   "Weight": "0.082768",
-   "Market Value": "1841338.68",
-   "Shares Held": "29594",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Old National Bancorp",
-   "Ticker": "ONB",
-   "Identifier": "680033107",
-   "Weight": "0.08268",
-   "Market Value": "1839373.62",
-   "Shares Held": "86722",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Houlihan Lokey, Inc. Class A",
-   "Ticker": "HLI",
-   "Identifier": "441593100",
-   "Weight": "0.080996",
-   "Market Value": "1801913.3",
-   "Shares Held": "14195",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "FirstCash Holdings, Inc.",
-   "Ticker": "FCFS",
-   "Identifier": "33768G107",
-   "Weight": "0.080598",
-   "Market Value": "1793063.5",
-   "Shares Held": "10159",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Jackson Financial Incorporation Class A",
-   "Ticker": "JXN",
-   "Identifier": "46817M107",
-   "Weight": "0.080066",
-   "Market Value": "1781230.88",
-   "Shares Held": "15938",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "TPG Inc Class A",
-   "Ticker": "TPG",
-   "Identifier": "872657101",
-   "Weight": "0.078261",
-   "Market Value": "1741078.57",
-   "Shares Held": "37499",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Western Alliance Bancorp",
-   "Ticker": "WAL",
-   "Identifier": "",
-   "Weight": "0.075903",
-   "Market Value": "1688620.56",
-   "Shares Held": "26906",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Oscar Health, Inc. Class A",
-   "Ticker": "OSCR",
-   "Identifier": "687793109",
-   "Weight": "0.075089",
-   "Market Value": "1670502.24",
-   "Shares Held": "64053",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Erie Indemnity Company Class A",
-   "Ticker": "ERIE",
-   "Identifier": "29530P102",
-   "Weight": "0.074879",
-   "Market Value": "1665828.44",
-   "Shares Held": "6641",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "OneMain Holdings, Inc.",
-   "Ticker": "OMF",
-   "Identifier": "68268W103",
-   "Weight": "0.073085",
-   "Market Value": "1625920.53",
-   "Shares Held": "29993",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Commerce Bancshares, Inc.",
-   "Ticker": "CBSH",
-   "Identifier": "200525103",
-   "Weight": "0.072723",
-   "Market Value": "1617875.9",
-   "Shares Held": "36065",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Lincoln National Corp",
-   "Ticker": "LNC",
-   "Identifier": "",
-   "Weight": "0.071464",
-   "Market Value": "1589852.56",
-   "Shares Held": "40682",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Selective Insurance Group, Inc.",
-   "Ticker": "SIGI",
-   "Identifier": "816300107",
-   "Weight": "0.070956",
-   "Market Value": "1578568.66",
-   "Shares Held": "15502",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Blue Owl Capital, Inc. Class A",
-   "Ticker": "OWL",
-   "Identifier": "09581B103",
-   "Weight": "0.069146",
-   "Market Value": "1538300.64",
-   "Shares Held": "162268",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Chime Financial, Inc. Class A",
-   "Ticker": "CHYM",
-   "Identifier": "16935C109",
-   "Weight": "0.068859",
-   "Market Value": "1531917.3",
-   "Shares Held": "45156",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Valley National Bancorp",
-   "Ticker": "VLY",
-   "Identifier": "919794107",
-   "Weight": "0.067353",
-   "Market Value": "1498404",
-   "Shares Held": "122820",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "WEX Inc.",
-   "Ticker": "WEX",
-   "Identifier": "96208T104",
-   "Weight": "0.066917",
-   "Market Value": "1488700.92",
-   "Shares Held": "8436",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "First American Financial Corporation",
-   "Ticker": "FAF",
-   "Identifier": "31847R102",
-   "Weight": "0.06586",
-   "Market Value": "1465191.39",
-   "Shares Held": "24999",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "United Bankshares, Inc.",
-   "Ticker": "UBSI",
-   "Identifier": "",
-   "Weight": "0.065653",
-   "Market Value": "1460593.46",
-   "Shares Held": "35263",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Jefferies Financial Group Inc.",
-   "Ticker": "JEF",
-   "Identifier": "47233W109",
-   "Weight": "0.065364",
-   "Market Value": "1454153.76",
-   "Shares Held": "35676",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Essent Group Ltd.",
-   "Ticker": "ESNT",
-   "Identifier": "BMG3198U1027",
-   "Weight": "0.064534",
-   "Market Value": "1435698.81",
-   "Shares Held": "22221",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "MGIC Investment Corporation",
-   "Ticker": "MTG",
-   "Identifier": "552848103",
-   "Weight": "0.062915",
-   "Market Value": "1399676.04",
-   "Shares Held": "53382",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "F.N.B. Corporation",
-   "Ticker": "FNB",
-   "Identifier": "302520101",
-   "Weight": "0.062108",
-   "Market Value": "1381715.85",
-   "Shares Held": "91565",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "RLI Corp.",
-   "Ticker": "RLI",
-   "Identifier": "749607107",
-   "Weight": "0.061434",
-   "Market Value": "1366732.8",
-   "Shares Held": "22245",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Glacier Bancorp, Inc.",
-   "Ticker": "GBCI",
-   "Identifier": "37637Q105",
-   "Weight": "0.060633",
-   "Market Value": "1348907.1",
-   "Shares Held": "34115",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Remitly Global, Inc.",
-   "Ticker": "RELY",
-   "Identifier": "75960P104",
-   "Weight": "0.058047",
-   "Market Value": "1291383.72",
-   "Shares Held": "47148",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Radian Group Inc.",
-   "Ticker": "RDN",
-   "Identifier": "750236101",
-   "Weight": "0.057489",
-   "Market Value": "1278966",
-   "Shares Held": "34520",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Rithm Capital Corp.",
-   "Ticker": "RITM",
-   "Identifier": "64828T201",
-   "Weight": "0.056715",
-   "Market Value": "1261735.23",
-   "Shares Held": "146543",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Ryan Specialty Holdings, Inc. Class A",
-   "Ticker": "RYAN",
-   "Identifier": "78351F107",
-   "Weight": "0.056431",
-   "Market Value": "1255415.96",
-   "Shares Held": "27004",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Home BancShares, Inc.",
-   "Ticker": "HOMB",
-   "Identifier": "436893200",
-   "Weight": "0.056415",
-   "Market Value": "1255076.16",
-   "Shares Held": "49296",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "HA Sustainable Infrastructure Capital, Inc.",
-   "Ticker": "HASI",
-   "Identifier": "41068X100",
-   "Weight": "0.055888",
-   "Market Value": "1243336.44",
-   "Shares Held": "33459",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Atlantic Union Bankshares Corporation",
-   "Ticker": "AUB",
-   "Identifier": "04911A107",
-   "Weight": "0.054824",
-   "Market Value": "1219678.89",
-   "Shares Held": "37402",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "White Mountains Insurance Group Ltd",
-   "Ticker": "WTM",
-   "Identifier": "BMG9618E1075",
-   "Weight": "0.054513",
-   "Market Value": "1212758.8",
-   "Shares Held": "605",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "CNO Financial Group, Inc.",
-   "Ticker": "CNO",
-   "Identifier": "12621E103",
-   "Weight": "0.054144",
-   "Market Value": "1204547.74",
-   "Shares Held": "23353",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Bank OZK",
-   "Ticker": "OZK",
-   "Identifier": "06417N103",
-   "Weight": "0.053475",
-   "Market Value": "1189669.18",
-   "Shares Held": "27149",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Palomar Holdings, Inc.",
-   "Ticker": "PLMR",
-   "Identifier": "69753M105",
-   "Weight": "0.053349",
-   "Market Value": "1186863.21",
-   "Shares Held": "6849",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Victory Capital Holdings, Inc. Class A",
-   "Ticker": "VCTR",
-   "Identifier": "92645B103",
-   "Weight": "0.052129",
-   "Market Value": "1159713.57",
-   "Shares Held": "10767",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Ameris Bancorp",
-   "Ticker": "ABCB",
-   "Identifier": "03076K108",
-   "Weight": "0.051176",
-   "Market Value": "1138514.9",
-   "Shares Held": "16505",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Virtu Financial, Inc. Class A",
-   "Ticker": "VIRT",
-   "Identifier": "928254101",
-   "Weight": "0.050223",
-   "Market Value": "1117315.65",
-   "Shares Held": "21549",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Associated Banc-Corp",
-   "Ticker": "ASB",
-   "Identifier": "045487105",
-   "Weight": "0.04987",
-   "Market Value": "1109469",
-   "Shares Held": "43170",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Morningstar, Inc.",
-   "Ticker": "MORN",
-   "Identifier": "617700109",
-   "Weight": "0.048931",
-   "Market Value": "1088567.19",
-   "Shares Held": "4883",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Federated Hermes, Inc. Class B",
-   "Ticker": "FHI",
-   "Identifier": "314211103",
-   "Weight": "0.048605",
-   "Market Value": "1081316.88",
-   "Shares Held": "18396",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Enova International Inc",
-   "Ticker": "ENVA",
-   "Identifier": "29357K103",
-   "Weight": "0.048215",
-   "Market Value": "1072640.16",
-   "Shares Held": "6192",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Axos Financial, Inc.",
-   "Ticker": "AX",
-   "Identifier": "05465C100",
-   "Weight": "0.047896",
-   "Market Value": "1065536.64",
-   "Shares Held": "13248",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Hancock Whitney Corporation",
-   "Ticker": "HWC",
-   "Identifier": "410120109",
-   "Weight": "0.047831",
-   "Market Value": "1064100.69",
-   "Shares Held": "20877",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "StoneX Group Inc.",
-   "Ticker": "SNEX",
-   "Identifier": "861896108",
-   "Weight": "0.04699",
-   "Market Value": "1045387.9",
-   "Shares Held": "28034",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Starwood Property Trust, Inc.",
-   "Ticker": "STWD",
-   "Identifier": "85571B105",
-   "Weight": "0.045852",
-   "Market Value": "1020080.2",
-   "Shares Held": "92065",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "BGC Group, Inc. Class A",
-   "Ticker": "BGC",
-   "Identifier": "088929104",
-   "Weight": "0.044603",
-   "Market Value": "992277.99",
-   "Shares Held": "92997",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Piper Sandler Companies",
-   "Ticker": "PIPR",
-   "Identifier": "724078209",
-   "Weight": "0.044554",
-   "Market Value": "991190.59",
-   "Shares Held": "18197",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Eastern Bankshares, Inc.",
-   "Ticker": "EBC",
-   "Identifier": "27627N105",
-   "Weight": "0.044107",
-   "Market Value": "981250.06",
-   "Shares Held": "53242",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Fulton Financial Corporation",
-   "Ticker": "FULT",
-   "Identifier": "360271100",
-   "Weight": "0.044107",
-   "Market Value": "981245.92",
-   "Shares Held": "49136",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "United Community Banks, Inc.",
-   "Ticker": "UCB",
-   "Identifier": "90984P303",
-   "Weight": "0.043439",
-   "Market Value": "966398.88",
-   "Shares Held": "31706",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "NCR Atleos Corporation",
-   "Ticker": "NATL",
-   "Identifier": "63001N106",
-   "Weight": "0.043281",
-   "Market Value": "962871.58",
-   "Shares Held": "19154",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Freedom Holding Corp.",
-   "Ticker": "FRHC",
-   "Identifier": "356390104",
-   "Weight": "0.043093",
-   "Market Value": "958698.08",
-   "Shares Held": "4954",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Texas Capital Bancshares, Inc.",
-   "Ticker": "TCAA",
-   "Identifier": "",
-   "Weight": "0.042585",
-   "Market Value": "947380.77",
-   "Shares Held": "11277",
-   "Asset Category": ""
-  },
-  {
-   "Name": "ServisFirst Bancshares Inc",
-   "Ticker": "SFBS",
-   "Identifier": "81768T108",
-   "Weight": "0.04253",
-   "Market Value": "946162.24",
-   "Shares Held": "26518",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "WSFS Financial Corporation",
-   "Ticker": "WSFS",
-   "Identifier": "929328102",
-   "Weight": "0.040753",
-   "Market Value": "906642.3",
-   "Shares Held": "13226",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Cathay General Bancorp",
-   "Ticker": "CATY",
-   "Identifier": "149150104",
-   "Weight": "0.03992",
-   "Market Value": "888110.91",
-   "Shares Held": "16407",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Moelis & Co. Class A",
-   "Ticker": "MC",
-   "Identifier": "60786M105",
-   "Weight": "0.03913",
-   "Market Value": "870532.5",
-   "Shares Held": "19475",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "CVB Financial Corp.",
-   "Ticker": "CVBF",
-   "Identifier": "126600105",
-   "Weight": "0.038567",
-   "Market Value": "858009.6",
-   "Shares Held": "43776",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Lazard Inc",
+   "Name": "LAZARD INC",
    "Ticker": "LAZ",
    "Identifier": "52110M109",
-   "Weight": "0.038515",
-   "Market Value": "856834.2",
+   "Weight": "0.0417869864",
+   "Market Value": "965039.4",
    "Shares Held": "25164",
    "Asset Category": "EC"
   },
   {
-   "Name": "First Financial Bankshares Inc",
-   "Ticker": "FFIN",
-   "Identifier": "32020R109",
-   "Weight": "0.038453",
-   "Market Value": "855470",
-   "Shares Held": "33880",
+   "Name": "BREAD FINANCIAL HOLDINGS INC",
+   "Ticker": "BFH",
+   "Identifier": "018581108",
+   "Weight": "0.0106838796",
+   "Market Value": "246736.26",
+   "Shares Held": "2386",
    "Asset Category": "EC"
   },
   {
-   "Name": "Independent Bank Corp.",
-   "Ticker": "INDB",
-   "Identifier": "",
-   "Weight": "0.038359",
-   "Market Value": "853382.17",
-   "Shares Held": "12263",
-   "Asset Category": ""
-  },
-  {
-   "Name": "First Bancorp",
-   "Ticker": "FBP",
-   "Identifier": "",
-   "Weight": "0.038299",
-   "Market Value": "852035.76",
-   "Shares Held": "39852",
-   "Asset Category": ""
-  },
-  {
-   "Name": "International Bancshares Corporation",
-   "Ticker": "IBOC",
-   "Identifier": "459044103",
-   "Weight": "0.037871",
-   "Market Value": "842526.72",
-   "Shares Held": "14336",
+   "Name": "ALLSTATE CORP",
+   "Ticker": "ALL",
+   "Identifier": "020002101",
+   "Weight": "0.7632063158",
+   "Market Value": "17625682.75",
+   "Shares Held": "67825",
    "Asset Category": "EC"
   },
   {
-   "Name": "StepStone Group, Inc. Class A",
-   "Ticker": "STEP",
-   "Identifier": "85914M107",
-   "Weight": "0.036794",
-   "Market Value": "818549.2",
-   "Shares Held": "19810",
+   "Name": "ALLY FINANCIAL INC",
+   "Ticker": "ALLY",
+   "Identifier": "02005N100",
+   "Weight": "0.1192786833",
+   "Market Value": "2754652.56",
+   "Shares Held": "72168",
    "Asset Category": "EC"
   },
   {
-   "Name": "Hamilton Lane Incorporated Class A",
-   "Ticker": "HLNE",
-   "Identifier": "407497106",
-   "Weight": "0.036525",
-   "Market Value": "812574.9",
-   "Shares Held": "10830",
+   "Name": "AGNC INVESTMENT CORP",
+   "Ticker": "AGNC",
+   "Identifier": "00123Q104",
+   "Weight": "0.1123888206",
+   "Market Value": "2595536.3",
+   "Shares Held": "300062",
    "Asset Category": "EC"
   },
   {
-   "Name": "PJT Partners, Inc. Class A",
-   "Ticker": "PJT",
-   "Identifier": "69343T107",
-   "Weight": "0.036104",
-   "Market Value": "803204.43",
-   "Shares Held": "6199",
+   "Name": "AMERICAN EXPRESS CO",
+   "Ticker": "AXP",
+   "Identifier": "025816109",
+   "Weight": "1.9040266887",
+   "Market Value": "43972081.56",
+   "Shares Held": "137796",
    "Asset Category": "EC"
   },
   {
-   "Name": "Figure Technology Solutions, Inc. Class A",
-   "Ticker": "FIGR",
-   "Identifier": "349381103",
-   "Weight": "0.035867",
-   "Market Value": "797932.32",
-   "Shares Held": "30502",
+   "Name": "AMERICAN FINL GROUP INC OHIO",
+   "Ticker": "AFG",
+   "Identifier": "025932104",
+   "Weight": "0.1161307812",
+   "Market Value": "2681954.1",
+   "Shares Held": "17430",
    "Asset Category": "EC"
   },
   {
-   "Name": "Miami International Holdings, Inc.",
-   "Ticker": "MIAX",
-   "Identifier": "59356Q108",
-   "Weight": "0.035652",
-   "Market Value": "793154.82",
-   "Shares Held": "20014",
+   "Name": "AMERICAN INTERNATIONAL GROUP INC",
+   "Ticker": "AIG",
+   "Identifier": "026874784",
+   "Weight": "0.4914938304",
+   "Market Value": "11350684.8",
+   "Shares Held": "138592",
    "Asset Category": "EC"
   },
   {
-   "Name": "Renasant Corporation",
-   "Ticker": "RNST",
-   "Identifier": "75970E107",
-   "Weight": "0.035271",
-   "Market Value": "784665.08",
-   "Shares Held": "23663",
+   "Name": "AMERISAFE INC",
+   "Ticker": "AMSF",
+   "Identifier": "03071H100",
+   "Weight": "0.0048947",
+   "Market Value": "113039.46",
+   "Shares Held": "5406",
    "Asset Category": "EC"
   },
   {
-   "Name": "Lemonade Inc",
-   "Ticker": "LMND",
-   "Identifier": "52567D107",
-   "Weight": "0.034961",
-   "Market Value": "777773.5",
-   "Shares Held": "17950",
+   "Name": "AMERIPRISE FINL INC",
+   "Ticker": "AMP",
+   "Identifier": "03076C106",
+   "Weight": "0.4977106201",
+   "Market Value": "11494256.94",
+   "Shares Held": "23418",
    "Asset Category": "EC"
   },
   {
-   "Name": "WesBanco, Inc.",
-   "Ticker": "WSBC",
-   "Identifier": "950810101",
-   "Weight": "0.034775",
-   "Market Value": "773640.48",
-   "Shares Held": "24828",
+   "Name": "AMERIS BANCORP",
+   "Ticker": "ABCB",
+   "Identifier": "03076K108",
+   "Weight": "0.0605669983",
+   "Market Value": "1398749.82",
+   "Shares Held": "16971",
    "Asset Category": "EC"
   },
   {
-   "Name": "NMI Holdings, Inc.",
-   "Ticker": "NMIH",
-   "Identifier": "629209305",
-   "Weight": "0.033888",
-   "Market Value": "753913.07",
-   "Shares Held": "20003",
+   "Name": "ANNALY CAPITAL MANAGEMENT INC",
+   "Ticker": "NLY",
+   "Identifier": "035710839",
+   "Weight": "0.1512005885",
+   "Market Value": "3491865.24",
+   "Shares Held": "191544.994",
    "Asset Category": "EC"
   },
   {
-   "Name": "Flagstar Bank, National Association",
-   "Ticker": "FLG",
-   "Identifier": "",
-   "Weight": "0.033373",
-   "Market Value": "742445.15",
-   "Shares Held": "78317",
-   "Asset Category": ""
-  },
-  {
-   "Name": "First Financial Bancorp.",
-   "Ticker": "FFBC",
-   "Identifier": "320209109",
-   "Weight": "0.032784",
-   "Market Value": "729343.12",
-   "Shares Held": "27512",
+   "Name": "ARBOR REALTY TRUST INC",
+   "Ticker": "ABR",
+   "Identifier": "038923108",
+   "Weight": "0.0038177457",
+   "Market Value": "88168",
+   "Shares Held": "41200",
    "Asset Category": "EC"
   },
   {
-   "Name": "Community Financial System, Inc.",
-   "Ticker": "CBU",
-   "Identifier": "203607106",
-   "Weight": "0.03261",
-   "Market Value": "725484.13",
-   "Shares Held": "13619",
+   "Name": "ARES MANAGEMENT CORP",
+   "Ticker": "ARES",
+   "Identifier": "03990B101",
+   "Weight": "0.3059551372",
+   "Market Value": "7065806.55",
+   "Shares Held": "55137",
    "Asset Category": "EC"
   },
   {
-   "Name": "Nicolet Bankshares, Inc.",
-   "Ticker": "NIC",
-   "Identifier": "65406E102",
-   "Weight": "0.032333",
-   "Market Value": "719323.08",
-   "Shares Held": "5019",
+   "Name": "ARCH CAPITAL GROUP LTD",
+   "Ticker": "ACGL",
+   "Identifier": "BMG0450A1053",
+   "Weight": "0.4100944329",
+   "Market Value": "9470826.2",
+   "Shares Held": "89045",
    "Asset Category": "EC"
   },
   {
-   "Name": "Assured Guaranty Ltd.",
+   "Name": "ARMOUR RESIDENTIAL REIT INC",
+   "Ticker": "ARR",
+   "Identifier": "042315705",
+   "Weight": "0.0179276065",
+   "Market Value": "414024.75",
+   "Shares Held": "33255",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "ARTISAN PARTNERS ASSET MANAGEMENT INC",
+   "Ticker": "APAM",
+   "Identifier": "04316A108",
+   "Weight": "0.0282179549",
+   "Market Value": "651672.7",
+   "Shares Held": "17815",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "ASSOCIATED BANC CORP",
+   "Ticker": "ASB",
+   "Identifier": "045487105",
+   "Weight": "0.0570332704",
+   "Market Value": "1317141",
+   "Shares Held": "43470",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "ASSURANT INC",
+   "Ticker": "AIZ",
+   "Identifier": "04621X108",
+   "Weight": "0.1658217976",
+   "Market Value": "3829531.2",
+   "Shares Held": "13079",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "ATLANTICUS HOLDINGS CORP",
+   "Ticker": "ATLC",
+   "Identifier": "04914Y102",
+   "Weight": "0.0064588421",
+   "Market Value": "149162.16",
+   "Shares Held": "1596",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "ASSURED GUARANTY LTD",
    "Ticker": "AGO",
    "Identifier": "BMG0585R1060",
-   "Weight": "0.032294",
-   "Market Value": "718449.48",
-   "Shares Held": "10962",
+   "Weight": "0.0336862209",
+   "Market Value": "777958.24",
+   "Shares Held": "11038",
    "Asset Category": "EC"
   },
   {
-   "Name": "Genworth Financial, Inc.",
-   "Ticker": "GNW",
-   "Identifier": "37247D106",
-   "Weight": "0.03177",
-   "Market Value": "706790.88",
-   "Shares Held": "99408",
+   "Name": "TRUIST FINANCIAL CORP",
+   "Ticker": "TFC",
+   "Identifier": "89832Q109",
+   "Weight": "0.6724870557",
+   "Market Value": "15530588.85",
+   "Shares Held": "318315",
    "Asset Category": "EC"
   },
   {
-   "Name": "Seacoast Banking Corporation of Florida",
-   "Ticker": "SBCF",
-   "Identifier": "",
-   "Weight": "0.031707",
-   "Market Value": "705393.53",
-   "Shares Held": "25567",
-   "Asset Category": ""
-  },
-  {
-   "Name": "TowneBank",
-   "Ticker": "TOWN",
-   "Identifier": "",
-   "Weight": "0.031706",
-   "Market Value": "705374.67",
-   "Shares Held": "22659",
-   "Asset Category": ""
-  },
-  {
-   "Name": "SLM Corp",
-   "Ticker": "SLM",
-   "Identifier": "78442P106",
-   "Weight": "0.031689",
-   "Market Value": "704975.18",
-   "Shares Held": "46319",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "BankUnited, Inc.",
-   "Ticker": "BKU",
-   "Identifier": "06652K103",
-   "Weight": "0.031159",
-   "Market Value": "693197.19",
-   "Shares Held": "18441",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Simmons First National Corporation Class A",
-   "Ticker": "SFNC",
-   "Identifier": "",
-   "Weight": "0.030574",
-   "Market Value": "680172.48",
-   "Shares Held": "38298",
-   "Asset Category": ""
-  },
-  {
-   "Name": "First Hawaiian, Inc.",
-   "Ticker": "FHB",
-   "Identifier": "32051X108",
-   "Weight": "0.030271",
-   "Market Value": "673442.1",
-   "Shares Held": "31617",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Baldwin Insurance Group, Inc. Class A",
-   "Ticker": "BWIN",
-   "Identifier": "05589G102",
-   "Weight": "0.030097",
-   "Market Value": "669573.44",
-   "Shares Held": "20717",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Columbia Financial Inc",
-   "Ticker": "CLBK",
-   "Identifier": "197914104",
-   "Weight": "0.030018",
-   "Market Value": "667801.4",
-   "Shares Held": "68143",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Park National Corporation",
-   "Ticker": "PRK",
-   "Identifier": "700658107",
-   "Weight": "0.029739",
-   "Market Value": "661601.47",
-   "Shares Held": "4231",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "First Interstate BancSystem, Inc.",
-   "Ticker": "FIBK",
-   "Identifier": "32055Y201",
-   "Weight": "0.029708",
-   "Market Value": "660915.36",
-   "Shares Held": "21224",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Skyward Specialty Insurance Group, Inc.",
-   "Ticker": "SKWD",
-   "Identifier": "830940102",
-   "Weight": "0.029502",
-   "Market Value": "656321.76",
-   "Shares Held": "10398",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Euronet Worldwide, Inc.",
-   "Ticker": "EEFT",
-   "Identifier": "298736109",
-   "Weight": "0.029436",
-   "Market Value": "654872.54",
-   "Shares Held": "9247",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Dynex Capital, Inc.",
-   "Ticker": "DX",
-   "Identifier": "26817Q886",
-   "Weight": "0.029263",
-   "Market Value": "651016.8",
-   "Shares Held": "64585",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Sezzle Inc.",
-   "Ticker": "SEZL",
-   "Identifier": "78435P105",
-   "Weight": "0.029131",
-   "Market Value": "648083.01",
-   "Shares Held": "4533",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Dave, Inc. Class A",
-   "Ticker": "DAVE",
-   "Identifier": "23834J201",
-   "Weight": "0.028796",
-   "Market Value": "640628.64",
-   "Shares Held": "2712",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Credit Acceptance Corporation",
-   "Ticker": "CACC",
-   "Identifier": "225310101",
-   "Weight": "0.028235",
-   "Market Value": "628155.94",
-   "Shares Held": "1361",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Acadian Asset Management Inc.",
-   "Ticker": "AAMI",
-   "Identifier": "10948W103",
-   "Weight": "0.027929",
-   "Market Value": "621326.2",
-   "Shares Held": "7633",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Flywire Corp.",
-   "Ticker": "FLYW",
-   "Identifier": "302492103",
-   "Weight": "0.027779",
-   "Market Value": "618009.33",
-   "Shares Held": "28181",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "WisdomTree, Inc.",
-   "Ticker": "WT",
-   "Identifier": "97717P104",
-   "Weight": "0.027534",
-   "Market Value": "612555.9",
-   "Shares Held": "34221",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Customers Bancorp, Inc.",
-   "Ticker": "CUBI",
-   "Identifier": "23204G100",
-   "Weight": "0.027093",
-   "Market Value": "602732.19",
-   "Shares Held": "8431",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Beacon Financial Corporation",
-   "Ticker": "BBT",
-   "Identifier": "084680107",
-   "Weight": "0.027016",
-   "Market Value": "601020",
-   "Shares Held": "22260",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Bank of Hawaii Corp",
-   "Ticker": "BOH",
-   "Identifier": "062540109",
-   "Weight": "0.026814",
-   "Market Value": "596541.33",
-   "Shares Held": "10213",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "BOK Financial Corporation",
+   "Name": "BOK FINANCIAL CORP",
    "Ticker": "BOKF",
    "Identifier": "05561Q201",
-   "Weight": "0.026563",
-   "Market Value": "590955.04",
-   "Shares Held": "5252",
+   "Weight": "0.0298170823",
+   "Market Value": "688603.36",
+   "Shares Held": "5288",
    "Asset Category": "EC"
   },
   {
-   "Name": "First Bancorp",
-   "Ticker": "FBNC",
-   "Identifier": "318910106",
-   "Weight": "0.026416",
-   "Market Value": "587678.85",
-   "Shares Held": "10793",
+   "Name": "AXOS FINANCIAL INC",
+   "Ticker": "AX",
+   "Identifier": "05465C100",
+   "Weight": "0.052887405",
+   "Market Value": "1221395.32",
+   "Shares Held": "13514",
    "Asset Category": "EC"
   },
   {
-   "Name": "NBT Bancorp Inc.",
-   "Ticker": "NBTB",
-   "Identifier": "628778102",
-   "Weight": "0.026239",
-   "Market Value": "583748.65",
-   "Shares Held": "13115",
+   "Name": "BANCFIRST CORP",
+   "Ticker": "BANF",
+   "Identifier": "05945F103",
+   "Weight": "0.0259698968",
+   "Market Value": "599755.47",
+   "Shares Held": "5437",
    "Asset Category": "EC"
   },
   {
-   "Name": "Provident Financial Services, Inc.",
-   "Ticker": "PFS",
-   "Identifier": "74386T105",
-   "Weight": "0.025529",
-   "Market Value": "567949.59",
-   "Shares Held": "29627",
+   "Name": "BANCORP INC DEL",
+   "Ticker": "TBBK",
+   "Identifier": "05969A105",
+   "Weight": "0.0207633764",
+   "Market Value": "479514.75",
+   "Shares Held": "10257",
    "Asset Category": "EC"
   },
   {
-   "Name": "Banner Corporation",
-   "Ticker": "BANR",
-   "Identifier": "06652V208",
-   "Weight": "0.025451",
-   "Market Value": "566219.36",
-   "Shares Held": "9296",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Banc of California, Inc.",
+   "Name": "BANC OF CALIFORNIA INC",
    "Ticker": "BANC",
    "Identifier": "05990K106",
-   "Weight": "0.025192",
-   "Market Value": "560436.63",
+   "Weight": "0.0304469346",
+   "Market Value": "703149.33",
    "Shares Held": "38571",
    "Asset Category": "EC"
   },
   {
-   "Name": "Artisan Partners Asset Management, Inc. Class A",
-   "Ticker": "APAM",
-   "Identifier": "04316A108",
-   "Weight": "0.024882",
-   "Market Value": "553551.39",
-   "Shares Held": "17691",
+   "Name": "BANK OF AMERICA CORPORATION",
+   "Ticker": "BAC",
+   "Identifier": "060505104",
+   "Weight": "3.6629351362",
+   "Market Value": "84592765.17",
+   "Shares Held": "1691517",
    "Asset Category": "EC"
   },
   {
-   "Name": "Shift4 Payments, Inc. Class A",
-   "Ticker": "FOUR",
-   "Identifier": "82452J109",
-   "Weight": "0.024861",
-   "Market Value": "553091",
-   "Shares Held": "13060",
+   "Name": "BANK FIRST CORP",
+   "Ticker": "BFC",
+   "Identifier": "06211J100",
+   "Weight": "0.0164231892",
+   "Market Value": "379281.35",
+   "Shares Held": "2545",
    "Asset Category": "EC"
   },
   {
-   "Name": "Trustmark Corporation",
-   "Ticker": "TRMK",
-   "Identifier": "898402102",
-   "Weight": "0.024713",
-   "Market Value": "549784.03",
-   "Shares Held": "14587",
+   "Name": "BANK OF HAWAII CORP",
+   "Ticker": "BOH",
+   "Identifier": "062540109",
+   "Weight": "0.032096139",
+   "Market Value": "741236.48",
+   "Shares Held": "10624",
    "Asset Category": "EC"
   },
   {
-   "Name": "Paymentus Holdings, Inc Class A",
-   "Ticker": "PAY",
-   "Identifier": "70439P108",
-   "Weight": "0.024668",
-   "Market Value": "548797.14",
-   "Shares Held": "15219",
+   "Name": "BANK OZK",
+   "Ticker": "OZK",
+   "Identifier": "06417N103",
+   "Weight": "0.0609310923",
+   "Market Value": "1407158.3",
+   "Shares Held": "27782",
    "Asset Category": "EC"
   },
   {
-   "Name": "First Merchants Corporation",
-   "Ticker": "FRME",
-   "Identifier": "320817109",
-   "Weight": "0.024354",
-   "Market Value": "541793.13",
-   "Shares Held": "16413",
+   "Name": "BANK NEW YORK MELLON CORP",
+   "Ticker": "BNY",
+   "Identifier": "064058100",
+   "Weight": "1.1261873302",
+   "Market Value": "26008459.56",
+   "Shares Held": "176796",
    "Asset Category": "EC"
   },
   {
-   "Name": "Mercury General Corporation",
-   "Ticker": "MCY",
-   "Identifier": "589400100",
-   "Weight": "0.024275",
-   "Market Value": "540050.97",
-   "Shares Held": "7401",
+   "Name": "BANKUNITED INC",
+   "Ticker": "BKU",
+   "Identifier": "06652K103",
+   "Weight": "0.0363226235",
+   "Market Value": "838844",
+   "Shares Held": "19508",
    "Asset Category": "EC"
   },
   {
-   "Name": "Encore Capital Group, Inc.",
+   "Name": "BANNER CORP",
+   "Ticker": "BANR",
+   "Identifier": "06652V208",
+   "Weight": "0.0261295261",
+   "Market Value": "603441.99",
+   "Shares Held": "8719",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "HOPE BANCORP INC",
+   "Ticker": "HOPE",
+   "Identifier": "43940T109",
+   "Weight": "0.0181885731",
+   "Market Value": "420051.58",
+   "Shares Held": "31798",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "BERKLEY WR CORP",
+   "Ticker": "WRB",
+   "Identifier": "084423102",
+   "Weight": "0.1795116401",
+   "Market Value": "4145687.94",
+   "Shares Held": "56129",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "BERKSHIRE HATHAWAY INC DEL",
+   "Ticker": "-",
+   "Identifier": "084670702",
+   "Weight": "8.632457548",
+   "Market Value": "199360192.59",
+   "Shares Held": "367491",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "BEACON FINANCIAL CORP",
+   "Ticker": "BBT",
+   "Identifier": "084680107",
+   "Weight": "0.0295138831",
+   "Market Value": "681601.2",
+   "Shares Held": "22260",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "BLACKSTONE INC",
+   "Ticker": "BX",
+   "Identifier": "09260D107",
+   "Weight": "0.9933248459",
+   "Market Value": "22940099.21",
+   "Shares Held": "193571",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "BLACKSTONE MTG TR INC",
+   "Ticker": "-",
+   "Identifier": "09257W100",
+   "Weight": "0.02028933",
+   "Market Value": "468567",
+   "Shares Held": "42597",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "FREEDOM HOLDING CORP/NV",
+   "Ticker": "FRHC",
+   "Identifier": "356390104",
+   "Weight": "0.0404052836",
+   "Market Value": "933130",
+   "Shares Held": "4990",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "BRIDGE BANCORP INC",
+   "Ticker": "-",
+   "Identifier": "25432X102",
+   "Weight": "0.0185055463",
+   "Market Value": "427371.84",
+   "Shares Held": "10234",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "AXIS CAPITAL HOLDINGS LTD",
+   "Ticker": "AXS",
+   "Identifier": "BMG0692U1099",
+   "Weight": "0.0891389624",
+   "Market Value": "2058598.1",
+   "Shares Held": "19630",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "BROWN and BROWN INC",
+   "Ticker": "BRO",
+   "Identifier": "115236101",
+   "Weight": "0.2278456958",
+   "Market Value": "5261927.04",
+   "Shares Held": "75429",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "CBOE GLOBAL MARKETS INC",
+   "Ticker": "CBOE",
+   "Identifier": "12503M108",
+   "Weight": "0.4004841756",
+   "Market Value": "9248884.45",
+   "Shares Held": "27565",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "CME GROUP INC",
+   "Ticker": "CME",
+   "Identifier": "12572Q105",
+   "Weight": "1.2394421081",
+   "Market Value": "28623994.5",
+   "Shares Held": "94425",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "CNB FINANCIAL CORP PA",
+   "Ticker": "CCNE",
+   "Identifier": "126128107",
+   "Weight": "0.0111918708",
+   "Market Value": "258467.94",
+   "Shares Held": "7289",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "CNO FINANCIAL GROUP INC",
+   "Ticker": "CNO",
+   "Identifier": "12621E103",
+   "Weight": "0.0605585698",
+   "Market Value": "1398555.17",
+   "Shares Held": "24251",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "CVB FINANCIAL CORP",
+   "Ticker": "CVBF",
+   "Identifier": "126600105",
+   "Weight": "0.0428012074",
+   "Market Value": "988462.08",
+   "Shares Held": "43776",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "CAMDEN NATIONAL CORP",
+   "Ticker": "CAC",
+   "Identifier": "133034108",
+   "Weight": "0.0106291595",
+   "Market Value": "245472.54",
+   "Shares Held": "4281",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "CAPITAL CITY BANK GROUP INC",
+   "Ticker": "CCBG",
+   "Identifier": "139674105",
+   "Weight": "0.0078335069",
+   "Market Value": "180909.02",
+   "Shares Held": "3557",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "CAPITAL ONE FINANCIAL CORP",
+   "Ticker": "COF",
+   "Identifier": "14040H105",
+   "Weight": "1.3525945818",
+   "Market Value": "31237166.8",
+   "Shares Held": "152488",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "CAPITOL FEDERAL FINANCIAL INC",
+   "Ticker": "CFFN",
+   "Identifier": "14057J101",
+   "Weight": "0.0105842886",
+   "Market Value": "244436.28",
+   "Shares Held": "28996",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "CARLYLE GROUP INC/THE",
+   "Ticker": "CG",
+   "Identifier": "14316J108",
+   "Weight": "0.1188823441",
+   "Market Value": "2745499.4",
+   "Shares Held": "68330",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "CATHAY GENERAL BANCORP",
+   "Ticker": "CATY",
+   "Identifier": "149150104",
+   "Weight": "0.0468312794",
+   "Market Value": "1081533.6",
+   "Shares Held": "16794",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "CENTRAL PACIFIC FINANCIAL CORP",
+   "Ticker": "CPF",
+   "Identifier": "154760409",
+   "Weight": "0.0098821894",
+   "Market Value": "228221.82",
+   "Shares Held": "6009",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "CHIMERA INVESTMENT CORP",
+   "Ticker": "CIM",
+   "Identifier": "16934Q802",
+   "Weight": "0.0080896606",
+   "Market Value": "186824.7",
+   "Shares Held": "22509",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "CINCINNATI FINANCIAL CORP",
+   "Ticker": "CINF",
+   "Identifier": "172062101",
+   "Weight": "0.3162041797",
+   "Market Value": "7302500.57",
+   "Shares Held": "40303",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "CITIGROUP INC",
+   "Ticker": "C",
+   "Identifier": "172967424",
+   "Weight": "2.3600901053",
+   "Market Value": "54504527.28",
+   "Shares Held": "444427",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "CITIZENS FINANCIAL GRP INC",
+   "Ticker": "CFG",
+   "Identifier": "174610105",
+   "Weight": "0.3051069887",
+   "Market Value": "7046219.19",
+   "Shares Held": "110424.999",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "CITY HOLDING CO",
+   "Ticker": "CHCO",
+   "Identifier": "177835105",
+   "Weight": "0.0234354009",
+   "Market Value": "541223.17",
+   "Shares Held": "3793",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "INVESCO LTD",
+   "Ticker": "IVZ",
+   "Identifier": "BMG491BT1088",
+   "Weight": "0.1113176357",
+   "Market Value": "2570798.08",
+   "Shares Held": "92608",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "COHEN and STEERS INC",
+   "Ticker": "CNS",
+   "Identifier": "19247A100",
+   "Weight": "0.0236199191",
+   "Market Value": "545484.48",
+   "Shares Held": "7526",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "COLUMBIA BANKING SYSTEMS INC",
+   "Ticker": "-",
+   "Identifier": "197236102",
+   "Weight": "0.1008659385",
+   "Market Value": "2329423.9",
+   "Shares Held": "75877",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "COMMERCE BANCSHARES INC/MO",
+   "Ticker": "CBSH",
+   "Identifier": "200525103",
+   "Weight": "0.0839194877",
+   "Market Value": "1938058.21",
+   "Shares Held": "35199.023",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "COMMUNITY FINANCIAL SYSTEM INC",
+   "Ticker": "CBU",
+   "Identifier": "203607106",
+   "Weight": "0.0368452604",
+   "Market Value": "850913.91",
+   "Shares Held": "13643",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "COMMUNITY TRUST BANCORP INC",
+   "Ticker": "CTBI",
+   "Identifier": "204149108",
+   "Weight": "0.0136919027",
+   "Market Value": "316204.32",
+   "Shares Held": "4584",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "CONNECTONE BANCORP INC",
+   "Ticker": "CNOB",
+   "Identifier": "20786W107",
+   "Weight": "0.016779214",
+   "Market Value": "387503.48",
+   "Shares Held": "12068",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "CREDIT ACCEPTANCE CORP",
+   "Ticker": "CACC",
+   "Identifier": "225310101",
+   "Weight": "0.0275581246",
+   "Market Value": "636434.41",
+   "Shares Held": "1369",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "CULLEN/FROST BANKERS INC",
+   "Ticker": "CFR",
+   "Identifier": "229899109",
+   "Weight": "0.1067306044",
+   "Market Value": "2464864",
+   "Shares Held": "15640",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "CUSTOMERS BANCORP INC",
+   "Ticker": "CUBI",
+   "Identifier": "23204G100",
+   "Weight": "0.0309975316",
+   "Market Value": "715864.96",
+   "Shares Held": "8506",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "DONEGAL GROUP INC",
+   "Ticker": "DGICA",
+   "Identifier": "257701201",
+   "Weight": "0.0044509559",
+   "Market Value": "102791.52",
+   "Shares Held": "5491",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "DYNEX CAPITAL INC",
+   "Ticker": "DX",
+   "Identifier": "26817Q886",
+   "Weight": "0.0259357403",
+   "Market Value": "598966.65",
+   "Shares Held": "56241",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "EAGLE BANCORP INC MD",
+   "Ticker": "EGBN",
+   "Identifier": "268948106",
+   "Weight": "0.0120082772",
+   "Market Value": "277322.24",
+   "Shares Held": "8333",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "EAST WEST BANCORP INC",
+   "Ticker": "EWBC",
+   "Identifier": "27579R104",
+   "Weight": "0.2025340405",
+   "Market Value": "4677373.17",
+   "Shares Held": "35757",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "ELLINGTON FINANCIAL INC",
+   "Ticker": "EFC",
+   "Identifier": "28852N109",
+   "Weight": "0.0164236165",
+   "Market Value": "379291.22",
+   "Shares Held": "33242",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "EMPLOYERS HOLDINGS INC",
+   "Ticker": "EIG",
+   "Identifier": "292218104",
+   "Weight": "0.0091074357",
+   "Market Value": "210329.46",
+   "Shares Held": "4698",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "ENCORE CAPITAL GROUP INC",
    "Ticker": "ECPG",
    "Identifier": "292554102",
-   "Weight": "0.023849",
-   "Market Value": "530560.21",
-   "Shares Held": "5459",
+   "Weight": "0.0238063524",
+   "Market Value": "549790.02",
+   "Shares Held": "5499",
    "Asset Category": "EC"
   },
   {
-   "Name": "SiriusPoint Ltd",
-   "Ticker": "SPNT",
-   "Identifier": "BMG8192H1060",
-   "Weight": "0.023744",
-   "Market Value": "528223.5",
-   "Shares Held": "20450",
+   "Name": "ENOVA INTERNATIONAL INC",
+   "Ticker": "ENVA",
+   "Identifier": "29357K103",
+   "Weight": "0.0470084508",
+   "Market Value": "1085625.24",
+   "Shares Held": "6236",
    "Asset Category": "EC"
   },
   {
-   "Name": "BancFirst Corporation",
-   "Ticker": "BANF",
-   "Identifier": "05945F103",
-   "Weight": "0.023687",
-   "Market Value": "526975.57",
-   "Shares Held": "5401",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "HCI Group, Inc.",
-   "Ticker": "HCI",
-   "Identifier": "40416E103",
-   "Weight": "0.023531",
-   "Market Value": "523495.23",
-   "Shares Held": "2913",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Porch Group, Inc.",
-   "Ticker": "PRCH",
-   "Identifier": "733245104",
-   "Weight": "0.022836",
-   "Market Value": "508037.46",
-   "Shares Held": "22103",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "First Busey Corporation",
-   "Ticker": "BUSE",
-   "Identifier": "319383204",
-   "Weight": "0.02254",
-   "Market Value": "501441.52",
-   "Shares Held": "20417",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Enterprise Financial Services Corp",
+   "Name": "ENTERPRISE FINANCIAL SERVICES CORP",
    "Ticker": "EFSC",
    "Identifier": "293712105",
-   "Weight": "0.022439",
-   "Market Value": "499207.98",
-   "Shares Held": "9602",
+   "Weight": "0.0258810102",
+   "Market Value": "597702.7",
+   "Shares Held": "9670",
    "Asset Category": "EC"
   },
   {
-   "Name": "Horace Mann Educators Corporation",
+   "Name": "EQUITY BANCSHARES INC",
+   "Ticker": "EQBK",
+   "Identifier": "29460X109",
+   "Weight": "0.0091587532",
+   "Market Value": "211514.6",
+   "Shares Held": "4345",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "ERIE INDEMNITY CO",
+   "Ticker": "ERIE",
+   "Identifier": "29530P102",
+   "Weight": "0.0757087667",
+   "Market Value": "1748437.71",
+   "Shares Held": "6689",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "EURONET WORLDWIDE INC",
+   "Ticker": "EEFT",
+   "Identifier": "298736109",
+   "Weight": "0.0265022513",
+   "Market Value": "612049.8",
+   "Shares Held": "9692",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "EVERCORE INC",
+   "Ticker": "EVR",
+   "Identifier": "29977A105",
+   "Weight": "0.1220906569",
+   "Market Value": "2819593",
+   "Shares Held": "9706",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "EVERTEC INC",
+   "Ticker": "EVTC",
+   "Identifier": "30040P103",
+   "Weight": "0.0229042806",
+   "Market Value": "528957.34",
+   "Shares Held": "16771",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "EVEREST GROUP LTD",
+   "Ticker": "EG",
+   "Identifier": "BMG3223R1088",
+   "Weight": "0.1840571326",
+   "Market Value": "4250662.71",
+   "Shares Held": "10343",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "EZCORP INC",
+   "Ticker": "EZPW",
+   "Identifier": "302301106",
+   "Weight": "0.0182164016",
+   "Market Value": "420694.26",
+   "Shares Held": "14966",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "FNB CORP PA",
+   "Ticker": "FNB",
+   "Identifier": "302520101",
+   "Weight": "0.0732433005",
+   "Market Value": "1691499.6",
+   "Shares Held": "93660",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "FACTSET RESEARCH SYSTEMS INC",
+   "Ticker": "FDS",
+   "Identifier": "303075105",
+   "Weight": "0.1326742098",
+   "Market Value": "3064012.29",
+   "Shares Held": "9297",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "FARMERS NATIONAL BANC CORP",
+   "Ticker": "FMNB",
+   "Identifier": "309627107",
+   "Weight": "0.0102687573",
+   "Market Value": "237149.32",
+   "Shares Held": "15163",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "FEDERAL AGRICULTURAL MORTGAGE CORP",
+   "Ticker": "AGM",
+   "Identifier": "313148306",
+   "Weight": "0.0219192434",
+   "Market Value": "506208.64",
+   "Shares Held": "2504",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "FEDERATED HERMES INC",
+   "Ticker": "FHI",
+   "Identifier": "314211103",
+   "Weight": "0.0480136375",
+   "Market Value": "1108839.28",
+   "Shares Held": "18961",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "FIDELITY NATIONAL INFORMATION SERVICES INC",
+   "Ticker": "FIS",
+   "Identifier": "31620M106",
+   "Weight": "0.2255268427",
+   "Market Value": "5208374.85",
+   "Shares Held": "135107",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "FIDELITY NATIONAL FINANCIAL INC",
+   "Ticker": "FNF",
+   "Identifier": "31620R303",
+   "Weight": "0.1153418816",
+   "Market Value": "2663735.05",
+   "Shares Held": "65755",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "Fidelity Revere Street Trust",
+   "Ticker": "-",
+   "Identifier": "31635A303",
+   "Weight": "1.1236578026",
+   "Market Value": "25950042",
+   "Shares Held": "25947447.256",
+   "Asset Category": "STIV"
+  },
+  {
+   "Name": "FIFTH THIRD BANCORP",
+   "Ticker": "FITB",
+   "Identifier": "316773100",
+   "Weight": "0.5508516051",
+   "Market Value": "12721508.5",
+   "Shares Held": "236152.0048",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "FIRST AMERICAN FINANCIAL CORP",
+   "Ticker": "FAF",
+   "Identifier": "31847R102",
+   "Weight": "0.0695700453",
+   "Market Value": "1606668.5",
+   "Shares Held": "25175",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "FIRST BANCORP P R",
+   "Ticker": "-",
+   "Identifier": "318672706",
+   "Weight": "0.0460837239",
+   "Market Value": "1064269.36",
+   "Shares Held": "40652",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "FIRST BANCORP NC",
+   "Ticker": "FBNC",
+   "Identifier": "318910106",
+   "Weight": "0.0284150645",
+   "Market Value": "656224.8",
+   "Shares Held": "10318",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "FIRST BUSEY CORP",
+   "Ticker": "BUSE",
+   "Identifier": "319383204",
+   "Weight": "0.0267625381",
+   "Market Value": "618060.93",
+   "Shares Held": "21453",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "FIRST CITIZENS BANCSHARES INC/NC",
+   "Ticker": "FCNCA",
+   "Identifier": "31946M103",
+   "Weight": "0.1974264135",
+   "Market Value": "4559416.32",
+   "Shares Held": "1938",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "FIRST COMMONWEALTH FINANCIAL CORP",
+   "Ticker": "FCF",
+   "Identifier": "319829107",
+   "Weight": "0.0242533025",
+   "Market Value": "560112",
+   "Shares Held": "26672",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "FIRST COMMUNITY BANKSHARES INC",
+   "Ticker": "FCBC",
+   "Identifier": "31983A103",
+   "Weight": "0.0090326076",
+   "Market Value": "208601.36",
+   "Shares Held": "4444",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "FIRST FINANCIAL BANCORP OHIO",
+   "Ticker": "FFBC",
+   "Identifier": "320209109",
+   "Weight": "0.0385382913",
+   "Market Value": "890013.2",
+   "Shares Held": "27512",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "FIRST FINANCIAL BANKSHARES INC",
+   "Ticker": "FFIN",
+   "Identifier": "32020R109",
+   "Weight": "0.0451890893",
+   "Market Value": "1043608.44",
+   "Shares Held": "34116",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "FIRST FINANCIAL CORPORATION",
+   "Ticker": "THFF",
+   "Identifier": "320218100",
+   "Weight": "0.009602619",
+   "Market Value": "221765.35",
+   "Shares Held": "2897",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "FIRST HORIZON CORP",
+   "Ticker": "FHN",
+   "Identifier": "320517105",
+   "Weight": "0.1246876835",
+   "Market Value": "2879569.4",
+   "Shares Held": "123745.999",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "FIRST INTERSTATE BANCSYSTEM INC",
+   "Ticker": "FIBK",
+   "Identifier": "32055Y201",
+   "Weight": "0.034600966",
+   "Market Value": "799083.6",
+   "Shares Held": "21224",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "FIRST MERCHANTS CORP",
+   "Ticker": "FRME",
+   "Identifier": "320817109",
+   "Weight": "0.0290510369",
+   "Market Value": "670912.11",
+   "Shares Held": "16529",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "FIRST MID BANCSHARES INC",
+   "Ticker": "FMBH",
+   "Identifier": "320866106",
+   "Weight": "0.0131836413",
+   "Market Value": "304466.4",
+   "Shares Held": "6041",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "FIRST SOURCE CORP",
+   "Ticker": "-",
+   "Identifier": "336901103",
+   "Weight": "0.0165751291",
+   "Market Value": "382790.29",
+   "Shares Held": "4379",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "FISERV INC",
+   "Ticker": "FISV",
+   "Identifier": "337738108",
+   "Weight": "0.3009656963",
+   "Market Value": "6950579.12",
+   "Shares Held": "138956",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "CORPAY INC",
+   "Ticker": "CPAY",
+   "Identifier": "219948106",
+   "Weight": "0.2817868165",
+   "Market Value": "6507657.14",
+   "Shares Held": "16231",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "FRANKLIN TEMPLETON INC",
+   "Ticker": "BEN",
+   "Identifier": "354613101",
+   "Weight": "0.1026240353",
+   "Market Value": "2370025.84",
+   "Shares Held": "74906",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "FULTON FINANCIAL CORP",
+   "Ticker": "FULT",
+   "Identifier": "360271100",
+   "Weight": "0.0499354417",
+   "Market Value": "1153221.92",
+   "Shares Held": "49136",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "GALLAGHER (ARTHUR J.) and CO",
+   "Ticker": "AJG",
+   "Identifier": "363576109",
+   "Weight": "0.8027506043",
+   "Market Value": "18538928.71",
+   "Shares Held": "67153",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "WILLIS TOWERS WATSON PLC",
+   "Ticker": "WTW",
+   "Identifier": "IE00BDB6Q211",
+   "Weight": "0.3456283397",
+   "Market Value": "7982029.68",
+   "Shares Held": "24604",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "GENWORTH FINANCIAL INC",
+   "Ticker": "GNW",
+   "Identifier": "37247D106",
+   "Weight": "0.0390096223",
+   "Market Value": "900898.24",
+   "Shares Held": "102608",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "GERMAN AMERICAN BANCORP INC",
+   "Ticker": "GABC",
+   "Identifier": "373865104",
+   "Weight": "0.0201317194",
+   "Market Value": "464927.1",
+   "Shares Held": "9498",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "GLACIER BANCORP INC",
+   "Ticker": "GBCI",
+   "Identifier": "37637Q105",
+   "Weight": "0.0722294103",
+   "Market Value": "1668084.56",
+   "Shares Held": "34351",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "GLOBAL PAYMENTS INC",
+   "Ticker": "GPN",
+   "Identifier": "37940X102",
+   "Weight": "0.2540396834",
+   "Market Value": "5866857.72",
+   "Shares Held": "60583",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "GOLDMAN SACHS GROUP INC (THE)",
+   "Ticker": "GS",
+   "Identifier": "38141G104",
+   "Weight": "2.9775393378",
+   "Market Value": "68764058.5",
+   "Shares Held": "76870",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "GREAT SOUTHERN BANCORP INC",
+   "Ticker": "GSBC",
+   "Identifier": "390905107",
+   "Weight": "0.0074919016",
+   "Market Value": "173019.9",
+   "Shares Held": "2130",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "HCI GROUP INC",
+   "Ticker": "HCI",
+   "Identifier": "40416E103",
+   "Weight": "0.0265006106",
+   "Market Value": "612011.91",
+   "Shares Held": "3093",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "HANCOCK WHITNEY CORP",
+   "Ticker": "HWC",
+   "Identifier": "410120109",
+   "Weight": "0.0668052535",
+   "Market Value": "1542817.69",
+   "Shares Held": "21431",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "HANMI FINANCIAL CORP",
+   "Ticker": "HAFC",
+   "Identifier": "410495204",
+   "Weight": "0.0117857483",
+   "Market Value": "272183.1",
+   "Shares Held": "8362",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "HA SUSTAINABLE INFRASTRUCTURE CAPITAL INC",
+   "Ticker": "HASI",
+   "Identifier": "41068X100",
+   "Weight": "0.0542983056",
+   "Market Value": "1253979.02",
+   "Shares Held": "33691",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "HANOVER INS GROUP INC",
+   "Ticker": "THG",
+   "Identifier": "410867105",
+   "Weight": "0.0966818753",
+   "Market Value": "2232796.07",
+   "Shares Held": "9223",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "HARTFORD INSURANCE GROUP INC/THE",
+   "Ticker": "HIG",
+   "Identifier": "416515104",
+   "Weight": "0.4100633412",
+   "Market Value": "9470108.16",
+   "Shares Held": "71424",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "HENRY (JACK) and ASSOCIATES",
+   "Ticker": "JKHY",
+   "Identifier": "426281101",
+   "Weight": "0.1297538097",
+   "Market Value": "2996567.82",
+   "Shares Held": "18573",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "HERITAGE FINANCIAL CORP WASH",
+   "Ticker": "-",
+   "Identifier": "42722X106",
+   "Weight": "0.0133879259",
+   "Market Value": "309184.2",
+   "Shares Held": "10860",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "HERITAGE INSURANCE HOLDINGS INC",
+   "Ticker": "HRTG",
+   "Identifier": "42727J102",
+   "Weight": "0.0101560678",
+   "Market Value": "234546.84",
+   "Shares Held": "6581",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "HILLTOP HOLDINGS INC",
+   "Ticker": "HTH",
+   "Identifier": "432748101",
+   "Weight": "0.0167113686",
+   "Market Value": "385936.64",
+   "Shares Held": "10397",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "HOME BANCSHARES INC",
+   "Ticker": "HOMB",
+   "Identifier": "436893200",
+   "Weight": "0.0651055206",
+   "Market Value": "1503563.62",
+   "Shares Held": "50506",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "HORACE MANN EDUCATORS CORP",
    "Ticker": "HMN",
    "Identifier": "440327104",
-   "Weight": "0.02223",
-   "Market Value": "494543.4",
+   "Weight": "0.0216786157",
+   "Market Value": "500651.52",
    "Shares Held": "10716",
    "Asset Category": "EC"
   },
   {
-   "Name": "Galaxy Digital Inc. Class A",
-   "Ticker": "GLXY",
-   "Identifier": "36317J209",
-   "Weight": "0.022222",
-   "Market Value": "494380.19",
-   "Shares Held": "50293",
+   "Name": "HORIZON BANCORP INC INDIANA",
+   "Ticker": "-",
+   "Identifier": "440407104",
+   "Weight": "0.0125189956",
+   "Market Value": "289116.9",
+   "Shares Held": "13967",
    "Asset Category": "EC"
   },
   {
-   "Name": "PennyMac Financial Services, Inc.",
-   "Ticker": "PFSI",
-   "Identifier": "70932M107",
-   "Weight": "0.022063",
-   "Market Value": "490825.65",
-   "Shares Held": "7765",
+   "Name": "HOULIHAN LOKEY",
+   "Ticker": "HLI",
+   "Identifier": "441593100",
+   "Weight": "0.0854199382",
+   "Market Value": "1972710",
+   "Shares Held": "14295",
    "Asset Category": "EC"
   },
   {
-   "Name": "Stock Yards Bancorp, Inc.",
-   "Ticker": "SYBT",
-   "Identifier": "",
-   "Weight": "0.021896",
-   "Market Value": "487116.92",
-   "Shares Held": "7478",
-   "Asset Category": ""
-  },
-  {
-   "Name": "FB Financial Corporation",
-   "Ticker": "FBK",
-   "Identifier": "30257X104",
-   "Weight": "0.021748",
-   "Market Value": "483833.6",
-   "Shares Held": "10880",
+   "Name": "HUNTINGTON BANCSHARES INC/OH",
+   "Ticker": "HBAN",
+   "Identifier": "446150104",
+   "Weight": "0.3616609529",
+   "Market Value": "8352290.97",
+   "Shares Held": "529296.006",
    "Asset Category": "EC"
   },
   {
-   "Name": "Payoneer Global Inc.",
-   "Ticker": "PAYO",
-   "Identifier": "70451X104",
-   "Weight": "0.021746",
-   "Market Value": "483776.58",
-   "Shares Held": "67098",
+   "Name": "INDEPENDENT BANK CORP MASS",
+   "Ticker": "-",
+   "Identifier": "453836108",
+   "Weight": "0.045944659",
+   "Market Value": "1061057.76",
+   "Shares Held": "12824",
    "Asset Category": "EC"
   },
   {
-   "Name": "PROG Holdings, Inc.",
-   "Ticker": "PRG",
-   "Identifier": "74319R101",
-   "Weight": "0.021539",
-   "Market Value": "479183.04",
-   "Shares Held": "10564",
+   "Name": "INDEPENDENT BANK CORP MICH",
+   "Ticker": "-",
+   "Identifier": "453838609",
+   "Weight": "0.0080378997",
+   "Market Value": "185629.32",
+   "Shares Held": "5076",
    "Asset Category": "EC"
   },
   {
-   "Name": "Slide Insurance Holdings, Inc.",
-   "Ticker": "SLDE",
-   "Identifier": "831349105",
-   "Weight": "0.021191",
-   "Market Value": "471438.48",
-   "Shares Held": "17844",
+   "Name": "INTERACTIVE BROKERS GROUP INC",
+   "Ticker": "IBKR",
+   "Identifier": "45841N107",
+   "Weight": "0.368369345",
+   "Market Value": "8507216.3",
+   "Shares Held": "110627",
    "Asset Category": "EC"
   },
   {
-   "Name": "OFG Bancorp",
-   "Ticker": "OFG",
-   "Identifier": "67103X102",
-   "Weight": "0.021139",
-   "Market Value": "470287.16",
-   "Shares Held": "10942",
+   "Name": "INTERCONTINENTAL EXCHANGE INC",
+   "Ticker": "ICE",
+   "Identifier": "45866F104",
+   "Weight": "1.0773627322",
+   "Market Value": "24880891.75",
+   "Shares Held": "147355",
    "Asset Category": "EC"
   },
   {
-   "Name": "Kemper Corp",
+   "Name": "INTERNATIONAL BANCSHARES CORP",
+   "Ticker": "IBOC",
+   "Identifier": "459044103",
+   "Weight": "0.0417935491",
+   "Market Value": "965190.96",
+   "Shares Held": "14436",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "STONEX GROUP INC",
+   "Ticker": "SNEX",
+   "Identifier": "861896108",
+   "Weight": "0.0645784341",
+   "Market Value": "1491390.95",
+   "Shares Held": "28230.001",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "JPMORGAN CHASE and CO",
+   "Ticker": "JPM",
+   "Identifier": "46625H100",
+   "Weight": "10.1086502927",
+   "Market Value": "233451767.12",
+   "Shares Held": "692653",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "KKR and CO INC",
+   "Ticker": "KKR",
+   "Identifier": "48251W104",
+   "Weight": "0.669379261",
+   "Market Value": "15458816.64",
+   "Shares Held": "163776",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "KEMPER CORP DEL",
    "Ticker": "KMPR",
    "Identifier": "488401100",
-   "Weight": "0.021118",
-   "Market Value": "469818.7",
+   "Weight": "0.0226024098",
+   "Market Value": "521985.86",
    "Shares Held": "15713",
    "Asset Category": "EC"
   },
   {
-   "Name": "Cohen & Steers, Inc.",
-   "Ticker": "CNS",
-   "Identifier": "19247A100",
-   "Weight": "0.020984",
-   "Market Value": "466826.04",
-   "Shares Held": "7474",
+   "Name": "KEYCORP",
+   "Ticker": "KEY",
+   "Identifier": "493267108",
+   "Weight": "0.2193166974",
+   "Market Value": "5064956.16",
+   "Shares Held": "239818",
    "Asset Category": "EC"
   },
   {
-   "Name": "Northwest Bancshares, Inc.",
+   "Name": "LPL FINANCIAL HOLDINGS INC",
+   "Ticker": "LPLA",
+   "Identifier": "50212V100",
+   "Weight": "0.2568792725",
+   "Market Value": "5932435.92",
+   "Shares Held": "20908",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "LADDER CAPITAL CORP",
+   "Ticker": "LADR",
+   "Identifier": "505743104",
+   "Weight": "0.0124722004",
+   "Market Value": "288036.2",
+   "Shares Held": "31445",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "LAKELAND FINANCIAL CORP",
+   "Ticker": "LKFN",
+   "Identifier": "511656100",
+   "Weight": "0.0171494234",
+   "Market Value": "396053.19",
+   "Shares Held": "6591",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "HAPPEN INC",
+   "Ticker": "HAPN",
+   "Identifier": "52603A208",
+   "Weight": "0.0204253474",
+   "Market Value": "471708.22",
+   "Shares Held": "30374",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "LENDINGTREE INC",
+   "Ticker": "TREE",
+   "Identifier": "52603B107",
+   "Weight": "0.0043977124",
+   "Market Value": "101561.9",
+   "Shares Held": "3635",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "JEFFERIES FINANCIAL GROUP INC",
+   "Ticker": "JEF",
+   "Identifier": "47233W109",
+   "Weight": "0.0758493215",
+   "Market Value": "1751683.72",
+   "Shares Held": "37981",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "LINCOLN NATIONAL CORP IND",
+   "Ticker": "-",
+   "Identifier": "534187109",
+   "Weight": "0.072241719",
+   "Market Value": "1668368.82",
+   "Shares Held": "40682",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "LIVE OAK BANCSHARES INC",
+   "Ticker": "LOB",
+   "Identifier": "53803X105",
+   "Weight": "0.0142615911",
+   "Market Value": "329360.85",
+   "Shares Held": "9555",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "LOEWS CORP",
+   "Ticker": "L",
+   "Identifier": "540424108",
+   "Weight": "0.2140430244",
+   "Market Value": "4943164.6",
+   "Shares Held": "44405",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "M and T BANK CORP",
+   "Ticker": "MTB",
+   "Identifier": "55261F104",
+   "Weight": "0.3609908361",
+   "Market Value": "8336815.12",
+   "Shares Held": "37771",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "MFA FINANCIAL INC",
+   "Ticker": "MFA",
+   "Identifier": "55272X607",
+   "Weight": "0.0077508803",
+   "Market Value": "179000.82",
+   "Shares Held": "26877",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "MGIC INVESTMENT CORP",
+   "Ticker": "MTG",
+   "Identifier": "552848103",
+   "Weight": "0.0689119977",
+   "Market Value": "1591471.38",
+   "Shares Held": "56018",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "MSCI INC",
+   "Ticker": "MSCI",
+   "Identifier": "55354G100",
+   "Weight": "0.4992329103",
+   "Market Value": "11529413.1",
+   "Shares Held": "18495",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "MARKEL GROUP INC",
+   "Ticker": "MKL",
+   "Identifier": "570535104",
+   "Weight": "0.2636211218",
+   "Market Value": "6088133.92",
+   "Shares Held": "3256",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "MARKETAXESS HOLDINGS INC",
+   "Ticker": "MKTX",
+   "Identifier": "57060D108",
+   "Weight": "0.0655065718",
+   "Market Value": "1512825.6",
+   "Shares Held": "9152",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "MARSH and MCLENNAN COS INC",
+   "Ticker": "MRSH",
+   "Identifier": "571748102",
+   "Weight": "1.0906017609",
+   "Market Value": "25186637.28",
+   "Shares Held": "125544",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "MASTERCARD INC",
+   "Ticker": "MA",
+   "Identifier": "57636Q104",
+   "Weight": "5.8398233917",
+   "Market Value": "134866381.86",
+   "Shares Held": "211386",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "S and P GLOBAL INC",
+   "Ticker": "SPGI",
+   "Identifier": "78409V104",
+   "Weight": "1.5957351672",
+   "Market Value": "36852317.95",
+   "Shares Held": "78989",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "MERCANTILE BANK CORP",
+   "Ticker": "MBWM",
+   "Identifier": "587376104",
+   "Weight": "0.0111750792",
+   "Market Value": "258080.15",
+   "Shares Held": "4315",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "MERCURY GENERAL CORP",
+   "Ticker": "MCY",
+   "Identifier": "589400100",
+   "Weight": "0.0330530773",
+   "Market Value": "763336.26",
+   "Shares Held": "7453",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "PATHWARD FINANCIAL INC",
+   "Ticker": "CASH",
+   "Identifier": "59100U108",
+   "Weight": "0.0189658824",
+   "Market Value": "438002.96",
+   "Shares Held": "5816",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "METLIFE INC",
+   "Ticker": "MET",
+   "Identifier": "59156R108",
+   "Weight": "0.6171772541",
+   "Market Value": "14253250.08",
+   "Shares Held": "142504",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "MOELIS and CO",
+   "Ticker": "MC",
+   "Identifier": "60786M105",
+   "Weight": "0.0497529967",
+   "Market Value": "1149008.49",
+   "Shares Held": "19611",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "MOODYS CORP",
+   "Ticker": "MCO",
+   "Identifier": "615369105",
+   "Weight": "0.8273873554",
+   "Market Value": "19107896.17",
+   "Shares Held": "38687",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "MORGAN STANLEY",
+   "Ticker": "MS",
+   "Identifier": "617446448",
+   "Weight": "2.4516160048",
+   "Market Value": "56618249.92",
+   "Shares Held": "307206.999",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "MORNINGSTAR INC",
+   "Ticker": "MORN",
+   "Identifier": "617700109",
+   "Weight": "0.0511159815",
+   "Market Value": "1180485.61",
+   "Shares Held": "5219",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "NBT BANCORP INC",
+   "Ticker": "NBTB",
+   "Identifier": "628778102",
+   "Weight": "0.0285918651",
+   "Market Value": "660307.88",
+   "Shares Held": "12652",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "NMI HOLDINGS INC",
+   "Ticker": "NMIH",
+   "Identifier": "629209305",
+   "Weight": "0.0372171234",
+   "Market Value": "859501.81",
+   "Shares Held": "20143",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "SIRIUSPOINT LTD",
+   "Ticker": "SPNT",
+   "Identifier": "BMG8192H1060",
+   "Weight": "0.0229167798",
+   "Market Value": "529246",
+   "Shares Held": "20450",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "ESSENT GROUP LTD",
+   "Ticker": "ESNT",
+   "Identifier": "BMG3198U1027",
+   "Weight": "0.0664011241",
+   "Market Value": "1533484.62",
+   "Shares Held": "22881",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "NASDAQ INC",
+   "Ticker": "NDAQ",
+   "Identifier": "631103108",
+   "Weight": "0.5422757154",
+   "Market Value": "12523454.7",
+   "Shares Held": "117890",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "NATIONAL BANK HOLDINGS CORP",
+   "Ticker": "NBHC",
+   "Identifier": "633707104",
+   "Weight": "0.0176564425",
+   "Market Value": "407762.42",
+   "Shares Held": "10894",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "NELNET INC",
+   "Ticker": "NNI",
+   "Identifier": "64031N108",
+   "Weight": "0.0193455265",
+   "Market Value": "446770.56",
+   "Shares Held": "3648",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "RITHM CAPITAL CORP",
+   "Ticker": "RITM",
+   "Identifier": "64828T201",
+   "Weight": "0.0594871502",
+   "Market Value": "1373811.53",
+   "Shares Held": "147563",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "FLAGSTAR FINANCIAL INC",
+   "Ticker": "-",
+   "Identifier": "649445400",
+   "Weight": "0.0375919226",
+   "Market Value": "868157.52",
+   "Shares Held": "82602.999",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "ADAMAS TRUST INC",
+   "Ticker": "ADAM",
+   "Identifier": "649604840",
+   "Weight": "0.0068245305",
+   "Market Value": "157607.46",
+   "Shares Held": "24099",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "NICOLET BANKSHARES INC",
+   "Ticker": "NIC",
+   "Identifier": "65406E102",
+   "Weight": "0.0389114611",
+   "Market Value": "898631.28",
+   "Shares Held": "5238",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "NORTHERN TRUST CORP",
+   "Ticker": "NTRS",
+   "Identifier": "665859104",
+   "Weight": "0.3355547997",
+   "Market Value": "7749388.76",
+   "Shares Held": "45811",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "NORTHWEST BANCSHARES INC MD",
    "Ticker": "NWBI",
    "Identifier": "667340103",
-   "Weight": "0.020925",
-   "Market Value": "465518.5",
+   "Weight": "0.024188793",
+   "Market Value": "558622.2",
    "Shares Held": "36655",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "OFG BANCORP",
+   "Ticker": "OFG",
+   "Identifier": "67103X102",
+   "Weight": "0.0248141601",
+   "Market Value": "573064.59",
+   "Shares Held": "11459",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "OCEANFIRST FINANCIAL CORP",
+   "Ticker": "OCFC",
+   "Identifier": "675234108",
+   "Weight": "0.0173781621",
+   "Market Value": "401335.74",
+   "Shares Held": "22371",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "OLD NATIONAL BANCORP (IND)",
+   "Ticker": "ONB",
+   "Identifier": "680033107",
+   "Weight": "0.0960066958",
+   "Market Value": "2217203.3",
+   "Shares Held": "88370",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "OLD REPUBLIC INTL CORP",
+   "Ticker": "ORI",
+   "Identifier": "680223104",
+   "Weight": "0.0982954614",
+   "Market Value": "2270060.64",
+   "Shares Held": "58932",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "OLD SECOND BANCORP INC DEL",
+   "Ticker": "OSBC",
+   "Identifier": "680277100",
+   "Weight": "0.013982814",
+   "Market Value": "322922.7",
+   "Shares Held": "13289",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "ONEMAIN HLDGS INC",
+   "Ticker": "OMF",
+   "Identifier": "68268W103",
+   "Weight": "0.0739520026",
+   "Market Value": "1707866.55",
+   "Shares Held": "30201",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "OPPENHEIMER HOLDINGS INC",
+   "Ticker": "OPY",
+   "Identifier": "683797104",
+   "Weight": "0.0063751607",
+   "Market Value": "147229.6",
+   "Shares Held": "1708",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "ORCHID IS CAP INC",
+   "Ticker": "-",
+   "Identifier": "68571X301",
+   "Weight": "0.0115415707",
+   "Market Value": "266544",
+   "Shares Held": "55530",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "ORRSTOWN FINL SVCS INC",
+   "Ticker": "ORRF",
+   "Identifier": "687380105",
+   "Weight": "0.0091931635",
+   "Market Value": "212309.28",
+   "Shares Held": "4834",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "PJT PARTNERS INC",
+   "Ticker": "PJT",
+   "Identifier": "69343T107",
+   "Weight": "0.0404706474",
+   "Market Value": "934639.53",
+   "Shares Held": "6243",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "PNC FINANCIAL SERVICES GRP INC",
+   "Ticker": "PNC",
+   "Identifier": "693475105",
+   "Weight": "1.0257729862",
+   "Market Value": "23689464.9",
+   "Shares Held": "103965",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "PRA GROUP INC",
+   "Ticker": "PRAA",
+   "Identifier": "69354N106",
+   "Weight": "0.0082021825",
+   "Market Value": "189423.31",
+   "Shares Held": "9719",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "PARK NATIONAL CORP",
+   "Ticker": "PRK",
+   "Identifier": "700658107",
+   "Weight": "0.0323801377",
+   "Market Value": "747795.22",
+   "Shares Held": "4259",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "PAYPAL HOLDINGS INC",
+   "Ticker": "PYPL",
+   "Identifier": "70450Y103",
+   "Weight": "0.5390265894",
+   "Market Value": "12448418.55",
+   "Shares Held": "218355",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "PEAPACK GLADSTONE FINL CORP",
+   "Ticker": "PGC",
+   "Identifier": "704699107",
+   "Weight": "0.0081221726",
+   "Market Value": "187575.54",
+   "Shares Held": "4138",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "PENNYMAC MORTGAGE INVESTMENT TRUST",
+   "Ticker": "PMT",
+   "Identifier": "70931T103",
+   "Weight": "0.007292339",
+   "Market Value": "168411.15",
+   "Shares Held": "22545",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "PEOPLES BANCORP INC",
+   "Ticker": "PEBO",
+   "Identifier": "709789101",
+   "Weight": "0.0151462474",
+   "Market Value": "349791.33",
+   "Shares Held": "9069",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "PIPER SANDLER COS",
+   "Ticker": "PIPR",
+   "Identifier": "724078209",
+   "Weight": "0.0506324258",
+   "Market Value": "1169318.25",
+   "Shares Held": "18325",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "POPULAR INC",
+   "Ticker": "BPOP",
+   "Identifier": "733174700",
+   "Weight": "0.1138180045",
+   "Market Value": "2628542.24",
+   "Shares Held": "16784",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "PREFERRED BANK LOS ANGELES CA",
+   "Ticker": "-",
+   "Identifier": "740367404",
+   "Weight": "0.0085593206",
+   "Market Value": "197671.15",
+   "Shares Held": "1871",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "PRICE (T ROWE) GROUP INC",
+   "Ticker": "TROW",
+   "Identifier": "74144T108",
+   "Weight": "0.2519729176",
+   "Market Value": "5819127.3",
+   "Shares Held": "56007",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "PRIMERICA INC",
+   "Ticker": "PRI",
+   "Identifier": "74164M108",
+   "Weight": "0.0999882506",
+   "Market Value": "2309154.35",
+   "Shares Held": "8215",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "PRINCIPAL FINANCIAL GROUP INC",
+   "Ticker": "PFG",
+   "Identifier": "74251V102",
+   "Weight": "0.272657616",
+   "Market Value": "6296825.04",
+   "Shares Held": "56408",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "PROGRESSIVE CORP OHIO",
+   "Ticker": "PGR",
+   "Identifier": "743315103",
+   "Weight": "1.5248947762",
+   "Market Value": "35216311.76",
+   "Shares Held": "152267",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "PROSPERITY BANCSHARES INC",
+   "Ticker": "PB",
+   "Identifier": "743606105",
+   "Weight": "0.0928866413",
+   "Market Value": "2145147.96",
+   "Shares Held": "29802",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "PROVIDENT FINL SVCS INC",
+   "Ticker": "PFS",
+   "Identifier": "74386T105",
+   "Weight": "0.0294291079",
+   "Market Value": "679643.38",
+   "Shares Held": "29627",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "PRUDENTIAL FINL INC",
+   "Ticker": "PRU",
+   "Identifier": "744320102",
+   "Weight": "0.455957136",
+   "Market Value": "10529991.25",
+   "Shares Held": "90425",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "QCR HOLDINGS INC",
+   "Ticker": "QCRH",
+   "Identifier": "74727A104",
+   "Weight": "0.0193108885",
+   "Market Value": "445970.62",
+   "Shares Held": "4399",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "RLI CORP",
+   "Ticker": "RLI",
+   "Identifier": "749607107",
+   "Weight": "0.0632718876",
+   "Market Value": "1461217.23",
+   "Shares Held": "22401",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "RADIAN GROUP INC",
+   "Ticker": "RDN",
+   "Identifier": "750236101",
+   "Weight": "0.0534925373",
+   "Market Value": "1235370.4",
+   "Shares Held": "34760",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "RAYMOND JAMES FINANCIAL INC.",
+   "Ticker": "RJF",
+   "Identifier": "754730109",
+   "Weight": "0.3121286734",
+   "Market Value": "7208379.78",
+   "Shares Held": "45849",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "REDWOOD TRUST INC",
+   "Ticker": "RWT",
+   "Identifier": "758075402",
+   "Weight": "0.0048062192",
+   "Market Value": "110996.06",
+   "Shares Held": "35462",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "REGIONS FINL CORP NEW",
+   "Ticker": "RF",
+   "Identifier": "7591EP100",
+   "Weight": "0.2759571009",
+   "Market Value": "6373024.19",
+   "Shares Held": "223067",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "REINSURANCE GROUP OF AMERICA INC",
+   "Ticker": "RGA",
+   "Identifier": "759351604",
+   "Weight": "0.1958113601",
+   "Market Value": "4522117.86",
+   "Shares Held": "17082",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "RENASANT CORP",
+   "Ticker": "RNST",
+   "Identifier": "75970E107",
+   "Weight": "0.0431212921",
+   "Market Value": "995854.2",
+   "Shares Held": "24940",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "RENAISSANCERE HOLDINGS LTD",
+   "Ticker": "RNR",
+   "Identifier": "BMG7496G1033",
+   "Weight": "0.1637662875",
+   "Market Value": "3782060.72",
+   "Shares Held": "11146",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "REPUBLIC BANCORP INC KY",
+   "Ticker": "RBCAA",
+   "Identifier": "760281204",
+   "Weight": "0.0090087852",
+   "Market Value": "208051.2",
+   "Shares Held": "2304",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "S and T BANCORP INC",
+   "Ticker": "STBA",
+   "Identifier": "783859101",
+   "Weight": "0.0212866234",
+   "Market Value": "491598.75",
+   "Shares Held": "9725",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "SEI INVESTMENTS CO",
+   "Ticker": "SEIC",
+   "Identifier": "784117103",
+   "Weight": "0.1161458075",
+   "Market Value": "2682301.12",
+   "Shares Held": "25936",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "SLM CORP",
+   "Ticker": "SLM",
+   "Identifier": "78442P106",
+   "Weight": "0.0357005728",
+   "Market Value": "824478.2",
+   "Shares Held": "46319",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "SAFETY INS GROUP INC",
+   "Ticker": "SAFT",
+   "Identifier": "78648T100",
+   "Weight": "0.0180722983",
+   "Market Value": "417366.3",
+   "Shares Held": "4017",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "WEALTHFRONT CORP",
+   "Ticker": "WLTH",
+   "Identifier": "947002101",
+   "Weight": "0.0058789248",
+   "Market Value": "135769.4",
+   "Shares Held": "13220",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "SCHWAB CHARLES CORP",
+   "Ticker": "SCHW",
+   "Identifier": "808513105",
+   "Weight": "1.6413627599",
+   "Market Value": "37906053.3",
+   "Shares Held": "430506",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "SEACOAST BANKING CORP FLA",
+   "Ticker": "-",
+   "Identifier": "811707801",
+   "Weight": "0.0365665807",
+   "Market Value": "844478.01",
+   "Shares Held": "25567",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "SELECTIVE INSURANCE GROUP INC",
+   "Ticker": "SIGI",
+   "Identifier": "816300107",
+   "Weight": "0.0677346426",
+   "Market Value": "1564281.24",
+   "Shares Held": "15828",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "SERVISFIRST BANCSHARES INC",
+   "Ticker": "SFBS",
+   "Identifier": "81768T108",
+   "Weight": "0.0465724688",
+   "Market Value": "1075556.56",
+   "Shares Held": "26702",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "SIMMONS 1ST NATL CORP",
+   "Ticker": "-",
+   "Identifier": "828730200",
+   "Weight": "0.0384236073",
+   "Market Value": "887364.66",
+   "Shares Held": "38298",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "SOUTHSTATE BANK CORP",
+   "Ticker": "SSB",
+   "Identifier": "84472E102",
+   "Weight": "0.1161620557",
+   "Market Value": "2682676.36",
+   "Shares Held": "25508",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "SOUTHERN MISSOURI BANCORP INC",
+   "Ticker": "SMBC",
+   "Identifier": "843380106",
+   "Weight": "0.0074972882",
+   "Market Value": "173144.3",
+   "Shares Held": "2449",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "SOUTHSIDE BANCSHARES INC",
+   "Ticker": "SBSI",
+   "Identifier": "84470P109",
+   "Weight": "0.010754931",
+   "Market Value": "248377.14",
+   "Shares Held": "7379",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "BLOCK INC",
+   "Ticker": "XYZ",
+   "Identifier": "852234103",
+   "Weight": "0.4417898887",
+   "Market Value": "10202809.2",
+   "Shares Held": "133860",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "STARWOOD PROPERTY TRUST INC",
+   "Ticker": "STWD",
+   "Identifier": "85571B105",
+   "Weight": "0.0489732579",
+   "Market Value": "1131001",
+   "Shares Held": "92705",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "STATE STREET CORP",
+   "Ticker": "STT",
+   "Identifier": "857477103",
+   "Weight": "0.5301228706",
+   "Market Value": "12242793.78",
+   "Shares Held": "72114",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "STEWART INFORMATION SERVICES",
+   "Ticker": "STC",
+   "Identifier": "860372101",
+   "Weight": "0.0154343567",
+   "Market Value": "356445",
+   "Shares Held": "8010",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "STIFEL FINANCIAL CORP",
+   "Ticker": "SF",
+   "Identifier": "860630102",
+   "Weight": "0.1129016161",
+   "Market Value": "2607378.93",
+   "Shares Held": "39097",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "STOCK YDS BANCORP INC",
+   "Ticker": "-",
+   "Identifier": "861025104",
+   "Weight": "0.0240306792",
+   "Market Value": "554970.68",
+   "Shares Held": "7076",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "SYNCHRONY FINANCIAL",
+   "Ticker": "SYF",
+   "Identifier": "87165B103",
+   "Weight": "0.2868775609",
+   "Market Value": "6625224.1",
+   "Shares Held": "87926",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "TFS FINANCIAL CORP",
+   "Ticker": "TFSL",
+   "Identifier": "87240R107",
+   "Weight": "0.0102460478",
+   "Market Value": "236624.86",
+   "Shares Held": "14402",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "TEXAS CAPITAL BANCSHARES INC",
+   "Ticker": "TXCP",
+   "Identifier": "88224Q107",
+   "Weight": "0.0511973112",
+   "Market Value": "1182363.86",
+   "Shares Held": "11618",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "TIPTREE INC",
+   "Ticker": "TIPT",
+   "Identifier": "88822Q103",
+   "Weight": "0.004477986",
+   "Market Value": "103415.76",
+   "Shares Held": "6069",
    "Asset Category": "EC"
   }
  ]

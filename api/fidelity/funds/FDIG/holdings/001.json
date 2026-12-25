@@ -2,7 +2,7 @@
  "ticker": "FDIG",
  "page": 1,
  "pageSize": 250,
- "totalRows": 52,
+ "totalRows": 61,
  "headers": [
   "Name",
   "Ticker",
@@ -14,472 +14,553 @@
  ],
  "rows": [
   {
-   "Name": "Fidelity Revere Street Trust Central Cash Collateral Fund",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "6.91874",
-   "Market Value": "10937345.17",
-   "Shares Held": "10936252",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Coinbase Global, Inc. Class A",
-   "Ticker": "COIN",
-   "Identifier": "19260Q107",
-   "Weight": "6.636058",
-   "Market Value": "10490472.85",
-   "Shares Held": "106795",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Circle Internet Group, Inc. Class A",
-   "Ticker": "CRCL",
-   "Identifier": "172573107",
-   "Weight": "5.592352",
-   "Market Value": "8840552.4",
-   "Shares Held": "188820",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "IREN Limited",
-   "Ticker": "IREN",
-   "Identifier": "AU0000185993",
-   "Weight": "5.093292",
-   "Market Value": "8051623.8",
-   "Shares Held": "636492",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "TeraWulf Inc.",
-   "Ticker": "WULF",
-   "Identifier": "88080T104",
-   "Weight": "4.036045",
-   "Market Value": "6380297.36",
-   "Shares Held": "608807",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Riot Platforms, Inc.",
-   "Ticker": "RIOT",
-   "Identifier": "767292105",
-   "Weight": "4.018702",
-   "Market Value": "6352880.43",
-   "Shares Held": "356703",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Hut 8 Corp.",
-   "Ticker": "HUT",
-   "Identifier": "44812J104",
-   "Weight": "3.878145",
-   "Market Value": "6130684.5",
-   "Shares Held": "104530",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Cipher Digital Inc.",
-   "Ticker": "CIFR",
-   "Identifier": "17253J106",
-   "Weight": "3.645658",
-   "Market Value": "5763162.9",
-   "Shares Held": "835241",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "MARA Holdings, Inc.",
-   "Ticker": "MARA",
-   "Identifier": "565788106",
-   "Weight": "3.049395",
-   "Market Value": "4820571.54",
-   "Shares Held": "1010602",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Block, Inc. Class A",
-   "Ticker": "XYZ",
-   "Identifier": "852234103",
-   "Weight": "3.006414",
-   "Market Value": "4752626.52",
-   "Shares Held": "64329",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Core Scientific Inc",
-   "Ticker": "CORZ",
-   "Identifier": "21874A106",
-   "Weight": "2.822366",
-   "Market Value": "4461678.96",
-   "Shares Held": "392408",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Cleanspark, Inc.",
-   "Ticker": "CLSK",
-   "Identifier": "18452B209",
-   "Weight": "2.331229",
-   "Market Value": "3685274.88",
-   "Shares Held": "741504",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Robinhood Markets, Inc. Class A",
-   "Ticker": "HOOD",
-   "Identifier": "770700102",
-   "Weight": "2.191622",
-   "Market Value": "3464580.56",
-   "Shares Held": "45731",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Bullish",
-   "Ticker": "BLSH",
-   "Identifier": "KYG169101204",
-   "Weight": "2.171727",
-   "Market Value": "3433128.6",
-   "Shares Held": "133067",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "BitMine Immersion Technologies Inc",
-   "Ticker": "BMNR",
-   "Identifier": "09175A206",
-   "Weight": "2.130455",
-   "Market Value": "3367885",
-   "Shares Held": "254180",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Shopify, Inc. Class A",
-   "Ticker": "SHOP",
-   "Identifier": "",
-   "Weight": "2.005328",
-   "Market Value": "3170081.21",
-   "Shares Held": "17815",
-   "Asset Category": ""
-  },
-  {
-   "Name": "SBI Holdings Incorporated",
-   "Ticker": "8473",
-   "Identifier": "",
-   "Weight": "1.995839",
-   "Market Value": "3155080.44",
-   "Shares Held": "191200",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Galaxy Digital Inc. Class A",
-   "Ticker": "GLXY",
-   "Identifier": "36317J209",
-   "Weight": "1.959217",
-   "Market Value": "3097187.25",
-   "Shares Held": "315075",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Keel Infrastructure Corp.",
-   "Ticker": "KEEL",
-   "Identifier": "486917107",
-   "Weight": "1.814332",
-   "Market Value": "2868149.3",
-   "Shares Held": "1978034",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Klarna Group Plc",
-   "Ticker": "KLAR",
-   "Identifier": "GB00BMHVL512",
-   "Weight": "1.634406",
-   "Market Value": "2583716.76",
-   "Shares Held": "169758",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Visa Inc. Class A",
-   "Ticker": "V",
-   "Identifier": "92826C839",
-   "Weight": "1.624659",
-   "Market Value": "2568308.52",
-   "Shares Held": "5827",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Mastercard Incorporated Class A",
-   "Ticker": "MA",
-   "Identifier": "57636Q104",
-   "Weight": "1.605443",
-   "Market Value": "2537931.53",
-   "Shares Held": "3769",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Corpay, Inc.",
-   "Ticker": "CPAY",
-   "Identifier": "219948106",
-   "Weight": "1.596423",
-   "Market Value": "2523671.96",
-   "Shares Held": "5417",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Adyen NV",
-   "Ticker": "ADYEN",
-   "Identifier": "",
-   "Weight": "1.575038",
-   "Market Value": "2489866.32",
-   "Shares Held": "2763",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Shift4 Payments, Inc. Class A",
-   "Ticker": "FOUR",
-   "Identifier": "82452J109",
-   "Weight": "1.569691",
-   "Market Value": "2481413.55",
-   "Shares Held": "58593",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "PayPal Holdings, Inc.",
-   "Ticker": "PYPL",
-   "Identifier": "70450Y103",
-   "Weight": "1.544348",
-   "Market Value": "2441349.82",
-   "Shares Held": "43271",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Toast, Inc. Class A",
-   "Ticker": "TOST",
-   "Identifier": "888787108",
-   "Weight": "1.517941",
-   "Market Value": "2399605.65",
-   "Shares Held": "70473",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Chime Financial, Inc. Class A",
-   "Ticker": "CHYM",
-   "Identifier": "16935C109",
-   "Weight": "1.517369",
-   "Market Value": "2398701.05",
-   "Shares Held": "70706",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Applied Digital Corporation",
+   "Name": "APPLIED DIGITAL CORP",
    "Ticker": "APLD",
    "Identifier": "038169207",
-   "Weight": "1.516477",
-   "Market Value": "2397291.6",
-   "Shares Held": "207020",
+   "Weight": "3.1540977241",
+   "Market Value": "7984367.47",
+   "Shares Held": "327631",
    "Asset Category": "EC"
   },
   {
-   "Name": "HIVE Digital Technologies Ltd",
-   "Ticker": "HIVE",
-   "Identifier": "433921103",
-   "Weight": "1.494213",
-   "Market Value": "2362094.62",
-   "Shares Held": "1497953",
+   "Name": "MONEX GROUP INC",
+   "Ticker": "-",
+   "Identifier": "JP3869970008",
+   "Weight": "0.7142599852",
+   "Market Value": "1808096.86",
+   "Shares Held": "405300",
    "Asset Category": "EC"
   },
   {
-   "Name": "Global Payments Inc.",
-   "Ticker": "GPN",
-   "Identifier": "37940X102",
-   "Weight": "1.486464",
-   "Market Value": "2349845.82",
-   "Shares Held": "26267",
+   "Name": "METAPLANET INC",
+   "Ticker": "-",
+   "Identifier": "JP3481200008",
+   "Weight": "1.2678093182",
+   "Market Value": "3209366.47",
+   "Shares Held": "1763300",
    "Asset Category": "EC"
   },
   {
-   "Name": "Bitdeer Technologies Group Class A",
-   "Ticker": "BTDR",
-   "Identifier": "KYG114481008",
-   "Weight": "1.466118",
-   "Market Value": "2317682.31",
-   "Shares Held": "750059",
+   "Name": "ZETRIX AI BERHAD",
+   "Ticker": "-",
+   "Identifier": "MYQ0138OO006",
+   "Weight": "0.4428781569",
+   "Market Value": "1121113.63",
+   "Shares Held": "28589799",
    "Asset Category": "EC"
   },
   {
-   "Name": "WEX Inc.",
-   "Ticker": "WEX",
-   "Identifier": "96208T104",
-   "Weight": "1.457123",
-   "Market Value": "2303462.91",
-   "Shares Held": "13053",
-   "Asset Category": "EC"
+   "Name": "Fidelity Revere Street Trust",
+   "Ticker": "-",
+   "Identifier": "31635A105",
+   "Weight": "0.000062285",
+   "Market Value": "157.67",
+   "Shares Held": "157.634",
+   "Asset Category": "STIV"
   },
   {
-   "Name": "Fiserv, Inc.",
+   "Name": "Fidelity Revere Street Trust",
+   "Ticker": "-",
+   "Identifier": "31635A303",
+   "Weight": "8.9747969918",
+   "Market Value": "22719041.52",
+   "Shares Held": "22716769.841",
+   "Asset Category": "STIV"
+  },
+  {
+   "Name": "FISERV INC",
    "Ticker": "FISV",
    "Identifier": "337738108",
-   "Weight": "1.457028",
-   "Market Value": "2303312.04",
-   "Shares Held": "45538",
+   "Weight": "1.2947750635",
+   "Market Value": "3277628.28",
+   "Shares Held": "72546",
    "Asset Category": "EC"
   },
   {
-   "Name": "StoneCo Ltd. Class A",
-   "Ticker": "STNE",
-   "Identifier": "KYG851581069",
-   "Weight": "1.439163",
-   "Market Value": "2275070.72",
-   "Shares Held": "302536",
+   "Name": "CORPAY INC",
+   "Ticker": "CPAY",
+   "Identifier": "219948106",
+   "Weight": "1.3901889705",
+   "Market Value": "3519161.6",
+   "Shares Held": "9056",
    "Asset Category": "EC"
   },
   {
-   "Name": "Flywire Corp.",
-   "Ticker": "FLYW",
-   "Identifier": "302492103",
-   "Weight": "1.379867",
-   "Market Value": "2181333.24",
-   "Shares Held": "99468",
+   "Name": "GLOBAL PAYMENTS INC",
+   "Ticker": "GPN",
+   "Identifier": "37940X102",
+   "Weight": "1.3108551217",
+   "Market Value": "3318333.77",
+   "Shares Held": "40631",
    "Asset Category": "EC"
   },
   {
-   "Name": "Nexi S.p.A.",
-   "Ticker": "NEXI",
-   "Identifier": "",
-   "Weight": "1.375087",
-   "Market Value": "2173777.31",
-   "Shares Held": "456299",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Zip Co Ltd.",
-   "Ticker": "ZIP",
-   "Identifier": "",
-   "Weight": "1.363828",
-   "Market Value": "2155979.2",
-   "Shares Held": "301545",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Metaplanet Inc.",
-   "Ticker": "3350",
-   "Identifier": "",
-   "Weight": "1.349727",
-   "Market Value": "2133687.82",
-   "Shares Held": "2132700",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Payoneer Global Inc.",
-   "Ticker": "PAYO",
-   "Identifier": "70451X104",
-   "Weight": "1.303673",
-   "Market Value": "2060884.77",
-   "Shares Held": "285837",
+   "Name": "GMO INTERNET GROUP INC",
+   "Ticker": "-",
+   "Identifier": "JP3152750000",
+   "Weight": "0.7385437687",
+   "Market Value": "1869569.48",
+   "Shares Held": "74600",
    "Asset Category": "EC"
   },
   {
-   "Name": "IG Group Holdings plc",
-   "Ticker": "IGG",
-   "Identifier": "",
-   "Weight": "1.269022",
-   "Market Value": "2006106.64",
-   "Shares Held": "160383",
-   "Asset Category": ""
-  },
-  {
-   "Name": "eToro Group Ltd. Class A",
-   "Ticker": "ETOR",
-   "Identifier": "VGG320891077",
-   "Weight": "1.241242",
-   "Market Value": "1962191.5",
-   "Shares Held": "110050",
+   "Name": "IG GROUP HOLDINGS PLC",
+   "Ticker": "-",
+   "Identifier": "GB00B06QFB75",
+   "Weight": "0.9833534045",
+   "Market Value": "2489287.15",
+   "Shares Held": "141421",
    "Asset Category": "EC"
   },
   {
-   "Name": "PagSeguro Digital Ltd. Class A",
+   "Name": "MARA HOLDINGS INC",
+   "Ticker": "MARA",
+   "Identifier": "565788106",
+   "Weight": "3.4126418831",
+   "Market Value": "8638853.08",
+   "Shares Held": "762476",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "MASTERCARD INC",
+   "Ticker": "MA",
+   "Identifier": "57636Q104",
+   "Weight": "1.3966329925",
+   "Market Value": "3535474.17",
+   "Shares Held": "6411",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "SOLUNA HOLDINGS INC",
+   "Ticker": "SLNH",
+   "Identifier": "583543301",
+   "Weight": "0.9143312108",
+   "Market Value": "2314562.52",
+   "Shares Held": "2030318",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "PAYPAL HOLDINGS INC",
+   "Ticker": "PYPL",
+   "Identifier": "70450Y103",
+   "Weight": "1.4313308595",
+   "Market Value": "3623309.28",
+   "Shares Held": "68976",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "CERES INC/JAPAN",
+   "Ticker": "-",
+   "Identifier": "JP3423570005",
+   "Weight": "0.4468728961",
+   "Market Value": "1131226.02",
+   "Shares Held": "82600",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "BITMINE IMMERSION TECHNOLOGIES INC",
+   "Ticker": "BMNR",
+   "Identifier": "09175A206",
+   "Weight": "4.7405922493",
+   "Market Value": "12000462.21",
+   "Shares Held": "454047",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "ADYEN NV",
+   "Ticker": "-",
+   "Identifier": "NL0012969182",
+   "Weight": "1.2319095757",
+   "Market Value": "3118488.9",
+   "Shares Held": "3132",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "SHOPIFY INC",
+   "Ticker": "-",
+   "Identifier": "82509L107",
+   "Weight": "1.5597193879",
+   "Market Value": "3948315.44",
+   "Shares Held": "26577",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "BLOCK INC",
+   "Ticker": "XYZ",
+   "Identifier": "852234103",
+   "Weight": "2.7077192605",
+   "Market Value": "6854393.07",
+   "Shares Held": "93219",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "SBI HLDGS INC JAPAN",
+   "Ticker": "-",
+   "Identifier": "JP3436120004",
+   "Weight": "1.5437351374",
+   "Market Value": "3907852.48",
+   "Shares Held": "194200",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "RIOT PLATFORMS INC",
+   "Ticker": "RIOT",
+   "Identifier": "767292105",
+   "Weight": "2.9681732793",
+   "Market Value": "7513713.35",
+   "Shares Held": "372889",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "VISA INC",
+   "Ticker": "V",
+   "Identifier": "92826C839",
+   "Weight": "1.4145080029",
+   "Market Value": "3580723.45",
+   "Shares Held": "9965",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "WEX INC",
+   "Ticker": "WEX",
+   "Identifier": "96208T104",
+   "Weight": "1.3031893776",
+   "Market Value": "3298928.5",
+   "Shares Held": "19555",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "ZIP CO LTD",
+   "Ticker": "-",
+   "Identifier": "AU0000218307",
+   "Weight": "0.9088264378",
+   "Market Value": "2300627.59",
+   "Shares Held": "1629027",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "TOAST INC",
+   "Ticker": "TOST",
+   "Identifier": "888787108",
+   "Weight": "1.2686569548",
+   "Market Value": "3211512.2",
+   "Shares Held": "110780",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "HIVE DIGITAL TECHNOLOGIES LTD",
+   "Ticker": "HIVE",
+   "Identifier": "433921103",
+   "Weight": "1.5176327313",
+   "Market Value": "3841776.15",
+   "Shares Held": "1302297",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "PAGSEGURO DIGITAL LTD",
    "Ticker": "PAGS",
    "Identifier": "KYG687071012",
-   "Weight": "1.232281",
-   "Market Value": "1948025.22",
-   "Shares Held": "246898",
+   "Weight": "1.0039272367",
+   "Market Value": "2541368.3",
+   "Shares Held": "285547",
    "Asset Category": "EC"
   },
   {
-   "Name": "Securitize Corp.",
-   "Ticker": "SECZ",
-   "Identifier": "81517B101",
-   "Weight": "1.068593",
-   "Market Value": "1689262.73",
-   "Shares Held": "287779",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "GMO Internet Group, Inc.",
-   "Ticker": "9449",
-   "Identifier": "",
-   "Weight": "1.037955",
-   "Market Value": "1640828.78",
-   "Shares Held": "78700",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Bit Digital, Inc.",
+   "Name": "BIT DIGITAL INC",
    "Ticker": "BTBT",
    "Identifier": "KYG1144A1058",
-   "Weight": "0.998255",
-   "Market Value": "1578071.02",
-   "Shares Held": "2961845",
+   "Weight": "1.3337616858",
+   "Market Value": "3376320.06",
+   "Shares Held": "2071362",
    "Asset Category": "EC"
   },
   {
-   "Name": "Digi Power X Inc.",
-   "Ticker": "DGX",
-   "Identifier": "",
-   "Weight": "0.829078",
-   "Market Value": "1310630.09",
-   "Shares Held": "603977",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Monex Group, Inc.",
-   "Ticker": "8698",
-   "Identifier": "",
-   "Weight": "0.825881",
-   "Market Value": "1305576.66",
-   "Shares Held": "387900",
-   "Asset Category": ""
-  },
-  {
-   "Name": "BitGo Holdings, Inc. Class A",
-   "Ticker": "BTGO",
-   "Identifier": "091947101",
-   "Weight": "0.823088",
-   "Market Value": "1301160.96",
-   "Shares Held": "347904",
+   "Name": "CLEANSPARK INC",
+   "Ticker": "CLSK",
+   "Identifier": "18452B209",
+   "Weight": "2.7161431463",
+   "Market Value": "6875717.52",
+   "Shares Held": "533829",
    "Asset Category": "EC"
   },
   {
-   "Name": "American Bitcoin Corp. Class A",
+   "Name": "STONECO LTD",
+   "Ticker": "STNE",
+   "Identifier": "KYG851581069",
+   "Weight": "1.2053652725",
+   "Market Value": "3051293.94",
+   "Shares Held": "326691",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "NEXI SPA",
+   "Ticker": "-",
+   "Identifier": "IT0005366767",
+   "Weight": "1.4159917985",
+   "Market Value": "3584479.57",
+   "Shares Held": "756779",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "AMERICAN BITCOIN CORP",
    "Ticker": "ABTC",
    "Identifier": "02462A203",
-   "Weight": "0.804624",
-   "Market Value": "1271973.6",
-   "Shares Held": "276516",
+   "Weight": "0.7764206374",
+   "Market Value": "1965452",
+   "Shares Held": "231775",
    "Asset Category": "EC"
   },
   {
-   "Name": "FUTURES",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.004788",
-   "Market Value": "7569.25",
-   "Shares Held": "7569.25",
-   "Asset Category": ""
+   "Name": "HUT 8 CORP",
+   "Ticker": "HUT",
+   "Identifier": "44812J104",
+   "Weight": "3.0411542365",
+   "Market Value": "7698459.3",
+   "Shares Held": "89413",
+   "Asset Category": "EC"
   },
   {
-   "Name": "U.S. Dollar",
+   "Name": "CANAAN INC",
+   "Ticker": "CAN",
+   "Identifier": "134748102",
+   "Weight": "0.5764438723",
+   "Market Value": "1459225.46",
+   "Shares Held": "4229639",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "SHIFT4 PAYMENTS INC",
+   "Ticker": "FOUR",
+   "Identifier": "82452J109",
+   "Weight": "1.2181848216",
+   "Market Value": "3083745.69",
+   "Shares Held": "85257",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "BAKKT INC",
+   "Ticker": "BKKT",
+   "Identifier": "05759B305",
+   "Weight": "0.7916264771",
+   "Market Value": "2003944.47",
+   "Shares Held": "256587",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "CIPHER DIGITAL INC",
+   "Ticker": "CIFR",
+   "Identifier": "17253J106",
+   "Weight": "3.0975199906",
+   "Market Value": "7841145.08",
+   "Shares Held": "495491",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "COINBASE GLOBAL INC",
+   "Ticker": "COIN",
+   "Identifier": "19260Q107",
+   "Weight": "5.6956290142",
+   "Market Value": "14418067.86",
+   "Shares Held": "77346",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "ROBINHOOD MARKETS INC",
+   "Ticker": "HOOD",
+   "Identifier": "770700102",
+   "Weight": "2.0884763587",
+   "Market Value": "5286825",
+   "Shares Held": "46994",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "CHIME FINANCIAL INC",
+   "Ticker": "CHYM",
+   "Identifier": "16935C109",
+   "Weight": "1.1877900378",
+   "Market Value": "3006803.52",
+   "Shares Held": "112868",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "FLYWIRE CORP",
+   "Ticker": "FLYW",
+   "Identifier": "302492103",
+   "Weight": "1.0885777986",
+   "Market Value": "2755655",
+   "Shares Held": "157466",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "PAYONEER GLOBAL INC",
+   "Ticker": "PAYO",
+   "Identifier": "70451X104",
+   "Weight": "1.1638945571",
+   "Market Value": "2946313.86",
+   "Shares Held": "412649",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "IREN LTD",
+   "Ticker": "IREN",
+   "Identifier": "AU0000185993",
+   "Weight": "5.5552221805",
+   "Market Value": "14062638.24",
+   "Shares Held": "343998",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "DIGI POWER X INC",
+   "Ticker": "DGXX",
+   "Identifier": "25380B102",
+   "Weight": "1.1762262746",
+   "Market Value": "2977530.7",
+   "Shares Held": "726227",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "TERAWULF INC",
+   "Ticker": "WULF",
+   "Identifier": "88080T104",
+   "Weight": "3.1100309272",
+   "Market Value": "7872815.6",
+   "Shares Held": "531947",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "BITDEER TECHNOLOGIES GROUP",
+   "Ticker": "BTDR",
+   "Identifier": "KYG114481008",
+   "Weight": "1.7127725324",
+   "Market Value": "4335758.27",
+   "Shares Held": "413323",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "CORE SCIENTIFIC INC",
+   "Ticker": "CORZ",
+   "Identifier": "21874A106",
+   "Weight": "2.200859676",
+   "Market Value": "5571315.14",
+   "Shares Held": "348643",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "COINCHECK GROUP BV",
    "Ticker": "-",
-   "Identifier": "",
-   "Weight": "-6.70581",
-   "Market Value": "-10600739.77",
-   "Shares Held": "-10600739.77",
-   "Asset Category": ""
+   "Identifier": "NL0015002BV9",
+   "Weight": "0.2115253116",
+   "Market Value": "535460.84",
+   "Shares Held": "366754",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "KLARNA GROUP PLC",
+   "Ticker": "KLAR",
+   "Identifier": "GB00BMHVL512",
+   "Weight": "1.2685054553",
+   "Market Value": "3211128.69",
+   "Shares Held": "259171",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "CIRCLE INTERNET GROUP INC",
+   "Ticker": "CRCL",
+   "Identifier": "172573107",
+   "Weight": "4.5214445328",
+   "Market Value": "11445705.81",
+   "Shares Held": "139293",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "ETORO GROUP LTD",
+   "Ticker": "ETOR",
+   "Identifier": "VGG320891077",
+   "Weight": "0.9218054068",
+   "Market Value": "2333482.9",
+   "Shares Held": "90797",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "GALAXY DIGITAL INC",
+   "Ticker": "GLXY",
+   "Identifier": "36317J209",
+   "Weight": "1.8769419297",
+   "Market Value": "4751341.08",
+   "Shares Held": "208942",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "WELLCELL HOLDINGS CO LTD",
+   "Ticker": "-",
+   "Identifier": "KYG9541D1438",
+   "Weight": "0.7583782313",
+   "Market Value": "1919778.97",
+   "Shares Held": "72423200",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "BULLISH",
+   "Ticker": "BLSH",
+   "Identifier": "KYG169101204",
+   "Weight": "1.3836218124",
+   "Market Value": "3502537.32",
+   "Shares Held": "100388",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "GEMINI SPACE STATION INC",
+   "Ticker": "GEMI",
+   "Identifier": "36866J105",
+   "Weight": "0.8370713979",
+   "Market Value": "2118984.96",
+   "Shares Held": "410656",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "CHICAGO MERCANTILE EXCH INC",
+   "Ticker": "-",
+   "Identifier": "-",
+   "Weight": "-0.0000613883",
+   "Market Value": "-155.4",
+   "Shares Held": "4",
+   "Asset Category": "DE"
+  },
+  {
+   "Name": "BITGO HOLDINGS INC",
+   "Ticker": "BTGO",
+   "Identifier": "091947101",
+   "Weight": "0.7185764205",
+   "Market Value": "1819023.6",
+   "Shares Held": "245814",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "KEEL INFRASTRUCTURE CORP",
+   "Ticker": "KEEL",
+   "Identifier": "486917107",
+   "Weight": "2.0888805655",
+   "Market Value": "5287848.22",
+   "Shares Held": "1497974",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "SECURITIZE CORP",
+   "Ticker": "SECZ",
+   "Identifier": "81517B101",
+   "Weight": "1.4156426792",
+   "Market Value": "3583595.8",
+   "Shares Held": "245620",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "IONIC DIGITAL INC",
+   "Ticker": "IOND",
+   "Identifier": "462210105",
+   "Weight": "1.598744925",
+   "Market Value": "4047105.73",
+   "Shares Held": "50381",
+   "Asset Category": "EC"
   }
  ]
 }

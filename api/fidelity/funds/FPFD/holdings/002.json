@@ -2,7 +2,7 @@
  "ticker": "FPFD",
  "page": 2,
  "pageSize": 250,
- "totalRows": 319,
+ "totalRows": 332,
  "headers": [
   "Name",
   "Ticker",
@@ -14,625 +14,742 @@
  ],
  "rows": [
   {
-   "Name": "Athene Holding Ltd. Depositary Shs Repr 1/1000th 4.875% Non-Cum Red Perp Pfd Rg Shs D",
-   "Ticker": "ATH/PD",
-   "Identifier": "",
-   "Weight": "0.076249",
-   "Market Value": "52840",
-   "Shares Held": "4000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Regions Financial Corporation Depositary Shs Repr 1/40th 4.45 % Non-Cum Red Perp Pfd Ser -E-",
-   "Ticker": "RF/PE",
-   "Identifier": "",
-   "Weight": "0.076157",
-   "Market Value": "52776",
-   "Shares Held": "3600",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Sysco Holdings Corporation 7.25% 06-OCT-2056",
-   "Ticker": "US87183XAJ28",
-   "Identifier": "",
-   "Weight": "0.074332",
-   "Market Value": "51511.63",
-   "Shares Held": "51000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Axis Capital Holdings Ltd Deposit Shs Repr 1/100th 5.50 % Non-Cum Pfd Shs Series E",
-   "Ticker": "AXS/PE",
-   "Identifier": "",
-   "Weight": "0.06986",
-   "Market Value": "48412",
-   "Shares Held": "2800",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Ford Motor Company 6.2 % Notes 2019-01.06.59 Global",
-   "Ticker": "F/PB",
-   "Identifier": "",
-   "Weight": "0.069822",
-   "Market Value": "48386",
-   "Shares Held": "2600",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Affiliated Managers Group, Inc. 5.875 % Notes 2019-30.03.59 Global",
-   "Ticker": "MGR",
-   "Identifier": "",
-   "Weight": "0.069819",
-   "Market Value": "48384",
-   "Shares Held": "2700",
-   "Asset Category": ""
-  },
-  {
-   "Name": "PG&E Corporation Pfd Shs A Non Voting",
-   "Ticker": "PCG/PX",
-   "Identifier": "",
-   "Weight": "0.068828",
-   "Market Value": "47697",
-   "Shares Held": "1300",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Public Storage Depositary Shs of Benef Interest Repr 1/1000th 3.875% Cum Red Pfd Rg Shs of Benef Int Ser N",
-   "Ticker": "PSA/PN",
-   "Identifier": "",
-   "Weight": "0.068313",
-   "Market Value": "47340",
-   "Shares Held": "3600",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Public Storage Depositary Shs of Benef Interest Repr 1/1000th 4.1 % Cum Red Pfd Rg Shs of Benef Int Ser S",
-   "Ticker": "PSA/PS",
-   "Identifier": "",
-   "Weight": "0.068246",
-   "Market Value": "47294",
-   "Shares Held": "3400",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Ford Motor Company 6.5 % Notes 2022-15.08.62",
-   "Ticker": "F/PD",
-   "Identifier": "",
-   "Weight": "0.067741",
-   "Market Value": "46944",
-   "Shares Held": "2400",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Public Storage Depositary Shs of Benef Interest Repr 1/1000th 3.95 % Cum Red Perp Pfd Rg SBI Ser Q",
-   "Ticker": "PSA/PQ",
-   "Identifier": "",
-   "Weight": "0.067728",
-   "Market Value": "46935",
-   "Shares Held": "3500",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Public Storage Depositary Shs of Benef Interest Repr 1/1000th 3.9% Cum Red Pfd Rg Shs of Benef Int Ser O",
-   "Ticker": "PSA/PO",
-   "Identifier": "",
-   "Weight": "0.067375",
-   "Market Value": "46690",
-   "Shares Held": "3500",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Huntington Bancshares Incorporated Depositary Shs Repr 1/40th Non-Cum Red Perp Pfd Registered Shs Series H",
-   "Ticker": "HBANP",
-   "Identifier": "",
-   "Weight": "0.06724",
-   "Market Value": "46596.72",
-   "Shares Held": "3100",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Public Storage Depositary Shs of Benef Interest Repr 1/1000th 4.125% Cum Red Pfd Rg Shs of Benef Int Series M",
-   "Ticker": "PSA/PM",
-   "Identifier": "",
-   "Weight": "0.066525",
-   "Market Value": "46101",
-   "Shares Held": "3300",
-   "Asset Category": ""
-  },
-  {
-   "Name": "CMS Energy Corporation 5.875 % Notes 2018-15.10.78 Global",
-   "Ticker": "CMSC",
-   "Identifier": "",
-   "Weight": "0.066356",
-   "Market Value": "45984",
-   "Shares Held": "2400",
-   "Asset Category": ""
-  },
-  {
-   "Name": "U.S. Bancorp Depositary Shs Repr 1/1000th Non-Cum Red Perp Pfd Registered Shs L",
-   "Ticker": "USB/PQ",
-   "Identifier": "",
-   "Weight": "0.066062",
-   "Market Value": "45780",
-   "Shares Held": "3500",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Viacom Inc. 6.25% 28-FEB-2057",
-   "Ticker": "US92553PBC5",
-   "Identifier": "",
-   "Weight": "0.065947",
-   "Market Value": "45700.86",
-   "Shares Held": "80000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Affiliated Managers Group, Inc. 4.75 % Notes 2020-30.09.60 Global Deferrable",
-   "Ticker": "MGRB",
-   "Identifier": "",
-   "Weight": "0.064893",
-   "Market Value": "44970",
-   "Shares Held": "3000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Public Storage Depositary Shs of Benef Interest Repr 1/1000th 4 % Cum Red Pfd Rg Shs of Benef Int Ser -R-",
-   "Ticker": "PSA/PR",
-   "Identifier": "",
-   "Weight": "0.064858",
-   "Market Value": "44946",
-   "Shares Held": "3300",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Capital One Financial Corp Depositary Shs Repr 1/40th 4.25 % Non-Cum Red Perp Pfd Rg Shs Ser N",
-   "Ticker": "COF/PN",
-   "Identifier": "",
-   "Weight": "0.064382",
-   "Market Value": "44616",
-   "Shares Held": "3300",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Public Storage Deposit Shs Repr 1/1000th 5.05 % Cum Red Pfd Shs Series G",
-   "Ticker": "PSA/PG",
-   "Identifier": "",
-   "Weight": "0.064307",
-   "Market Value": "44564",
-   "Shares Held": "2600",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Prudential Financial, Inc. 4.125 % Notes 2020-01.09.60 Global",
-   "Ticker": "PFH",
-   "Identifier": "",
-   "Weight": "0.064148",
-   "Market Value": "44454",
-   "Shares Held": "3100",
-   "Asset Category": ""
-  },
-  {
-   "Name": "U.S. Bancorp Depositary Shs Repr 1/1000th Non-Cum Red Perp Pfd Shs Series -O-",
-   "Ticker": "USB/PS",
-   "Identifier": "",
-   "Weight": "0.062466",
-   "Market Value": "43288",
-   "Shares Held": "2800",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Brookfield BRP Holdings (Canada) Inc 7.25 % Medium Term Notes 2024-Without Fixed Maturity",
-   "Ticker": "BEPJ",
-   "Identifier": "",
-   "Weight": "0.061546",
-   "Market Value": "42651",
-   "Shares Held": "2100",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Brighthouse Financial, Inc. Depositary Shs Repr 1/1000th 6.6% Non-Cum Red Perp Pfd Reg Sh Series A",
-   "Ticker": "BHFAP",
-   "Identifier": "",
-   "Weight": "0.058783",
-   "Market Value": "40736",
-   "Shares Held": "3800",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Assurant, Inc. 5.25 % Notes 2020-15.01.61 Global",
-   "Ticker": "AIZN",
-   "Identifier": "",
-   "Weight": "0.057973",
-   "Market Value": "40175",
-   "Shares Held": "2500",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Brighthouse Financial, Inc. Depositary Shs Repr 1/1000th 6.75% Non-Cum Red Perp Pfd Reg Sh Series -B-",
-   "Ticker": "BHFAO",
-   "Identifier": "",
-   "Weight": "0.057877",
-   "Market Value": "40108",
-   "Shares Held": "3700",
-   "Asset Category": ""
-  },
-  {
-   "Name": "FUTURES",
+   "Name": "JPMORGAN CHASE and CO",
    "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.057496",
-   "Market Value": "39844.28",
-   "Shares Held": "39844.28",
-   "Asset Category": ""
+   "Identifier": "48128B523",
+   "Weight": "0.3192328423",
+   "Market Value": "253227",
+   "Shares Held": "15100",
+   "Asset Category": "EP"
   },
   {
-   "Name": "Strategy Inc 8 % Pfd Registered shs Series A",
-   "Ticker": "STRK",
-   "Identifier": "",
-   "Weight": "0.055066",
-   "Market Value": "38160",
-   "Shares Held": "600",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Brighthouse Financial, Inc. Depositary Shs Repr 1/1000th 5.375% Non-Cum Red Perp Pfd Rg ShsSeries C",
-   "Ticker": "BHFAN",
-   "Identifier": "",
-   "Weight": "0.053276",
-   "Market Value": "36920",
-   "Shares Held": "4000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Energy Transfer LP 8.0% 15-MAY-2054",
-   "Ticker": "ETE5732754",
-   "Identifier": "",
-   "Weight": "0.051556",
-   "Market Value": "35727.97",
-   "Shares Held": "35000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "PTC Therapeutics, Inc. 0.0% 15-JUN-2031",
+   "Name": "PRUDENTIAL FINL INC",
    "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.05136",
-   "Market Value": "35592",
-   "Shares Held": "40000",
-   "Asset Category": ""
+   "Identifier": "744320BK7",
+   "Weight": "0.25266552",
+   "Market Value": "200423.4",
+   "Shares Held": "200000",
+   "Asset Category": "DBT"
   },
   {
-   "Name": "Brookfield Renewable Partners LP 5.25 % Cum Conv Red Perp Pfd Partnership Units A -Series 17-",
-   "Ticker": "BEPF/PA",
-   "Identifier": "",
-   "Weight": "0.051046",
-   "Market Value": "35374.15",
+   "Name": "ATHENE HOLDING LTD",
+   "Ticker": "-",
+   "Identifier": "04686J408",
+   "Weight": "0.0819932474",
+   "Market Value": "65040",
+   "Shares Held": "4000",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "ALLSTATE CORP",
+   "Ticker": "-",
+   "Identifier": "020002838",
+   "Weight": "0.2353523887",
+   "Market Value": "186690",
+   "Shares Held": "10000",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "WELLS FARGO and CO",
+   "Ticker": "-",
+   "Identifier": "95002YAG8",
+   "Weight": "1.0152190087",
+   "Market Value": "805308.32",
+   "Shares Held": "805000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "BRIGHTHOUSE FINANCIAL INC",
+   "Ticker": "-",
+   "Identifier": "10922N889",
+   "Weight": "0.0524434055",
+   "Market Value": "41600",
+   "Shares Held": "4000",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "NEXTERA ENERGY CAP HLDGS INC",
+   "Ticker": "-",
+   "Identifier": "65339KDE7",
+   "Weight": "0.3333479597",
+   "Market Value": "264423.62",
+   "Shares Held": "263000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "HUNTINGTON BANCSHARES INC/OH",
+   "Ticker": "-",
+   "Identifier": "446150823",
+   "Weight": "0.0646390186",
+   "Market Value": "51274",
+   "Shares Held": "3100",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "REGIONS FINL CORP NEW",
+   "Ticker": "-",
+   "Identifier": "7591EP886",
+   "Weight": "0.0737939227",
+   "Market Value": "58536",
+   "Shares Held": "3600",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "TRANSCANADA TRUST",
+   "Ticker": "-",
+   "Identifier": "89356BAE8",
+   "Weight": "0.1593748789",
+   "Market Value": "126421.9",
+   "Shares Held": "128000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "NEXTERA ENERGY CAP HLDGS INC",
+   "Ticker": "-",
+   "Identifier": "65339KDF4",
+   "Weight": "0.1773960467",
+   "Market Value": "140716.94",
+   "Shares Held": "140000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "VISTRA CORP",
+   "Ticker": "-",
+   "Identifier": "92840MAB8",
+   "Weight": "0.1261828677",
+   "Market Value": "100092.8",
+   "Shares Held": "100000",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "PUBLIC STORAGE",
+   "Ticker": "-",
+   "Identifier": "74460W594",
+   "Weight": "0.0375688925",
+   "Market Value": "29801",
+   "Shares Held": "1700",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "CITIGROUP INC",
+   "Ticker": "-",
+   "Identifier": "172967PR6",
+   "Weight": "1.0246044495",
+   "Market Value": "812753.19",
+   "Shares Held": "810000",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "NIPPON LIFE INS CO",
+   "Ticker": "-",
+   "Identifier": "654579AK7",
+   "Weight": "0.2097562879",
+   "Market Value": "166386.25",
+   "Shares Held": "190000",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "BROOKFIELD RENEWABLE PARTNERS LP",
+   "Ticker": "-",
+   "Identifier": "BMG162582313",
+   "Weight": "0.0510710901",
+   "Market Value": "40511.43",
    "Shares Held": "2395",
-   "Asset Category": ""
+   "Asset Category": "EP"
   },
   {
-   "Name": "Western Alliance Bancorp Depositary Shs Repr 1/400th Fixed-to-Fltg Non-Cum Conv Red Perp Pfd Rg A",
-   "Ticker": "WAL/PA",
-   "Identifier": "",
-   "Weight": "0.05065",
-   "Market Value": "35100",
-   "Shares Held": "1500",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Brookfield Finance Inc 4.625 % Contingent Convertible Notes 2020-16.10.80 Guaranteed Global",
-   "Ticker": "BNH",
-   "Identifier": "",
-   "Weight": "0.050109",
-   "Market Value": "34725",
-   "Shares Held": "2500",
-   "Asset Category": ""
-  },
-  {
-   "Name": "F&G Annuities & Life Inc 7.3 % Bonds 2025-15.01.65",
-   "Ticker": "FGSN",
-   "Identifier": "",
-   "Weight": "0.04994",
-   "Market Value": "34608",
-   "Shares Held": "2100",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Brighthouse Financial, Inc. Depositary Shs Repr 1/1000th 4.625 % Non-Cum Red Perp Pfd Rg Shs Series -D-",
-   "Ticker": "BHFAM",
-   "Identifier": "",
-   "Weight": "0.04964",
-   "Market Value": "34400",
-   "Shares Held": "4000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Huntington Bancshares Incorporated Depositary Shs Repr Perp Pfd Shs Series L",
-   "Ticker": "HBANZ",
-   "Identifier": "",
-   "Weight": "0.049351",
-   "Market Value": "34200",
-   "Shares Held": "2000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Arch Capital Group Ltd. Deposit Shs Repr 1/1000th 5.45 % Non-Cum Pfd Shs Series F",
-   "Ticker": "ACGLO",
-   "Identifier": "",
-   "Weight": "0.049323",
-   "Market Value": "34180",
-   "Shares Held": "2000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Citizens Financial Group, Inc. Depositary Shs Repr 1/40th 5% Non-Cum Perp Red Pfd Registered Shs Ser E",
-   "Ticker": "CFG/PE",
-   "Identifier": "",
-   "Weight": "0.048226",
-   "Market Value": "33420",
-   "Shares Held": "2000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Allstate Corporation Depositary Shs Repr 1/1000th 4.750% Non-Cum Red Perp Pfd Sh Series I",
-   "Ticker": "ALL/PI",
-   "Identifier": "",
-   "Weight": "0.047418",
-   "Market Value": "32860",
-   "Shares Held": "2000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Enterprise Products Operating LLC 7.4054% 16-AUG-2077",
-   "Ticker": "US29379VBM46",
-   "Identifier": "",
-   "Weight": "0.047239",
-   "Market Value": "32735.92",
-   "Shares Held": "33000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Arch Capital Group Ltd. Depositary Shs Repr 1/1000th 4.55 % Non-Cum Red Perp Pfd Shs Series G",
-   "Ticker": "ACGLN",
-   "Identifier": "",
-   "Weight": "0.046644",
-   "Market Value": "32323.5",
-   "Shares Held": "2250",
-   "Asset Category": ""
-  },
-  {
-   "Name": "SBL Holdings Inc Fixed-to-Fltg Non-Cum Pfd Registered Shs Series B 144A",
+   "Name": "M and T BANK CORP",
    "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.044763",
-   "Market Value": "31020.35",
-   "Shares Held": "34000",
-   "Asset Category": ""
+   "Identifier": "55261F823",
+   "Weight": "0.8278262152",
+   "Market Value": "656661.6",
+   "Shares Held": "26058",
+   "Asset Category": "EP"
   },
   {
-   "Name": "Bank of America Corporation 6.625% PERP",
-   "Ticker": "US06055HAH66",
-   "Identifier": "",
-   "Weight": "0.042871",
-   "Market Value": "29709.47",
-   "Shares Held": "30000",
-   "Asset Category": ""
+   "Name": "SEMPRA",
+   "Ticker": "-",
+   "Identifier": "816851BM0",
+   "Weight": "0.8880903318",
+   "Market Value": "704465.27",
+   "Shares Held": "710000",
+   "Asset Category": "DBT"
   },
   {
-   "Name": "Public Storage Depositary Shs Repr 1/1000th Cum Red Pfd Registered Shs Series H",
-   "Ticker": "PSA/PH",
-   "Identifier": "",
-   "Weight": "0.041256",
-   "Market Value": "28590",
+   "Name": "NAVIENT CORP",
+   "Ticker": "-",
+   "Identifier": "63938C405",
+   "Weight": "0.0346429034",
+   "Market Value": "27480",
    "Shares Held": "1500",
-   "Asset Category": ""
+   "Asset Category": "EP"
   },
   {
-   "Name": "Telephone and Data Systems, Inc. Depositary Shs Repr 1/1000th 6.625 % Cum Perp Red Pfd Rg Shs UU",
-   "Ticker": "TDS/PU",
-   "Identifier": "",
-   "Weight": "0.040325",
-   "Market Value": "27945",
-   "Shares Held": "1500",
-   "Asset Category": ""
+   "Name": "ARES FINANCE CO III LLC",
+   "Ticker": "-",
+   "Identifier": "04018VAA1",
+   "Weight": "0.0948028013",
+   "Market Value": "75201",
+   "Shares Held": "75000",
+   "Asset Category": "DBT"
   },
   {
-   "Name": "Public Storage Depositary Shs of Benef Interest Repr 1/1000th 4.7% Cum Red Pfd Shs of Benef Int. Series J",
-   "Ticker": "PSA/PJ",
-   "Identifier": "",
-   "Weight": "0.039054",
-   "Market Value": "27064",
-   "Shares Held": "1700",
-   "Asset Category": ""
+   "Name": "CITIGROUP INC",
+   "Ticker": "-",
+   "Identifier": "172967NB3",
+   "Weight": "0.1119142147",
+   "Market Value": "88774.39",
+   "Shares Held": "89000",
+   "Asset Category": "EP"
   },
   {
-   "Name": "Northern Trust Corporation Depositary Shs Repr 1/1000 Non-Cum Red Perp Pfd Registered Shs Ser E",
-   "Ticker": "NTRSO",
-   "Identifier": "",
-   "Weight": "0.035715",
-   "Market Value": "24750",
-   "Shares Held": "1500",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Public Storage Depositary Shs of Benef Interest Repr 1/1000th 4.875% Cum Red Pfd Shs of Benef Int. Ser I",
-   "Ticker": "PSA/PI",
-   "Identifier": "",
-   "Weight": "0.035693",
-   "Market Value": "24735",
-   "Shares Held": "1500",
-   "Asset Category": ""
-  },
-  {
-   "Name": "CMS Energy Corporation Depositary Shs Repr 1/1000th 4.2 % Cum Red Perp Pfd Rg Shs Series C",
-   "Ticker": "CMS/PC",
-   "Identifier": "",
-   "Weight": "0.035141",
-   "Market Value": "24352",
-   "Shares Held": "1600",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Brookfield Property Partners LP 6.5% Cum Red Perp Pfd Partnership Units A Series 1",
-   "Ticker": "BPYPP",
-   "Identifier": "",
-   "Weight": "0.033731",
-   "Market Value": "23375",
-   "Shares Held": "1700",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Brookfield Property Partners LP 5.75 % Cum Red Perp Pref Units Series 3",
-   "Ticker": "BPYPN",
-   "Identifier": "",
-   "Weight": "0.033477",
-   "Market Value": "23199",
-   "Shares Held": "1900",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Brookfield Property Partners LP 6.375 % Cum Red Perp Pfd Units A Series 2",
-   "Ticker": "BPYPO",
-   "Identifier": "",
-   "Weight": "0.032381",
-   "Market Value": "22440",
-   "Shares Held": "1700",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Brighthouse Financial, Inc. 6.25 % Debentures 2018-15.09.58 Global",
-   "Ticker": "BHFAL",
-   "Identifier": "",
-   "Weight": "0.031954",
-   "Market Value": "22144",
-   "Shares Held": "1600",
-   "Asset Category": ""
-  },
-  {
-   "Name": "American Homes 4 Rent 6.25 % Cum Conv Red Perp Pfd Registered Shs of Benef Int Series H",
-   "Ticker": "AMH/PH",
-   "Identifier": "",
-   "Weight": "0.031169",
-   "Market Value": "21600",
-   "Shares Held": "1000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Huntington Bancshares Incorporated Depositary Shs Repr 5.7% 1/1'000th Non-Cum Red Perp Pfd Shs Series I",
-   "Ticker": "HBANM",
-   "Identifier": "",
-   "Weight": "0.03091",
-   "Market Value": "21420",
-   "Shares Held": "1200",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Brookfield Infrastructure Finance ULC 7.25 % Notes 2024-31.05.84 Subordinated Notes",
-   "Ticker": "BIPJ",
-   "Identifier": "",
-   "Weight": "0.030842",
-   "Market Value": "21373",
-   "Shares Held": "1100",
-   "Asset Category": ""
-  },
-  {
-   "Name": "RenaissanceRe Holdings Ltd. Depositary Shs Repr 1/1000th 4.20% Non-Cum Red Perp Pfd Rg Shs Ser G",
-   "Ticker": "RNR/PG",
-   "Identifier": "",
-   "Weight": "0.029636",
-   "Market Value": "20537.5",
-   "Shares Held": "1550",
-   "Asset Category": ""
-  },
-  {
-   "Name": "State Street Corp Deposit Shs Repr 1/4000th Non Cum Perp Pfd Shs Series G",
-   "Ticker": "STT/PG",
-   "Identifier": "",
-   "Weight": "0.027013",
-   "Market Value": "18720",
-   "Shares Held": "1000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Entergy Louisiana LLC 4.875 % Bonds 2016-01.09.66 Collateral Trust Mtg",
-   "Ticker": "ELC",
-   "Identifier": "",
-   "Weight": "0.025974",
-   "Market Value": "18000",
-   "Shares Held": "1000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Navient LLC 6 % Notes 2003-15.12.43",
-   "Ticker": "JSM",
-   "Identifier": "",
-   "Weight": "0.024394",
-   "Market Value": "16905",
-   "Shares Held": "1500",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Edison International 7.875% 15-JUN-2054",
-   "Ticker": "EIX5713558",
-   "Identifier": "",
-   "Weight": "0.021828",
-   "Market Value": "15126.29",
-   "Shares Held": "15000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Morgan Stanley Deposit Shs Repr 1/1000th Non-Cum Pfd Shs Series F",
-   "Ticker": "MS/PF",
-   "Identifier": "",
-   "Weight": "0.021065",
-   "Market Value": "14598",
+   "Name": "MORGAN STANLEY",
+   "Ticker": "-",
+   "Identifier": "61763E207",
+   "Weight": "0.0191254544",
+   "Market Value": "15171",
    "Shares Held": "600",
-   "Asset Category": ""
+   "Asset Category": "EP"
   },
   {
-   "Name": "Equitable Holdings, Inc. Depositary Shs Repr 1/1000th 4.3 % Non-Cum Red Perp Pfd Rg Shs Series C",
-   "Ticker": "EQH/PC",
-   "Identifier": "",
-   "Weight": "0.020404",
-   "Market Value": "14140",
+   "Name": "SEMPRA",
+   "Ticker": "-",
+   "Identifier": "816851604",
+   "Weight": "0.1451522526",
+   "Market Value": "115140",
+   "Shares Held": "5700",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "CITIGROUP INC",
+   "Ticker": "-",
+   "Identifier": "172967PM7",
+   "Weight": "0.3498685275",
+   "Market Value": "277528.33",
+   "Shares Held": "270000",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "SUMITOMO LIFE INS CO",
+   "Ticker": "-",
+   "Identifier": "86564CAC4",
+   "Weight": "0.2512957008",
+   "Market Value": "199336.81",
+   "Shares Held": "220000",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "PNC FINANCIAL SERVICES GRP INC",
+   "Ticker": "-",
+   "Identifier": "693475BF1",
+   "Weight": "0.2536942176",
+   "Market Value": "201239.4",
+   "Shares Held": "200000",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "SOUTHERN COMPANY",
+   "Ticker": "-",
+   "Identifier": "842587EB9",
+   "Weight": "0.1710841299",
+   "Market Value": "135710.1",
+   "Shares Held": "135000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PUBLIC STORAGE",
+   "Ticker": "-",
+   "Identifier": "74460W628",
+   "Weight": "0.0343498003",
+   "Market Value": "27247.5",
+   "Shares Held": "1500",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "TRANSCANADA TRUST",
+   "Ticker": "-",
+   "Identifier": "89356BAC2",
+   "Weight": "0.2024586871",
+   "Market Value": "160597.53",
+   "Shares Held": "161000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "WELLS FARGO and CO",
+   "Ticker": "-",
+   "Identifier": "94988U128",
+   "Weight": "0.2082078837",
+   "Market Value": "165158",
+   "Shares Held": "9400",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "PARAMOUNT GLOBAL",
+   "Ticker": "-",
+   "Identifier": "92556HAE7",
+   "Weight": "0.1291052134",
+   "Market Value": "102410.91",
+   "Shares Held": "125000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "NIPPON LIFE INS CO",
+   "Ticker": "-",
+   "Identifier": "654579AG6",
+   "Weight": "0.1175570747",
+   "Market Value": "93250.51",
+   "Shares Held": "100000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PRUDENTIAL FINL INC",
+   "Ticker": "-",
+   "Identifier": "744320BH4",
+   "Weight": "0.2321658215",
+   "Market Value": "184162.3",
+   "Shares Held": "200000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "NIPPON LIFE INS CO",
+   "Ticker": "-",
+   "Identifier": "654579AP6",
+   "Weight": "0.5178206388",
+   "Market Value": "410754",
+   "Shares Held": "400000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "US BANCORP DEL",
+   "Ticker": "-",
+   "Identifier": "902973BC9",
+   "Weight": "1.0192858435",
+   "Market Value": "808534.28",
+   "Shares Held": "815000",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "MEIJI YASUDA LIFE INSURANCE CO",
+   "Ticker": "-",
+   "Identifier": "585270AC5",
+   "Weight": "0.2522510154",
+   "Market Value": "200094.6",
+   "Shares Held": "200000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "VODAFONE GRP PLC",
+   "Ticker": "-",
+   "Identifier": "92857WBX7",
+   "Weight": "0.1998825435",
+   "Market Value": "158554.04",
+   "Shares Held": "215000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "GOLDMAN SACHS GROUP INC (THE)",
+   "Ticker": "-",
+   "Identifier": "38148BAC2",
+   "Weight": "0.0995174005",
+   "Market Value": "78940.79",
+   "Shares Held": "79000",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "AMERICAN HOMES 4 RENT",
+   "Ticker": "-",
+   "Identifier": "02665T868",
+   "Weight": "0.0294111695",
+   "Market Value": "23330",
    "Shares Held": "1000",
-   "Asset Category": ""
+   "Asset Category": "EP"
   },
   {
-   "Name": "Fifth Third Bancorp Depositary Shs Repr 1/1000th Non-Cum Red Perp Pfd Rg Shs Series K",
-   "Ticker": "FITB/PK",
-   "Identifier": "",
-   "Weight": "0.018932",
-   "Market Value": "13119.68",
-   "Shares Held": "800",
-   "Asset Category": ""
+   "Name": "NEXTERA ENERGY CAP HLDGS INC",
+   "Ticker": "-",
+   "Identifier": "65339KBK5",
+   "Weight": "0.2937996942",
+   "Market Value": "233052.51",
+   "Shares Held": "234000",
+   "Asset Category": "DBT"
   },
   {
-   "Name": "Brookfield Infrastructure Partners L.P. 5.125 % Cum Red Pfd Partnership Units A Series -13-",
-   "Ticker": "BIPF/PA",
-   "Identifier": "",
-   "Weight": "0.017451",
-   "Market Value": "12093.43",
+   "Name": "UNUM GROUP",
+   "Ticker": "-",
+   "Identifier": "91529Y601",
+   "Weight": "0.0944674661",
+   "Market Value": "74935",
+   "Shares Held": "3500",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "TELEPHONE and DATA SYSTEMS INC",
+   "Ticker": "-",
+   "Identifier": "879433761",
+   "Weight": "0.0846721473",
+   "Market Value": "67165",
+   "Shares Held": "3500",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "ARCH CAPITAL GROUP LTD",
+   "Ticker": "-",
+   "Identifier": "03939A107",
+   "Weight": "0.0476781153",
+   "Market Value": "37820",
+   "Shares Held": "2000",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "DTE ENERGY CO",
+   "Ticker": "-",
+   "Identifier": "233331792",
+   "Weight": "0.7682089048",
+   "Market Value": "609371",
+   "Shares Held": "26300",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "M and T BANK CORP",
+   "Ticker": "-",
+   "Identifier": "55261FAH7",
+   "Weight": "0.0629541481",
+   "Market Value": "49937.5",
+   "Shares Held": "50000",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "CITIZENS FINANCIAL GRP INC",
+   "Ticker": "-",
+   "Identifier": "174610808",
+   "Weight": "0.1626401112",
+   "Market Value": "129012",
+   "Shares Held": "5200",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "CMS ENERGY CORP",
+   "Ticker": "-",
+   "Identifier": "125896BV1",
+   "Weight": "0.4754292853",
+   "Market Value": "377127.65",
+   "Shares Held": "409000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "BROOKFIELD PROPERTY PARTNERS LP",
+   "Ticker": "-",
+   "Identifier": "BMG162491499",
+   "Weight": "0.0351787591",
+   "Market Value": "27905.06",
+   "Shares Held": "1700",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "QWEST CORPORATION",
+   "Ticker": "-",
+   "Identifier": "74913G865",
+   "Weight": "0.1241383313",
+   "Market Value": "98471",
+   "Shares Held": "5900",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "KKR GROUP FINANCE CO IX LLC",
+   "Ticker": "-",
+   "Identifier": "48253M104",
+   "Weight": "0.1014830322",
+   "Market Value": "80500",
+   "Shares Held": "5000",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "JPMORGAN CHASE and CO",
+   "Ticker": "-",
+   "Identifier": "48128AAJ2",
+   "Weight": "0.3265954048",
+   "Market Value": "259067.25",
+   "Shares Held": "255000",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "PUBLIC STORAGE",
+   "Ticker": "-",
+   "Identifier": "74460W446",
+   "Weight": "0.0641430124",
+   "Market Value": "50880.55",
+   "Shares Held": "3500",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "SCORPIO TANKERS INC",
+   "Ticker": "-",
+   "Identifier": "80918TAF6",
+   "Weight": "0.1470205489",
+   "Market Value": "116622",
+   "Shares Held": "110000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "BROOKFIELD BRP HOLDINGS CANADA INC",
+   "Ticker": "-",
+   "Identifier": "11259P307",
+   "Weight": "0.061578139",
+   "Market Value": "48846",
+   "Shares Held": "2100",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "PRUDENTIAL FINL INC",
+   "Ticker": "-",
+   "Identifier": "744320AW2",
+   "Weight": "0.1558397143",
+   "Market Value": "123617.68",
+   "Shares Held": "125000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "BANK OF AMERICA CORPORATION",
+   "Ticker": "-",
+   "Identifier": "06055HAB9",
+   "Weight": "0.5575405555",
+   "Market Value": "442261.27",
+   "Shares Held": "440000",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "LIBERTY MUTUAL GROUP INC",
+   "Ticker": "-",
+   "Identifier": "53079EBL7",
+   "Weight": "0.0992147793",
+   "Market Value": "78700.74",
+   "Shares Held": "125000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "AERCAP IRELAND CAPITAL DAC / AERCAP GLOBAL AVIATION TRUST",
+   "Ticker": "-",
+   "Identifier": "00774MBK0",
+   "Weight": "0.1941542108",
+   "Market Value": "154010.12",
+   "Shares Held": "150000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PUBLIC STORAGE",
+   "Ticker": "-",
+   "Identifier": "74460W669",
+   "Weight": "0.0614243387",
+   "Market Value": "48724",
+   "Shares Held": "2600",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "ALLIANZ SE",
+   "Ticker": "-",
+   "Identifier": "018820AC4",
+   "Weight": "0.1811901002",
+   "Market Value": "143726.52",
+   "Shares Held": "140000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "F and G ANNUITIES and LIFE INC",
+   "Ticker": "-",
+   "Identifier": "30190A609",
+   "Weight": "0.0552773664",
+   "Market Value": "43848",
+   "Shares Held": "2100",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "BROOKFIELD INFRASTRUCTURE PARTNERS LP",
+   "Ticker": "-",
+   "Identifier": "BMG162522756",
+   "Weight": "0.0173063238",
+   "Market Value": "13728",
    "Shares Held": "825",
-   "Asset Category": ""
+   "Asset Category": "EP"
   },
   {
-   "Name": "Brookfield Infrastructure Partners L.P. 5 % Cum Red Pfd Partnership Units -A- Series -14-",
-   "Ticker": "BIPF/PB",
-   "Identifier": "",
-   "Weight": "0.016869",
-   "Market Value": "11690.25",
-   "Shares Held": "825",
-   "Asset Category": ""
+   "Name": "BANK OF AMERICA CORPORATION",
+   "Ticker": "-",
+   "Identifier": "06055H806",
+   "Weight": "0.123797903",
+   "Market Value": "98200.96",
+   "Shares Held": "6032",
+   "Asset Category": "EP"
   },
   {
-   "Name": "Hartford Insurance Group, Inc. Depositary Shs Repr 1/1000th 6 % Non-Cum Red Pfd Registered Shs Series G",
-   "Ticker": "HIG/PG",
-   "Identifier": "",
-   "Weight": "0.008987",
-   "Market Value": "6228",
-   "Shares Held": "300",
-   "Asset Category": ""
+   "Name": "ENBRIDGE INC",
+   "Ticker": "-",
+   "Identifier": "29250NBS3",
+   "Weight": "0.1328572996",
+   "Market Value": "105387.2",
+   "Shares Held": "100000",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "BELL TELEPHONE CO OF CANADA OR BELL CANADA/THE",
+   "Ticker": "-",
+   "Identifier": "0778FPAQ2",
+   "Weight": "0.1782961571",
+   "Market Value": "141430.94",
+   "Shares Held": "140000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "FORD MOTOR CO",
+   "Ticker": "-",
+   "Identifier": "345370811",
+   "Weight": "0.0634161795",
+   "Market Value": "50304",
+   "Shares Held": "2400",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "KKR and CO INC",
+   "Ticker": "-",
+   "Identifier": "48251W609",
+   "Weight": "0.096932054",
+   "Market Value": "76890",
+   "Shares Held": "3300",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "BROOKFIELD OAKTREE HOLDINGS LLC",
+   "Ticker": "-",
+   "Identifier": "674001409",
+   "Weight": "0.1800220746",
+   "Market Value": "142800",
+   "Shares Held": "7000",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "STATE STREET CORP",
+   "Ticker": "-",
+   "Identifier": "857477855",
+   "Weight": "0.0260578171",
+   "Market Value": "20670",
+   "Shares Held": "1000",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "ENBRIDGE INC",
+   "Ticker": "-",
+   "Identifier": "29250NBC8",
+   "Weight": "0.1582858336",
+   "Market Value": "125558.03",
+   "Shares Held": "126000",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "ENSTAR GROUP LTD",
+   "Ticker": "-",
+   "Identifier": "29359U109",
+   "Weight": "0.1113602938",
+   "Market Value": "88335",
+   "Shares Held": "3900",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "ALPHABET INC",
+   "Ticker": "-",
+   "Identifier": "02079K602",
+   "Weight": "0.1331533022",
+   "Market Value": "105622",
+   "Shares Held": "2200",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "ALLIANZ SE",
+   "Ticker": "-",
+   "Identifier": "018820AD2",
+   "Weight": "0.2158113455",
+   "Market Value": "171189.34",
+   "Shares Held": "175000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PG and E CORP",
+   "Ticker": "-",
+   "Identifier": "69331C306",
+   "Weight": "0.0557866726",
+   "Market Value": "44252",
+   "Shares Held": "1300",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "JPMORGAN CHASE and CO",
+   "Ticker": "-",
+   "Identifier": "48128BAR2",
+   "Weight": "0.5113260273",
+   "Market Value": "405602.24",
+   "Shares Held": "405000",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "AKAMAI TECHNOLOGIES INC",
+   "Ticker": "-",
+   "Identifier": "00971TAR2",
+   "Weight": "0.0777523913",
+   "Market Value": "61676",
+   "Shares Held": "68000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "ATHENE HOLDING LTD",
+   "Ticker": "-",
+   "Identifier": "04686J838",
+   "Weight": "0.4084068021",
+   "Market Value": "323963",
+   "Shares Held": "13100",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "TELEPHONE and DATA SYSTEMS INC",
+   "Ticker": "-",
+   "Identifier": "879433787",
+   "Weight": "0.0397674814",
+   "Market Value": "31545",
+   "Shares Held": "1500",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "AFFILIATED MANAGERS GROUP INC",
+   "Ticker": "-",
+   "Identifier": "008252850",
+   "Weight": "0.0661013828",
+   "Market Value": "52434",
+   "Shares Held": "2700",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "CMS ENERGY CORP",
+   "Ticker": "-",
+   "Identifier": "125896845",
+   "Weight": "0.1253750375",
+   "Market Value": "99452",
+   "Shares Held": "4700",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "JPMORGAN CHASE and CO",
+   "Ticker": "-",
+   "Identifier": "48128BAQ4",
+   "Weight": "0.1892641154",
+   "Market Value": "150131.12",
+   "Shares Held": "145000",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "SBL HOLDINGS INC",
+   "Ticker": "-",
+   "Identifier": "78397DAC2",
+   "Weight": "0.0389312108",
+   "Market Value": "30881.64",
+   "Shares Held": "34000",
+   "Asset Category": "EP"
   }
  ]
 }
