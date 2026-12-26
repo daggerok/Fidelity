@@ -88,7 +88,7 @@ afterEach(() => {
   Object.assign(process.env, savedEnv);
 });
 
-const read = (path: string) => readFileSync(new URL(`../${path}`, import.meta.url), 'utf8');
+const read = (path: string) => readFileSync(new URL(`../${path}`, pathToFileURL(__filename).href), 'utf8');
 const HELD_TICKERS: Record<string, string> = JSON.parse(read('api/fidelity/held-tickers.json'));
 const quiet = async (fn: () => Promise<void>): Promise<void> => {
   const log = console.log;
