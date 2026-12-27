@@ -49,7 +49,7 @@ import {
   main,
   fetchWithRetry,
   holdingsGuard,
-  CLOSED_FUNDS,
+  CLOSED_FUNDS, REMOVED_FUNDS,
   closedFund,
   FIDELITY_FUNDS,
   FIDELITY_TRUSTS,
@@ -1066,6 +1066,21 @@ describe('pipeline 3', () => {
         await quiet(() => main(env({ TICKERS: 'FBND' })));
         await quiet(() => main(env({ TICKERS: 'FBCG' })));
         expect(snapshot(root)).toEqual(closed);
+        // on the REMOVED_FUNDS list: a run with TICKERS keeps it, a full run drops its row and files, and the next one does not bring it back
+        FIDELITY_FUNDS.splice(seedAt, 0, seed);
+        REMOVED_FUNDS.push('FBND');
+        await quiet(() => main(env({ TICKERS: 'FBCG' })));
+        expect(readJson(root, 'index.json').funds.map((fund: any) => fund.ticker)).toEqual(['FBCG', 'FBCV', 'FBND']);
+        const seeds = FIDELITY_FUNDS.slice();
+        FIDELITY_FUNDS.splice(0, FIDELITY_FUNDS.length, ...seeds.filter((fund) => /^FB(ND|CG|CV)$/.test(fund.ticker)));
+        try {
+          for (let i = 0; i < 2; i++) {
+            await quiet(() => main(env({})));
+            expect(readJson(root, 'index.json').funds.map((fund: any) => fund.ticker)).toEqual(['FBCG', 'FBCV']);
+            expect(Object.keys(snapshot(root)).filter((path) => path.includes('FBND'))).toEqual([]);
+          }
+        } finally { FIDELITY_FUNDS.splice(0, FIDELITY_FUNDS.length, ...seeds); }
+        if (REMOVED_FUNDS.includes('FBND')) REMOVED_FUNDS.splice(REMOVED_FUNDS.indexOf('FBND'), 1);
       } finally {
         if (FIDELITY_FUNDS.indexOf(seed) < 0) FIDELITY_FUNDS.splice(seedAt, 0, seed);
         CLOSED_FUNDS.splice(CLOSED_FUNDS.indexOf(entry), 1);
