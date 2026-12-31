@@ -2,7 +2,7 @@
  "ticker": "FDTX",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 891,
+ "totalRows": 892,
  "headers": [
   "Date",
   "Close",
@@ -5355,6 +5355,12 @@
    "Close": "51.181999",
    "Adj Close": "51.18",
    "Volume": "28000"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "Close": "51.416",
+   "Adj Close": "51.42",
+   "Volume": "71800"
   }
  ]
 }
