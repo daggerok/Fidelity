@@ -2,7 +2,7 @@
  "ticker": "FFDI",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 524,
+ "totalRows": 527,
  "headers": [
   "Date",
   "Close",
@@ -3153,6 +3153,24 @@
    "Close": "29.85",
    "Adj Close": "29.85",
    "Volume": "9400"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "Close": "29.729",
+   "Adj Close": "29.73",
+   "Volume": "9000"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "Close": "29.606001",
+   "Adj Close": "29.61",
+   "Volume": "12000"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "Close": "29.445",
+   "Adj Close": "29.44",
+   "Volume": "1518"
   }
  ]
 }

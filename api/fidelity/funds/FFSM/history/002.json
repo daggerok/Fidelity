@@ -2,7 +2,7 @@
  "ticker": "FFSM",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1480,
+ "totalRows": 1483,
  "headers": [
   "Date",
   "Close",
@@ -2889,6 +2889,24 @@
    "Close": "34.110001",
    "Adj Close": "34.11",
    "Volume": "235400"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "Close": "34.02",
+   "Adj Close": "34.02",
+   "Volume": "713900"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "Close": "33.91",
+   "Adj Close": "33.91",
+   "Volume": "740500"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "Close": "33.529999",
+   "Adj Close": "33.53",
+   "Volume": "426980"
   }
  ]
 }

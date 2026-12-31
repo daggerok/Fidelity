@@ -2,7 +2,7 @@
  "ticker": "FELG",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 777,
+ "totalRows": 780,
  "headers": [
   "Date",
   "Close",
@@ -4671,6 +4671,24 @@
    "Close": "40.639999",
    "Adj Close": "40.64",
    "Volume": "194500"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "Close": "40.490002",
+   "Adj Close": "40.49",
+   "Volume": "473000"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "Close": "40.209999",
+   "Adj Close": "40.21",
+   "Volume": "525300"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "Close": "39.84",
+   "Adj Close": "39.84",
+   "Volume": "611589"
   }
  ]
 }

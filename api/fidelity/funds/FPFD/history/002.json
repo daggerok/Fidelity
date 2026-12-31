@@ -2,7 +2,7 @@
  "ticker": "FPFD",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1388,
+ "totalRows": 1391,
  "headers": [
   "Date",
   "Close",
@@ -2337,6 +2337,24 @@
    "Close": "20.139999",
    "Adj Close": "20.14",
    "Volume": "15000"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "Close": "20.110001",
+   "Adj Close": "20.11",
+   "Volume": "17000"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "Close": "20.120001",
+   "Adj Close": "20.12",
+   "Volume": "21500"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "Close": "20.049999",
+   "Adj Close": "20.05",
+   "Volume": "21253"
   }
  ]
 }

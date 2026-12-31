@@ -2,7 +2,7 @@
  "ticker": "FELV",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 777,
+ "totalRows": 780,
  "headers": [
   "Date",
   "Close",
@@ -4671,6 +4671,24 @@
    "Close": "42.560001",
    "Adj Close": "42.56",
    "Volume": "164600"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "Close": "42.549999",
+   "Adj Close": "42.55",
+   "Volume": "439800"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "Close": "42.529999",
+   "Adj Close": "42.53",
+   "Volume": "554700"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "Close": "42.23",
+   "Adj Close": "42.23",
+   "Volume": "279896"
   }
  ]
 }

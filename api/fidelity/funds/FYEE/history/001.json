@@ -2,7 +2,7 @@
  "ticker": "FYEE",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 680,
+ "totalRows": 683,
  "headers": [
   "Date",
   "Close",
@@ -4089,6 +4089,24 @@
    "Close": "28.629999",
    "Adj Close": "28.63",
    "Volume": "105000"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "Close": "28.59",
+   "Adj Close": "28.59",
+   "Volume": "151100"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "Close": "28.549999",
+   "Adj Close": "28.55",
+   "Volume": "160500"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "Close": "28.370001",
+   "Adj Close": "28.37",
+   "Volume": "224609"
   }
  ]
 }

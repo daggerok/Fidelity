@@ -2,7 +2,7 @@
  "ticker": "FBND",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3071,
+ "totalRows": 3074,
  "headers": [
   "Date",
   "Close",
@@ -435,6 +435,24 @@
    "Close": "43.939999",
    "Adj Close": "43.94",
    "Volume": "2079400"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "Close": "43.919998",
+   "Adj Close": "43.92",
+   "Volume": "4231600"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "Close": "43.880001",
+   "Adj Close": "43.88",
+   "Volume": "6128100"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "Close": "43.59",
+   "Adj Close": "43.59",
+   "Volume": "7173333"
   }
  ]
 }

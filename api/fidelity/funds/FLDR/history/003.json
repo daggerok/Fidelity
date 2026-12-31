@@ -2,7 +2,7 @@
  "ticker": "FLDR",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2143,
+ "totalRows": 2146,
  "headers": [
   "Date",
   "Close",
@@ -867,6 +867,24 @@
    "Close": "49.970001",
    "Adj Close": "49.97",
    "Volume": "57300"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "Close": "49.98",
+   "Adj Close": "49.98",
+   "Volume": "147300"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "Close": "50.025002",
+   "Adj Close": "50.03",
+   "Volume": "147600"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "Close": "49.810001",
+   "Adj Close": "49.81",
+   "Volume": "207567"
   }
  ]
 }

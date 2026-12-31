@@ -2,7 +2,7 @@
  "ticker": "ONEQ",
  "page": 6,
  "pageSize": 1000,
- "totalRows": 5846,
+ "totalRows": 5849,
  "headers": [
   "Date",
   "Close",
@@ -5085,6 +5085,24 @@
    "Close": "99.260002",
    "Adj Close": "99.26",
    "Volume": "175000"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "Close": "98.940002",
+   "Adj Close": "98.94",
+   "Volume": "345000"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "Close": "98.309998",
+   "Adj Close": "98.31",
+   "Volume": "318700"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "Close": "97.480003",
+   "Adj Close": "97.48",
+   "Volume": "462054"
   }
  ]
 }

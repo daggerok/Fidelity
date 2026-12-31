@@ -2,7 +2,7 @@
  "ticker": "FLDB",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 712,
+ "totalRows": 715,
  "headers": [
   "Date",
   "Close",
@@ -4281,6 +4281,24 @@
    "Close": "50.200001",
    "Adj Close": "50.2",
    "Volume": "11100"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "Close": "50.186001",
+   "Adj Close": "50.19",
+   "Volume": "8700"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "Close": "50.235001",
+   "Adj Close": "50.24",
+   "Volume": "3100"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "Close": "50.028301",
+   "Adj Close": "50.03",
+   "Volume": "14516"
   }
  ]
 }

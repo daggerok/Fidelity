@@ -2,7 +2,7 @@
  "ticker": "FSMD",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1968,
+ "totalRows": 1971,
  "headers": [
   "Date",
   "Close",
@@ -5817,6 +5817,24 @@
    "Close": "49",
    "Adj Close": "49",
    "Volume": "80000"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "Close": "48.970001",
+   "Adj Close": "48.97",
+   "Volume": "109600"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "Close": "48.790001",
+   "Adj Close": "48.79",
+   "Volume": "118100"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "Close": "48.365002",
+   "Adj Close": "48.37",
+   "Volume": "138960"
   }
  ]
 }

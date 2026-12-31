@@ -2,7 +2,7 @@
  "ticker": "FFEM",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 524,
+ "totalRows": 527,
  "headers": [
   "Date",
   "Close",
@@ -3153,6 +3153,24 @@
    "Close": "36.172001",
    "Adj Close": "36.17",
    "Volume": "8200"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "Close": "35.976002",
+   "Adj Close": "35.98",
+   "Volume": "11000"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "Close": "35.922001",
+   "Adj Close": "35.92",
+   "Volume": "20000"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "Close": "35.634998",
+   "Adj Close": "35.63",
+   "Volume": "6863"
   }
  ]
 }
