@@ -2,7 +2,7 @@
  "ticker": "FDHY",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2148,
+ "totalRows": 2147,
  "headers": [
   "Date",
   "Close",
@@ -891,12 +891,6 @@
    "Close": "47.259998",
    "Adj Close": "47.26",
    "Volume": "153400"
-  },
-  {
-   "Date": "Dec 30 2026",
-   "Close": "46.970001",
-   "Adj Close": "46.97",
-   "Volume": "58809"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "ticker": "FEMV",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 169,
+ "totalRows": 168,
  "headers": [
   "Date",
   "Close",
@@ -1017,12 +1017,6 @@
    "Close": "26.190001",
    "Adj Close": "26.19",
    "Volume": "2300"
-  },
-  {
-   "Date": "Dec 30 2026",
-   "Close": "25.934799",
-   "Adj Close": "25.93",
-   "Volume": "548"
   }
  ]
 }
