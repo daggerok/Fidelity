@@ -2,7 +2,7 @@
  "ticker": "FBCG",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1651,
+ "totalRows": 1652,
  "headers": [
   "Date",
   "Close",
@@ -3915,6 +3915,12 @@
    "Close": "56.220001",
    "Adj Close": "56.22",
    "Volume": "922600"
+  },
+  {
+   "Date": "Dec 31 2026",
+   "Close": "55.609901",
+   "Adj Close": "55.61",
+   "Volume": "594385"
   }
  ]
 }

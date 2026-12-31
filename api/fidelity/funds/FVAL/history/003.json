@@ -2,7 +2,7 @@
  "ticker": "FVAL",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2587,
+ "totalRows": 2588,
  "headers": [
   "Date",
   "Close",
@@ -3531,6 +3531,12 @@
    "Close": "77.660004",
    "Adj Close": "77.66",
    "Volume": "58400"
+  },
+  {
+   "Date": "Dec 31 2026",
+   "Close": "76.989998",
+   "Adj Close": "76.99",
+   "Volume": "49271"
   }
  ]
 }

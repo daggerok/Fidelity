@@ -2,7 +2,7 @@
  "ticker": "FCLO",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 222,
+ "totalRows": 223,
  "headers": [
   "Date",
   "Close",
@@ -1341,6 +1341,12 @@
    "Close": "50.360001",
    "Adj Close": "50.36",
    "Volume": "22700"
+  },
+  {
+   "Date": "Dec 31 2026",
+   "Close": "50.360001",
+   "Adj Close": "50.36",
+   "Volume": "14986"
   }
  ]
 }
