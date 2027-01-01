@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T22:51:51Z",
+ "generatedAt": "2027-01-01T00:55:50Z",
  "source": {
   "provider": "Fidelity Investments (ETFs)",
   "market": "us",
@@ -50,10 +50,10 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": 0.62,
-     "mo1Text": "0.62%",
-     "qtd": 1.45,
-     "qtdText": "1.45%",
+     "mo1": 0.6,
+     "mo1Text": "0.60%",
+     "qtd": null,
+     "qtdText": "—",
      "ytd": null,
      "ytdText": "—",
      "yr1": null,
@@ -68,7 +68,7 @@
      "sinceInceptionText": "—"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -191,12 +191,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -0.18,
-     "mo1Text": "-0.18%",
-     "qtd": -12.3,
-     "qtdText": "-12.30%",
-     "ytd": 1.39,
-     "ytdText": "1.39%",
+     "mo1": -1.94,
+     "mo1Text": "-1.94%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": 1.39,
      "yr1Text": "1.39%",
      "yr3": 18.69,
@@ -209,7 +209,7 @@
      "sinceInceptionText": "16.49%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -229,7 +229,7 @@
     }
    },
    "metrics": {
-    "ytd": 1.39,
+    "ytd": null,
     "tr1y": 1.39,
     "tr3y": 67.2,
     "tr5y": 60.9,
@@ -332,12 +332,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -2.22,
-     "mo1Text": "-2.22%",
-     "qtd": 4.15,
-     "qtdText": "4.15%",
-     "ytd": 19.91,
-     "ytdText": "19.91%",
+     "mo1": -1.74,
+     "mo1Text": "-1.74%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": 19.91,
      "yr1Text": "19.91%",
      "yr3": 15.44,
@@ -350,7 +350,7 @@
      "sinceInceptionText": "13.23%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -370,7 +370,7 @@
     }
    },
    "metrics": {
-    "ytd": 19.91,
+    "ytd": null,
     "tr1y": 19.91,
     "tr3y": 53.84,
     "tr5y": 58.58,
@@ -473,12 +473,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -1.84,
-     "mo1Text": "-1.84%",
-     "qtd": 0.42,
-     "qtdText": "0.42%",
-     "ytd": -2.22,
-     "ytdText": "-2.22%",
+     "mo1": -1.17,
+     "mo1Text": "-1.17%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": -2.22,
      "yr1Text": "-2.22%",
      "yr3": 2.41,
@@ -491,7 +491,7 @@
      "sinceInceptionText": "2.15%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -511,7 +511,7 @@
     }
    },
    "metrics": {
-    "ytd": -2.22,
+    "ytd": null,
     "tr1y": -2.22,
     "tr3y": 7.41,
     "tr5y": 0.35,
@@ -614,12 +614,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -0.03,
-     "mo1Text": "-0.03%",
-     "qtd": -10.85,
-     "qtdText": "-10.85%",
-     "ytd": 4.27,
-     "ytdText": "4.27%",
+     "mo1": -1.63,
+     "mo1Text": "-1.63%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": 4.27,
      "yr1Text": "4.27%",
      "yr3": 11.83,
@@ -632,7 +632,7 @@
      "sinceInceptionText": "9.58%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -652,7 +652,7 @@
     }
    },
    "metrics": {
-    "ytd": 4.27,
+    "ytd": null,
     "tr1y": 4.27,
     "tr3y": 39.85,
     "tr5y": null,
@@ -706,7 +706,7 @@
     "beta1ySpy": 1.53,
     "corr1ySpy": 0.91,
     "upCapture3ySpy": 96.06,
-    "downCapture3ySpy": 132.76,
+    "downCapture3ySpy": 132.75,
     "relStrength3mSpy": -6.28,
     "stressReturnSpy": -18.36,
     "stressBasisSpy": "SPY -12% 2026-10-06 to 2026-12-15",
@@ -755,12 +755,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -15.49,
-     "mo1Text": "-15.49%",
-     "qtd": -41.88,
-     "qtdText": "-41.88%",
-     "ytd": -43.88,
-     "ytdText": "-43.88%",
+     "mo1": -18.56,
+     "mo1Text": "-18.56%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": -43.88,
      "yr1Text": "-43.88%",
      "yr3": null,
@@ -773,7 +773,7 @@
      "sinceInceptionText": "1.54%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -793,7 +793,7 @@
     }
    },
    "metrics": {
-    "ytd": -43.88,
+    "ytd": null,
     "tr1y": -43.88,
     "tr3y": null,
     "tr5y": null,
@@ -896,12 +896,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": 2.9,
-     "mo1Text": "2.90%",
-     "qtd": -14.93,
-     "qtdText": "-14.93%",
-     "ytd": 30.35,
-     "ytdText": "30.35%",
+     "mo1": 0.36,
+     "mo1Text": "0.36%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": 30.35,
      "yr1Text": "30.35%",
      "yr3": 19.77,
@@ -914,7 +914,7 @@
      "sinceInceptionText": "8.37%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -934,7 +934,7 @@
     }
    },
    "metrics": {
-    "ytd": 30.35,
+    "ytd": null,
     "tr1y": 30.35,
     "tr3y": 71.81,
     "tr5y": 54.29,
@@ -1037,10 +1037,10 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": 0.56,
-     "mo1Text": "0.56%",
-     "qtd": 1.45,
-     "qtdText": "1.45%",
+     "mo1": 0.54,
+     "mo1Text": "0.54%",
+     "qtd": null,
+     "qtdText": "—",
      "ytd": null,
      "ytdText": "—",
      "yr1": null,
@@ -1055,7 +1055,7 @@
      "sinceInceptionText": "—"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -1178,12 +1178,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": 4.95,
-     "mo1Text": "4.95%",
-     "qtd": 2.4,
-     "qtdText": "2.40%",
-     "ytd": 0.41,
-     "ytdText": "0.41%",
+     "mo1": 3.55,
+     "mo1Text": "3.55%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": 0.41,
      "yr1Text": "0.41%",
      "yr3": 18.97,
@@ -1196,7 +1196,7 @@
      "sinceInceptionText": "10.43%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -1216,7 +1216,7 @@
     }
    },
    "metrics": {
-    "ytd": 0.41,
+    "ytd": null,
     "tr1y": 0.41,
     "tr3y": 68.39,
     "tr5y": 48.71,
@@ -1319,12 +1319,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -1.68,
-     "mo1Text": "-1.68%",
-     "qtd": 0.16,
-     "qtdText": "0.16%",
-     "ytd": -3.12,
-     "ytdText": "-3.12%",
+     "mo1": -1.11,
+     "mo1Text": "-1.11%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": -3.12,
      "yr1Text": "-3.12%",
      "yr3": 2.49,
@@ -1337,7 +1337,7 @@
      "sinceInceptionText": "2.38%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -1357,7 +1357,7 @@
     }
    },
    "metrics": {
-    "ytd": -3.12,
+    "ytd": null,
     "tr1y": -3.12,
     "tr3y": 7.66,
     "tr5y": -1.29,
@@ -1460,12 +1460,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -1.66,
-     "mo1Text": "-1.66%",
-     "qtd": -7.28,
-     "qtdText": "-7.28%",
-     "ytd": 6.55,
-     "ytdText": "6.55%",
+     "mo1": -2.44,
+     "mo1Text": "-2.44%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": 6.55,
      "yr1Text": "6.55%",
      "yr3": 15.85,
@@ -1478,7 +1478,7 @@
      "sinceInceptionText": "12.94%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -1498,7 +1498,7 @@
     }
    },
    "metrics": {
-    "ytd": 6.55,
+    "ytd": null,
     "tr1y": 6.55,
     "tr3y": 55.48,
     "tr5y": 66.62,
@@ -1601,12 +1601,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": 4.95,
-     "mo1Text": "4.95%",
-     "qtd": -0.31,
-     "qtdText": "-0.31%",
-     "ytd": 6.7,
-     "ytdText": "6.70%",
+     "mo1": 3.01,
+     "mo1Text": "3.01%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": 6.7,
      "yr1Text": "6.70%",
      "yr3": 20.29,
@@ -1619,7 +1619,7 @@
      "sinceInceptionText": "21.91%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -1639,7 +1639,7 @@
     }
    },
    "metrics": {
-    "ytd": 6.7,
+    "ytd": null,
     "tr1y": 6.7,
     "tr3y": 74.06,
     "tr5y": null,
@@ -1742,12 +1742,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -1.4,
-     "mo1Text": "-1.40%",
-     "qtd": -9.77,
-     "qtdText": "-9.77%",
-     "ytd": 6.78,
-     "ytdText": "6.78%",
+     "mo1": -2.25,
+     "mo1Text": "-2.25%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": 6.78,
      "yr1Text": "6.78%",
      "yr3": 13.96,
@@ -1760,7 +1760,7 @@
      "sinceInceptionText": "6.80%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -1780,7 +1780,7 @@
     }
    },
    "metrics": {
-    "ytd": 6.78,
+    "ytd": null,
     "tr1y": 6.78,
     "tr3y": 48,
     "tr5y": 50.78,
@@ -1883,12 +1883,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -0.06,
-     "mo1Text": "-0.06%",
-     "qtd": 1.07,
-     "qtdText": "1.07%",
-     "ytd": 7.31,
-     "ytdText": "7.31%",
+     "mo1": -0.31,
+     "mo1Text": "-0.31%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": 7.31,
      "yr1Text": "7.31%",
      "yr3": 13.98,
@@ -1901,7 +1901,7 @@
      "sinceInceptionText": "7.81%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -1921,7 +1921,7 @@
     }
    },
    "metrics": {
-    "ytd": 7.31,
+    "ytd": null,
     "tr1y": 7.31,
     "tr3y": 48.08,
     "tr5y": 40.12,
@@ -2024,12 +2024,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -1.36,
-     "mo1Text": "-1.36%",
-     "qtd": -0.83,
-     "qtdText": "-0.83%",
-     "ytd": 0.17,
-     "ytdText": "0.17%",
+     "mo1": -1.04,
+     "mo1Text": "-1.04%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": 0.17,
      "yr1Text": "0.17%",
      "yr3": 5.57,
@@ -2042,7 +2042,7 @@
      "sinceInceptionText": "5.19%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -2062,7 +2062,7 @@
     }
    },
    "metrics": {
-    "ytd": 0.17,
+    "ytd": null,
     "tr1y": 0.17,
     "tr3y": 17.66,
     "tr5y": 15.98,
@@ -2165,12 +2165,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -8.6,
-     "mo1Text": "-8.60%",
-     "qtd": -35.71,
-     "qtdText": "-35.71%",
-     "ytd": -29.55,
-     "ytdText": "-29.55%",
+     "mo1": -12.02,
+     "mo1Text": "-12.02%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": -29.55,
      "yr1Text": "-29.55%",
      "yr3": 0.01,
@@ -2183,7 +2183,7 @@
      "sinceInceptionText": "3.32%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -2203,7 +2203,7 @@
     }
    },
    "metrics": {
-    "ytd": -29.55,
+    "ytd": null,
     "tr1y": -29.55,
     "tr3y": 0.03,
     "tr5y": null,
@@ -2306,12 +2306,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -3.51,
-     "mo1Text": "-3.51%",
-     "qtd": 5.77,
-     "qtdText": "5.77%",
-     "ytd": -1.22,
-     "ytdText": "-1.22%",
+     "mo1": -4.28,
+     "mo1Text": "-4.28%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": -1.22,
      "yr1Text": "-1.22%",
      "yr3": 9.11,
@@ -2324,7 +2324,7 @@
      "sinceInceptionText": "12.05%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -2344,7 +2344,7 @@
     }
    },
    "metrics": {
-    "ytd": -1.22,
+    "ytd": null,
     "tr1y": -1.22,
     "tr3y": 29.9,
     "tr5y": 18.2,
@@ -2447,12 +2447,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": 0.12,
-     "mo1Text": "0.12%",
-     "qtd": 5.1,
-     "qtdText": "5.10%",
-     "ytd": 12.81,
-     "ytdText": "12.81%",
+     "mo1": -0.08,
+     "mo1Text": "-0.08%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": 12.81,
      "yr1Text": "12.81%",
      "yr3": 13.54,
@@ -2465,7 +2465,7 @@
      "sinceInceptionText": "12.80%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -2485,7 +2485,7 @@
     }
    },
    "metrics": {
-    "ytd": 12.81,
+    "ytd": null,
     "tr1y": 12.81,
     "tr3y": 46.37,
     "tr5y": 52.67,
@@ -2539,7 +2539,7 @@
     "beta1ySpy": 0.55,
     "corr1ySpy": 0.77,
     "upCapture3ySpy": 75.06,
-    "downCapture3ySpy": 68.61,
+    "downCapture3ySpy": 68.6,
     "relStrength3mSpy": 10.08,
     "stressReturnSpy": -1.27,
     "stressBasisSpy": "SPY -12% 2026-10-06 to 2026-12-15",
@@ -2588,12 +2588,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -1.01,
-     "mo1Text": "-1.01%",
-     "qtd": -12.28,
-     "qtdText": "-12.28%",
-     "ytd": 0.51,
-     "ytdText": "0.51%",
+     "mo1": -2.79,
+     "mo1Text": "-2.79%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": 0.51,
      "yr1Text": "0.51%",
      "yr3": 17.47,
@@ -2606,7 +2606,7 @@
      "sinceInceptionText": "13.50%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -2626,7 +2626,7 @@
     }
    },
    "metrics": {
-    "ytd": 0.51,
+    "ytd": null,
     "tr1y": 0.51,
     "tr3y": 62.1,
     "tr5y": 63.19,
@@ -2729,12 +2729,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -1.92,
-     "mo1Text": "-1.92%",
-     "qtd": -14.59,
-     "qtdText": "-14.59%",
-     "ytd": -15.17,
-     "ytdText": "-15.17%",
+     "mo1": -3.64,
+     "mo1Text": "-3.64%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": -15.17,
      "yr1Text": "-15.17%",
      "yr3": -6.19,
@@ -2747,7 +2747,7 @@
      "sinceInceptionText": "-10.70%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -2767,7 +2767,7 @@
     }
    },
    "metrics": {
-    "ytd": -15.17,
+    "ytd": null,
     "tr1y": -15.17,
     "tr3y": -17.44,
     "tr5y": -48.3,
@@ -2870,12 +2870,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": 7.04,
-     "mo1Text": "7.04%",
-     "qtd": -14.66,
-     "qtdText": "-14.66%",
-     "ytd": 25.06,
-     "ytdText": "25.06%",
+     "mo1": 3.32,
+     "mo1Text": "3.32%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": 25.06,
      "yr1Text": "25.06%",
      "yr3": 21.35,
@@ -2888,7 +2888,7 @@
      "sinceInceptionText": "21.48%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -2908,7 +2908,7 @@
     }
    },
    "metrics": {
-    "ytd": 25.06,
+    "ytd": null,
     "tr1y": 25.06,
     "tr3y": 78.7,
     "tr5y": null,
@@ -3011,12 +3011,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -3.11,
-     "mo1Text": "-3.11%",
-     "qtd": -2.67,
-     "qtdText": "-2.67%",
-     "ytd": 6.33,
-     "ytdText": "6.33%",
+     "mo1": -3.2,
+     "mo1Text": "-3.20%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": 6.33,
      "yr1Text": "6.33%",
      "yr3": 14.89,
@@ -3029,7 +3029,7 @@
      "sinceInceptionText": "12.43%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -3049,7 +3049,7 @@
     }
    },
    "metrics": {
-    "ytd": 6.33,
+    "ytd": null,
     "tr1y": 6.33,
     "tr3y": 51.65,
     "tr5y": 71.41,
@@ -3152,12 +3152,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -1.49,
-     "mo1Text": "-1.49%",
-     "qtd": -5.87,
-     "qtdText": "-5.87%",
-     "ytd": 7.31,
-     "ytdText": "7.31%",
+     "mo1": -2.06,
+     "mo1Text": "-2.06%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": 7.31,
      "yr1Text": "7.31%",
      "yr3": null,
@@ -3170,7 +3170,7 @@
      "sinceInceptionText": "10.97%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -3190,7 +3190,7 @@
     }
    },
    "metrics": {
-    "ytd": 7.31,
+    "ytd": null,
     "tr1y": 7.31,
     "tr3y": null,
     "tr5y": null,
@@ -3293,12 +3293,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -0.82,
-     "mo1Text": "-0.82%",
-     "qtd": -5.46,
-     "qtdText": "-5.46%",
-     "ytd": 8.28,
-     "ytdText": "8.28%",
+     "mo1": -1.82,
+     "mo1Text": "-1.82%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": 8.28,
      "yr1Text": "8.28%",
      "yr3": 16.67,
@@ -3311,7 +3311,7 @@
      "sinceInceptionText": "18.10%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -3331,7 +3331,7 @@
     }
    },
    "metrics": {
-    "ytd": 8.28,
+    "ytd": null,
     "tr1y": 8.28,
     "tr3y": 58.81,
     "tr5y": null,
@@ -3396,7 +3396,7 @@
     "beta1yQqq": 0.6,
     "corr1yQqq": 0.93,
     "upCapture3yQqq": 72.25,
-    "downCapture3yQqq": 45.81,
+    "downCapture3yQqq": 45.8,
     "relStrength3mQqq": 5.26,
     "stressReturnQqq": -11.78,
     "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
@@ -3434,12 +3434,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -0.78,
-     "mo1Text": "-0.78%",
-     "qtd": -12.88,
-     "qtdText": "-12.88%",
-     "ytd": -5.17,
-     "ytdText": "-5.17%",
+     "mo1": -2.57,
+     "mo1Text": "-2.57%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": -5.17,
      "yr1Text": "-5.17%",
      "yr3": 15.01,
@@ -3452,7 +3452,7 @@
      "sinceInceptionText": "15.94%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -3472,7 +3472,7 @@
     }
    },
    "metrics": {
-    "ytd": -5.17,
+    "ytd": null,
     "tr1y": -5.17,
     "tr3y": 52.13,
     "tr5y": null,
@@ -3575,12 +3575,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -1.41,
-     "mo1Text": "-1.41%",
-     "qtd": 1.23,
-     "qtdText": "1.23%",
-     "ytd": 22.45,
-     "ytdText": "22.45%",
+     "mo1": -1.8,
+     "mo1Text": "-1.80%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": 22.45,
      "yr1Text": "22.45%",
      "yr3": 18,
@@ -3593,7 +3593,7 @@
      "sinceInceptionText": "19.94%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -3613,7 +3613,7 @@
     }
    },
    "metrics": {
-    "ytd": 22.45,
+    "ytd": null,
     "tr1y": 22.45,
     "tr3y": 64.3,
     "tr5y": null,
@@ -3716,10 +3716,10 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": 0.25,
-     "mo1Text": "0.25%",
-     "qtd": -7.75,
-     "qtdText": "-7.75%",
+     "mo1": -1.74,
+     "mo1Text": "-1.74%",
+     "qtd": null,
+     "qtdText": "—",
      "ytd": null,
      "ytdText": "—",
      "yr1": null,
@@ -3734,7 +3734,7 @@
      "sinceInceptionText": "—"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -3857,12 +3857,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -2.78,
-     "mo1Text": "-2.78%",
-     "qtd": -14.04,
-     "qtdText": "-14.04%",
-     "ytd": 10.78,
-     "ytdText": "10.78%",
+     "mo1": -3.97,
+     "mo1Text": "-3.97%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": 10.78,
      "yr1Text": "10.78%",
      "yr3": null,
@@ -3875,7 +3875,7 @@
      "sinceInceptionText": "20.29%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -3895,7 +3895,7 @@
     }
    },
    "metrics": {
-    "ytd": 10.78,
+    "ytd": null,
     "tr1y": 10.78,
     "tr3y": null,
     "tr5y": null,
@@ -3998,10 +3998,10 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -5.75,
-     "mo1Text": "-5.75%",
-     "qtd": -2.32,
-     "qtdText": "-2.32%",
+     "mo1": -5.99,
+     "mo1Text": "-5.99%",
+     "qtd": null,
+     "qtdText": "—",
      "ytd": null,
      "ytdText": "—",
      "yr1": null,
@@ -4016,7 +4016,7 @@
      "sinceInceptionText": "—"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -4139,12 +4139,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -0.31,
-     "mo1Text": "-0.31%",
-     "qtd": -3.05,
-     "qtdText": "-3.05%",
-     "ytd": 7.15,
-     "ytdText": "7.15%",
+     "mo1": -0.96,
+     "mo1Text": "-0.96%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": 7.15,
      "yr1Text": "7.15%",
      "yr3": 16.3,
@@ -4157,7 +4157,7 @@
      "sinceInceptionText": "17.61%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -4177,7 +4177,7 @@
     }
    },
    "metrics": {
-    "ytd": 7.15,
+    "ytd": null,
     "tr1y": 7.15,
     "tr3y": 57.3,
     "tr5y": null,
@@ -4280,12 +4280,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": 1.24,
-     "mo1Text": "1.24%",
-     "qtd": -0.47,
-     "qtdText": "-0.47%",
-     "ytd": 41.46,
-     "ytdText": "41.46%",
+     "mo1": -0.32,
+     "mo1Text": "-0.32%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": 41.46,
      "yr1Text": "41.46%",
      "yr3": 17.4,
@@ -4298,7 +4298,7 @@
      "sinceInceptionText": "5.92%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -4318,7 +4318,7 @@
     }
    },
    "metrics": {
-    "ytd": 41.46,
+    "ytd": null,
     "tr1y": 41.46,
     "tr3y": 61.81,
     "tr5y": 163.36,
@@ -4421,12 +4421,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -4.17,
-     "mo1Text": "-4.17%",
-     "qtd": -5.53,
-     "qtdText": "-5.53%",
-     "ytd": 13.89,
-     "ytdText": "13.89%",
+     "mo1": -4.79,
+     "mo1Text": "-4.79%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": 13.89,
      "yr1Text": "13.89%",
      "yr3": 15.98,
@@ -4439,7 +4439,7 @@
      "sinceInceptionText": "19.71%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -4459,7 +4459,7 @@
     }
    },
    "metrics": {
-    "ytd": 13.89,
+    "ytd": null,
     "tr1y": 13.89,
     "tr3y": 56.01,
     "tr5y": null,
@@ -4562,12 +4562,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -2.71,
-     "mo1Text": "-2.71%",
-     "qtd": -41.28,
-     "qtdText": "-41.28%",
-     "ytd": -46.67,
-     "ytdText": "-46.67%",
+     "mo1": -6.01,
+     "mo1Text": "-6.01%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": -46.67,
      "yr1Text": "-46.67%",
      "yr3": null,
@@ -4580,7 +4580,7 @@
      "sinceInceptionText": "-27.55%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -4600,7 +4600,7 @@
     }
    },
    "metrics": {
-    "ytd": -46.67,
+    "ytd": null,
     "tr1y": -46.67,
     "tr3y": null,
     "tr5y": null,
@@ -4703,12 +4703,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -0.81,
-     "mo1Text": "-0.81%",
-     "qtd": -6.36,
-     "qtdText": "-6.36%",
-     "ytd": -1.18,
-     "ytdText": "-1.18%",
+     "mo1": -1.31,
+     "mo1Text": "-1.31%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": -1.18,
      "yr1Text": "-1.18%",
      "yr3": null,
@@ -4721,7 +4721,7 @@
      "sinceInceptionText": "10.12%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -4741,7 +4741,7 @@
     }
    },
    "metrics": {
-    "ytd": -1.18,
+    "ytd": null,
     "tr1y": -1.18,
     "tr3y": null,
     "tr5y": null,
@@ -4844,12 +4844,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -3.99,
-     "mo1Text": "-3.99%",
-     "qtd": -14.72,
-     "qtdText": "-14.72%",
-     "ytd": 8.56,
-     "ytdText": "8.56%",
+     "mo1": -5.14,
+     "mo1Text": "-5.14%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": 8.56,
      "yr1Text": "8.56%",
      "yr3": null,
@@ -4862,7 +4862,7 @@
      "sinceInceptionText": "20.67%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -4882,7 +4882,7 @@
     }
    },
    "metrics": {
-    "ytd": 8.56,
+    "ytd": null,
     "tr1y": 8.56,
     "tr3y": null,
     "tr5y": null,
@@ -4985,12 +4985,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -1.99,
-     "mo1Text": "-1.99%",
-     "qtd": -9.04,
-     "qtdText": "-9.04%",
-     "ytd": 1.74,
-     "ytdText": "1.74%",
+     "mo1": -2.62,
+     "mo1Text": "-2.62%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": 1.74,
      "yr1Text": "1.74%",
      "yr3": null,
@@ -5003,7 +5003,7 @@
      "sinceInceptionText": "11.72%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -5023,7 +5023,7 @@
     }
    },
    "metrics": {
-    "ytd": 1.74,
+    "ytd": null,
     "tr1y": 1.74,
     "tr3y": null,
     "tr5y": null,
@@ -5126,12 +5126,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -1.64,
-     "mo1Text": "-1.64%",
-     "qtd": -6.07,
-     "qtdText": "-6.07%",
-     "ytd": 4.66,
-     "ytdText": "4.66%",
+     "mo1": -2.25,
+     "mo1Text": "-2.25%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": 4.66,
      "yr1Text": "4.66%",
      "yr3": 16.35,
@@ -5144,7 +5144,7 @@
      "sinceInceptionText": "17.07%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -5164,7 +5164,7 @@
     }
    },
    "metrics": {
-    "ytd": 4.66,
+    "ytd": null,
     "tr1y": 4.66,
     "tr3y": 57.51,
     "tr5y": 96.89,
@@ -5267,12 +5267,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": 0.17,
-     "mo1Text": "0.17%",
-     "qtd": -13.07,
-     "qtdText": "-13.07%",
-     "ytd": -0.84,
-     "ytdText": "-0.84%",
+     "mo1": -1.56,
+     "mo1Text": "-1.56%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": -0.84,
      "yr1Text": "-0.84%",
      "yr3": 16.2,
@@ -5285,7 +5285,7 @@
      "sinceInceptionText": "6.83%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -5305,7 +5305,7 @@
     }
    },
    "metrics": {
-    "ytd": -0.84,
+    "ytd": null,
     "tr1y": -0.84,
     "tr3y": 56.9,
     "tr5y": 45.98,
@@ -5408,12 +5408,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -2.49,
-     "mo1Text": "-2.49%",
-     "qtd": 1.16,
-     "qtdText": "1.16%",
-     "ytd": 15.53,
-     "ytdText": "15.53%",
+     "mo1": -2.45,
+     "mo1Text": "-2.45%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": 15.53,
      "yr1Text": "15.53%",
      "yr3": null,
@@ -5426,7 +5426,7 @@
      "sinceInceptionText": "13.90%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -5446,7 +5446,7 @@
     }
    },
    "metrics": {
-    "ytd": 15.53,
+    "ytd": null,
     "tr1y": 15.53,
     "tr3y": null,
     "tr5y": null,
@@ -5549,12 +5549,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -3.8,
-     "mo1Text": "-3.80%",
-     "qtd": -3.01,
-     "qtdText": "-3.01%",
-     "ytd": 8.61,
-     "ytdText": "8.61%",
+     "mo1": -4.13,
+     "mo1Text": "-4.13%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": 8.61,
      "yr1Text": "8.61%",
      "yr3": 12.59,
@@ -5567,7 +5567,7 @@
      "sinceInceptionText": "9.16%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -5587,7 +5587,7 @@
     }
    },
    "metrics": {
-    "ytd": 8.61,
+    "ytd": null,
     "tr1y": 8.61,
     "tr3y": 42.72,
     "tr5y": 40.06,
@@ -5690,12 +5690,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -2.07,
-     "mo1Text": "-2.07%",
-     "qtd": 6.96,
-     "qtdText": "6.96%",
-     "ytd": 17.2,
-     "ytdText": "17.20%",
+     "mo1": -0.81,
+     "mo1Text": "-0.81%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": 17.2,
      "yr1Text": "17.20%",
      "yr3": 11.5,
@@ -5708,7 +5708,7 @@
      "sinceInceptionText": "11.30%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -5728,7 +5728,7 @@
     }
    },
    "metrics": {
-    "ytd": 17.2,
+    "ytd": null,
     "tr1y": 17.2,
     "tr3y": 38.62,
     "tr5y": 33.89,
@@ -5831,12 +5831,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -0.78,
-     "mo1Text": "-0.78%",
-     "qtd": 1.75,
-     "qtdText": "1.75%",
-     "ytd": 11.71,
-     "ytdText": "11.71%",
+     "mo1": -1.52,
+     "mo1Text": "-1.52%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": 11.71,
      "yr1Text": "11.71%",
      "yr3": 15.86,
@@ -5849,7 +5849,7 @@
      "sinceInceptionText": "5.48%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -5869,7 +5869,7 @@
     }
    },
    "metrics": {
-    "ytd": 11.71,
+    "ytd": null,
     "tr1y": 11.71,
     "tr3y": 55.53,
     "tr5y": 68.96,
@@ -5972,12 +5972,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -0.72,
-     "mo1Text": "-0.72%",
-     "qtd": -1.99,
-     "qtdText": "-1.99%",
-     "ytd": 7.15,
-     "ytdText": "7.15%",
+     "mo1": -2.61,
+     "mo1Text": "-2.61%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": 7.15,
      "yr1Text": "7.15%",
      "yr3": 13.98,
@@ -5990,7 +5990,7 @@
      "sinceInceptionText": "11.47%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -6010,7 +6010,7 @@
     }
    },
    "metrics": {
-    "ytd": 7.15,
+    "ytd": null,
     "tr1y": 7.15,
     "tr3y": 48.08,
     "tr5y": 66.39,
@@ -6113,12 +6113,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -1.59,
-     "mo1Text": "-1.59%",
-     "qtd": 0.64,
-     "qtdText": "0.64%",
-     "ytd": -2.32,
-     "ytdText": "-2.32%",
+     "mo1": -0.97,
+     "mo1Text": "-0.97%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": -2.32,
      "yr1Text": "-2.32%",
      "yr3": 1.98,
@@ -6131,7 +6131,7 @@
      "sinceInceptionText": "-0.06%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -6151,7 +6151,7 @@
     }
    },
    "metrics": {
-    "ytd": -2.32,
+    "ytd": null,
     "tr1y": -2.32,
     "tr3y": 6.06,
     "tr5y": -2.08,
@@ -6254,12 +6254,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -0.7,
-     "mo1Text": "-0.70%",
-     "qtd": -1.94,
-     "qtdText": "-1.94%",
-     "ytd": 10.7,
-     "ytdText": "10.70%",
+     "mo1": -1.12,
+     "mo1Text": "-1.12%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": 10.7,
      "yr1Text": "10.70%",
      "yr3": 18.3,
@@ -6272,7 +6272,7 @@
      "sinceInceptionText": "7.63%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -6292,7 +6292,7 @@
     }
    },
    "metrics": {
-    "ytd": 10.7,
+    "ytd": null,
     "tr1y": 10.7,
     "tr3y": 65.56,
     "tr5y": 76.16,
@@ -6395,12 +6395,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": 0.06,
-     "mo1Text": "0.06%",
-     "qtd": 0.93,
-     "qtdText": "0.93%",
-     "ytd": 3.37,
-     "ytdText": "3.37%",
+     "mo1": 0.18,
+     "mo1Text": "0.18%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": 3.37,
      "yr1Text": "3.37%",
      "yr3": null,
@@ -6413,7 +6413,7 @@
      "sinceInceptionText": "4.58%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -6433,7 +6433,7 @@
     }
    },
    "metrics": {
-    "ytd": 3.37,
+    "ytd": null,
     "tr1y": 3.37,
     "tr3y": null,
     "tr5y": null,
@@ -6536,12 +6536,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": 0.16,
-     "mo1Text": "0.16%",
-     "qtd": 1.06,
-     "qtdText": "1.06%",
-     "ytd": 3.15,
-     "ytdText": "3.15%",
+     "mo1": 0.28,
+     "mo1Text": "0.28%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": 3.15,
      "yr1Text": "3.15%",
      "yr3": 4.9,
@@ -6554,7 +6554,7 @@
      "sinceInceptionText": "3.23%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -6574,7 +6574,7 @@
     }
    },
    "metrics": {
-    "ytd": 3.15,
+    "ytd": null,
     "tr1y": 3.15,
     "tr3y": 15.43,
     "tr5y": 22.31,
@@ -6677,12 +6677,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -1.25,
-     "mo1Text": "-1.25%",
-     "qtd": -4.07,
-     "qtdText": "-4.07%",
-     "ytd": 5.83,
-     "ytdText": "5.83%",
+     "mo1": -1.7,
+     "mo1Text": "-1.70%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": 5.83,
      "yr1Text": "5.83%",
      "yr3": 14.14,
@@ -6695,7 +6695,7 @@
      "sinceInceptionText": "13.65%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -6715,7 +6715,7 @@
     }
    },
    "metrics": {
-    "ytd": 5.83,
+    "ytd": null,
     "tr1y": 5.83,
     "tr3y": 48.7,
     "tr5y": 56.63,
@@ -6818,12 +6818,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -0.63,
-     "mo1Text": "-0.63%",
-     "qtd": 0.39,
-     "qtdText": "0.39%",
-     "ytd": 0.49,
-     "ytdText": "0.49%",
+     "mo1": -0.47,
+     "mo1Text": "-0.47%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": 0.49,
      "yr1Text": "0.49%",
      "yr3": 4.04,
@@ -6836,7 +6836,7 @@
      "sinceInceptionText": "2.24%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -6856,7 +6856,7 @@
     }
    },
    "metrics": {
-    "ytd": 0.49,
+    "ytd": null,
     "tr1y": 0.49,
     "tr3y": 12.62,
     "tr5y": 12.32,
@@ -6959,12 +6959,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -0.6,
-     "mo1Text": "-0.60%",
-     "qtd": -8.69,
-     "qtdText": "-8.69%",
-     "ytd": -3.02,
-     "ytdText": "-3.02%",
+     "mo1": -1.58,
+     "mo1Text": "-1.58%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": -3.02,
      "yr1Text": "-3.02%",
      "yr3": 11.23,
@@ -6977,7 +6977,7 @@
      "sinceInceptionText": "8.91%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -6997,7 +6997,7 @@
     }
    },
    "metrics": {
-    "ytd": -3.02,
+    "ytd": null,
     "tr1y": -3.02,
     "tr3y": 37.62,
     "tr5y": 32,
@@ -7100,12 +7100,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -4.31,
-     "mo1Text": "-4.31%",
-     "qtd": -0.69,
-     "qtdText": "-0.69%",
-     "ytd": 4.99,
-     "ytdText": "4.99%",
+     "mo1": -4.39,
+     "mo1Text": "-4.39%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": 4.99,
      "yr1Text": "4.99%",
      "yr3": 5.75,
@@ -7118,7 +7118,7 @@
      "sinceInceptionText": "7.92%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -7138,7 +7138,7 @@
     }
    },
    "metrics": {
-    "ytd": 4.99,
+    "ytd": null,
     "tr1y": 4.99,
     "tr3y": 18.26,
     "tr5y": 18.2,
@@ -7241,12 +7241,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -2.48,
-     "mo1Text": "-2.48%",
-     "qtd": -1.6,
-     "qtdText": "-1.60%",
-     "ytd": 11,
-     "ytdText": "11.00%",
+     "mo1": -3.28,
+     "mo1Text": "-3.28%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": 11,
      "yr1Text": "11.00%",
      "yr3": 14.89,
@@ -7259,7 +7259,7 @@
      "sinceInceptionText": "17.49%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -7279,7 +7279,7 @@
     }
    },
    "metrics": {
-    "ytd": 11,
+    "ytd": null,
     "tr1y": 11,
     "tr3y": 51.65,
     "tr5y": null,
@@ -7382,12 +7382,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -1.3,
-     "mo1Text": "-1.30%",
-     "qtd": 2.52,
-     "qtdText": "2.52%",
-     "ytd": -0.12,
-     "ytdText": "-0.12%",
+     "mo1": -0.69,
+     "mo1Text": "-0.69%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": -0.12,
      "yr1Text": "-0.12%",
      "yr3": null,
@@ -7400,7 +7400,7 @@
      "sinceInceptionText": "3.71%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -7420,7 +7420,7 @@
     }
    },
    "metrics": {
-    "ytd": -0.12,
+    "ytd": null,
     "tr1y": -0.12,
     "tr3y": null,
     "tr5y": null,
@@ -7523,12 +7523,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -2.5,
-     "mo1Text": "-2.50%",
-     "qtd": 1.2,
-     "qtdText": "1.20%",
-     "ytd": -2.74,
-     "ytdText": "-2.74%",
+     "mo1": -1.48,
+     "mo1Text": "-1.48%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": -2.74,
      "yr1Text": "-2.74%",
      "yr3": null,
@@ -7541,7 +7541,7 @@
      "sinceInceptionText": "2.25%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -7561,7 +7561,7 @@
     }
    },
    "metrics": {
-    "ytd": -2.74,
+    "ytd": null,
     "tr1y": -2.74,
     "tr3y": null,
     "tr5y": null,
@@ -7664,12 +7664,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -4.18,
-     "mo1Text": "-4.18%",
-     "qtd": 1.01,
-     "qtdText": "1.01%",
-     "ytd": -0.05,
-     "ytdText": "-0.05%",
+     "mo1": -4.16,
+     "mo1Text": "-4.16%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": -0.05,
      "yr1Text": "-0.05%",
      "yr3": 14.44,
@@ -7682,7 +7682,7 @@
      "sinceInceptionText": "11.04%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -7702,7 +7702,7 @@
     }
    },
    "metrics": {
-    "ytd": -0.05,
+    "ytd": null,
     "tr1y": -0.05,
     "tr3y": 49.88,
     "tr5y": 49.95,
@@ -7805,12 +7805,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -0.4,
-     "mo1Text": "-0.40%",
-     "qtd": -0.94,
-     "qtdText": "-0.94%",
-     "ytd": -2.87,
-     "ytdText": "-2.87%",
+     "mo1": -1.09,
+     "mo1Text": "-1.09%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": -2.87,
      "yr1Text": "-2.87%",
      "yr3": 3.9,
@@ -7823,7 +7823,7 @@
      "sinceInceptionText": "0.90%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -7843,7 +7843,7 @@
     }
    },
    "metrics": {
-    "ytd": -2.87,
+    "ytd": null,
     "tr1y": -2.87,
     "tr3y": 12.16,
     "tr5y": 3.14,
@@ -7946,12 +7946,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -0.4,
-     "mo1Text": "-0.40%",
-     "qtd": -4.12,
-     "qtdText": "-4.12%",
-     "ytd": 6.84,
-     "ytdText": "6.84%",
+     "mo1": -1.92,
+     "mo1Text": "-1.92%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": 6.84,
      "yr1Text": "6.84%",
      "yr3": 15.05,
@@ -7964,7 +7964,7 @@
      "sinceInceptionText": "13.42%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -7984,7 +7984,7 @@
     }
    },
    "metrics": {
-    "ytd": 6.84,
+    "ytd": null,
     "tr1y": 6.84,
     "tr3y": 52.29,
     "tr5y": 51.27,
@@ -8087,10 +8087,10 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": 0.08,
-     "mo1Text": "0.08%",
-     "qtd": 1.88,
-     "qtdText": "1.88%",
+     "mo1": 0.34,
+     "mo1Text": "0.34%",
+     "qtd": null,
+     "qtdText": "—",
      "ytd": null,
      "ytdText": "—",
      "yr1": null,
@@ -8105,7 +8105,7 @@
      "sinceInceptionText": "—"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -8228,12 +8228,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": 1,
-     "mo1Text": "1.00%",
-     "qtd": -8.43,
-     "qtdText": "-8.43%",
-     "ytd": -4.78,
-     "ytdText": "-4.78%",
+     "mo1": -2.4,
+     "mo1Text": "-2.40%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": -4.78,
      "yr1Text": "-4.78%",
      "yr3": 4.78,
@@ -8246,7 +8246,7 @@
      "sinceInceptionText": "-4.28%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -8266,7 +8266,7 @@
     }
    },
    "metrics": {
-    "ytd": -4.78,
+    "ytd": null,
     "tr1y": -4.78,
     "tr3y": 15.04,
     "tr5y": -18.12,
@@ -8369,12 +8369,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -2.12,
-     "mo1Text": "-2.12%",
-     "qtd": 0.24,
-     "qtdText": "0.24%",
-     "ytd": -2.32,
-     "ytdText": "-2.32%",
+     "mo1": -1.35,
+     "mo1Text": "-1.35%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": -2.32,
      "yr1Text": "-2.32%",
      "yr3": 2.71,
@@ -8387,7 +8387,7 @@
      "sinceInceptionText": "-0.10%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -8407,7 +8407,7 @@
     }
    },
    "metrics": {
-    "ytd": -2.32,
+    "ytd": null,
     "tr1y": -2.32,
     "tr3y": 8.35,
     "tr5y": -0.35,
@@ -8461,7 +8461,7 @@
     "beta1ySpy": 0.05,
     "corr1ySpy": 0.16,
     "upCapture3ySpy": 24.51,
-    "downCapture3ySpy": 19.51,
+    "downCapture3ySpy": 19.52,
     "relStrength3mSpy": 4.88,
     "stressReturnSpy": 3.7,
     "stressBasisSpy": "SPY -12% 2026-10-06 to 2026-12-15",
@@ -8510,10 +8510,10 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 30 2026",
-     "mo1": -4.24,
-     "mo1Text": "-4.24%",
-     "qtd": -5.82,
-     "qtdText": "-5.82%",
+     "mo1": -5.06,
+     "mo1Text": "-5.06%",
+     "qtd": null,
+     "qtdText": "—",
      "ytd": null,
      "ytdText": "—",
      "yr1": null,
@@ -8528,7 +8528,7 @@
      "sinceInceptionText": "—"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -8653,8 +8653,8 @@
      "asOfDate": "Dec 31 2026",
      "mo1": -7.33,
      "mo1Text": "-7.33%",
-     "qtd": -7.65,
-     "qtdText": "-7.65%",
+     "qtd": null,
+     "qtdText": "—",
      "ytd": null,
      "ytdText": "—",
      "yr1": null,
@@ -8669,7 +8669,7 @@
      "sinceInceptionText": "—"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -8792,12 +8792,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -2.24,
-     "mo1Text": "-2.24%",
-     "qtd": -2.85,
-     "qtdText": "-2.85%",
-     "ytd": 10.44,
-     "ytdText": "10.44%",
+     "mo1": -2.95,
+     "mo1Text": "-2.95%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": 10.44,
      "yr1Text": "10.44%",
      "yr3": 11.4,
@@ -8810,7 +8810,7 @@
      "sinceInceptionText": "10.27%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -8830,7 +8830,7 @@
     }
    },
    "metrics": {
-    "ytd": 10.44,
+    "ytd": null,
     "tr1y": 10.44,
     "tr3y": 38.25,
     "tr5y": 43.56,
@@ -8933,12 +8933,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -2.73,
-     "mo1Text": "-2.73%",
-     "qtd": 11.48,
-     "qtdText": "11.48%",
-     "ytd": 16.9,
-     "ytdText": "16.90%",
+     "mo1": -1.86,
+     "mo1Text": "-1.86%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": 16.9,
      "yr1Text": "16.90%",
      "yr3": 10.48,
@@ -8951,7 +8951,7 @@
      "sinceInceptionText": "8.84%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -8971,7 +8971,7 @@
     }
    },
    "metrics": {
-    "ytd": 16.9,
+    "ytd": null,
     "tr1y": 16.9,
     "tr3y": 34.85,
     "tr5y": 34.77,
@@ -9074,12 +9074,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -1.03,
-     "mo1Text": "-1.03%",
-     "qtd": -1.14,
-     "qtdText": "-1.14%",
-     "ytd": -0.31,
-     "ytdText": "-0.31%",
+     "mo1": -1.1,
+     "mo1Text": "-1.10%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": -0.31,
      "yr1Text": "-0.31%",
      "yr3": 5.74,
@@ -9092,7 +9092,7 @@
      "sinceInceptionText": "4.51%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -9112,7 +9112,7 @@
     }
    },
    "metrics": {
-    "ytd": -0.31,
+    "ytd": null,
     "tr1y": -0.31,
     "tr3y": 18.23,
     "tr5y": null,
@@ -9166,7 +9166,7 @@
     "beta1ySpy": 0.19,
     "corr1ySpy": 0.7,
     "upCapture3ySpy": 36.44,
-    "downCapture3ySpy": 26.3,
+    "downCapture3ySpy": 26.31,
     "relStrength3mSpy": 2.12,
     "stressReturnSpy": -0.84,
     "stressBasisSpy": "SPY -12% 2026-10-06 to 2026-12-15",
@@ -9215,12 +9215,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -1.71,
-     "mo1Text": "-1.71%",
-     "qtd": 0.15,
-     "qtdText": "0.15%",
-     "ytd": -1.94,
-     "ytdText": "-1.94%",
+     "mo1": -1.17,
+     "mo1Text": "-1.17%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": -1.94,
      "yr1Text": "-1.94%",
      "yr3": 2.63,
@@ -9233,7 +9233,7 @@
      "sinceInceptionText": "2.96%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -9253,7 +9253,7 @@
     }
    },
    "metrics": {
-    "ytd": -1.94,
+    "ytd": null,
     "tr1y": -1.94,
     "tr3y": 8.1,
     "tr5y": null,
@@ -9356,12 +9356,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -0.1,
-     "mo1Text": "-0.10%",
-     "qtd": -16.64,
-     "qtdText": "-16.64%",
-     "ytd": 12.89,
-     "ytdText": "12.89%",
+     "mo1": -2.06,
+     "mo1Text": "-2.06%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": 12.89,
      "yr1Text": "12.89%",
      "yr3": 21.28,
@@ -9374,7 +9374,7 @@
      "sinceInceptionText": "20.23%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -9394,7 +9394,7 @@
     }
    },
    "metrics": {
-    "ytd": 12.89,
+    "ytd": null,
     "tr1y": 12.89,
     "tr3y": 78.39,
     "tr5y": 92.54,
@@ -9497,12 +9497,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -2.1,
-     "mo1Text": "-2.10%",
-     "qtd": 7.02,
-     "qtdText": "7.02%",
-     "ytd": 1.52,
-     "ytdText": "1.52%",
+     "mo1": -2.85,
+     "mo1Text": "-2.85%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": 1.52,
      "yr1Text": "1.52%",
      "yr3": 13.33,
@@ -9515,7 +9515,7 @@
      "sinceInceptionText": "9.31%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -9535,7 +9535,7 @@
     }
    },
    "metrics": {
-    "ytd": 1.52,
+    "ytd": null,
     "tr1y": 1.52,
     "tr3y": 45.56,
     "tr5y": 35.34,
@@ -9638,12 +9638,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": -2.77,
-     "mo1Text": "-2.77%",
-     "qtd": -4.93,
-     "qtdText": "-4.93%",
-     "ytd": 7.86,
-     "ytdText": "7.86%",
+     "mo1": -3.04,
+     "mo1Text": "-3.04%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": 7.86,
      "yr1Text": "7.86%",
      "yr3": 15.04,
@@ -9656,7 +9656,7 @@
      "sinceInceptionText": "13.38%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -9676,7 +9676,7 @@
     }
    },
    "metrics": {
-    "ytd": 7.86,
+    "ytd": null,
     "tr1y": 7.86,
     "tr3y": 52.25,
     "tr5y": 60.39,
@@ -9779,12 +9779,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": 0,
-     "mo1Text": "0.00%",
-     "qtd": -3.19,
-     "qtdText": "-3.19%",
-     "ytd": 8.21,
-     "ytdText": "8.21%",
+     "mo1": -0.88,
+     "mo1Text": "-0.88%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": 8.21,
      "yr1Text": "8.21%",
      "yr3": null,
@@ -9797,7 +9797,7 @@
      "sinceInceptionText": "13.70%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -9817,7 +9817,7 @@
     }
    },
    "metrics": {
-    "ytd": 8.21,
+    "ytd": null,
     "tr1y": 8.21,
     "tr3y": null,
     "tr5y": null,
@@ -9920,12 +9920,12 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Dec 31 2026",
-     "mo1": 0.24,
-     "mo1Text": "0.24%",
-     "qtd": -8.66,
-     "qtdText": "-8.66%",
-     "ytd": 6.22,
-     "ytdText": "6.22%",
+     "mo1": -1.18,
+     "mo1Text": "-1.18%",
+     "qtd": null,
+     "qtdText": "—",
+     "ytd": null,
+     "ytdText": "—",
      "yr1": 6.22,
      "yr1Text": "6.22%",
      "yr3": 18.42,
@@ -9938,7 +9938,7 @@
      "sinceInceptionText": "12.72%"
     },
     "quarterEnd": {
-     "asOfDate": "Sep 30 2026",
+     "asOfDate": "Dec 31 2026",
      "mo1": null,
      "mo1Text": "—",
      "qtd": null,
@@ -9958,7 +9958,7 @@
     }
    },
    "metrics": {
-    "ytd": 6.22,
+    "ytd": null,
     "tr1y": 6.22,
     "tr3y": 66.06,
     "tr5y": 64.3,
