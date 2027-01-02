@@ -2,7 +2,7 @@
  "ticker": "FDLO",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2584,
+ "totalRows": 2588,
  "headers": [
   "Date",
   "Close",
@@ -3513,6 +3513,30 @@
    "Close": "75.400002",
    "Adj Close": "75.4",
    "Volume": "154300"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "Close": "75.379997",
+   "Adj Close": "75.38",
+   "Volume": "120000"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "Close": "75.339996",
+   "Adj Close": "75.34",
+   "Volume": "188500"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "Close": "74.870003",
+   "Adj Close": "74.87",
+   "Volume": "118200"
+  },
+  {
+   "Date": "Dec 31 2026",
+   "Close": "74.220001",
+   "Adj Close": "74.22",
+   "Volume": "103100"
   }
  ]
 }

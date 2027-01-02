@@ -2,7 +2,7 @@
  "ticker": "FELC",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 777,
+ "totalRows": 781,
  "headers": [
   "Date",
   "Close",
@@ -4671,6 +4671,30 @@
    "Close": "42.02",
    "Adj Close": "42.02",
    "Volume": "578500"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "Close": "41.919998",
+   "Adj Close": "41.92",
+   "Volume": "869200"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "Close": "41.77",
+   "Adj Close": "41.77",
+   "Volume": "1089200"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "Close": "41.380001",
+   "Adj Close": "41.38",
+   "Volume": "1870000"
+  },
+  {
+   "Date": "Dec 31 2026",
+   "Close": "41.049999",
+   "Adj Close": "41.05",
+   "Volume": "1514500"
   }
  ]
 }

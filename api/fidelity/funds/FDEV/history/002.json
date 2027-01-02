@@ -2,7 +2,7 @@
  "ticker": "FDEV",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1967,
+ "totalRows": 1971,
  "headers": [
   "Date",
   "Close",
@@ -5811,6 +5811,30 @@
    "Close": "36.285",
    "Adj Close": "36.28",
    "Volume": "6400"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "Close": "36.360001",
+   "Adj Close": "36.36",
+   "Volume": "35100"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "Close": "36.137001",
+   "Adj Close": "36.14",
+   "Volume": "31900"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "Close": "35.950001",
+   "Adj Close": "35.95",
+   "Volume": "22200"
+  },
+  {
+   "Date": "Dec 31 2026",
+   "Close": "35.950001",
+   "Adj Close": "35.95",
+   "Volume": "151700"
   }
  ]
 }

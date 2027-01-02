@@ -2,7 +2,7 @@
  "ticker": "FDTX",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 889,
+ "totalRows": 893,
  "headers": [
   "Date",
   "Close",
@@ -5343,6 +5343,30 @@
    "Close": "51.376999",
    "Adj Close": "51.38",
    "Volume": "17100"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "Close": "51.222",
+   "Adj Close": "51.22",
+   "Volume": "27800"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "Close": "51.181999",
+   "Adj Close": "51.18",
+   "Volume": "28000"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "Close": "51.416",
+   "Adj Close": "51.42",
+   "Volume": "71800"
+  },
+  {
+   "Date": "Dec 31 2026",
+   "Close": "50.75",
+   "Adj Close": "50.75",
+   "Volume": "24100"
   }
  ]
 }

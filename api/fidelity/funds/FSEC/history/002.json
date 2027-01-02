@@ -2,7 +2,7 @@
  "ticker": "FSEC",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1459,
+ "totalRows": 1463,
  "headers": [
   "Date",
   "Close",
@@ -2763,6 +2763,30 @@
    "Close": "42.48",
    "Adj Close": "42.48",
    "Volume": "183800"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "Close": "42.525002",
+   "Adj Close": "42.53",
+   "Volume": "257900"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "Close": "42.43",
+   "Adj Close": "42.43",
+   "Volume": "151400"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "Close": "42.02",
+   "Adj Close": "42.02",
+   "Volume": "124000"
+  },
+  {
+   "Date": "Dec 31 2026",
+   "Close": "41.619999",
+   "Adj Close": "41.62",
+   "Volume": "176500"
   }
  ]
 }

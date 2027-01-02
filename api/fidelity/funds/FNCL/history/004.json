@@ -2,7 +2,7 @@
  "ticker": "FNCL",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3312,
+ "totalRows": 3316,
  "headers": [
   "Date",
   "Close",
@@ -1881,6 +1881,30 @@
    "Close": "78.279999",
    "Adj Close": "78.28",
    "Volume": "68000"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "Close": "78.190002",
+   "Adj Close": "78.19",
+   "Volume": "116100"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "Close": "78.089996",
+   "Adj Close": "78.09",
+   "Volume": "116800"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "Close": "77.330002",
+   "Adj Close": "77.33",
+   "Volume": "98300"
+  },
+  {
+   "Date": "Dec 31 2026",
+   "Close": "76.639999",
+   "Adj Close": "76.64",
+   "Volume": "77900"
   }
  ]
 }

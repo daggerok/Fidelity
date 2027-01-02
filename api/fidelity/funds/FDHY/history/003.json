@@ -2,7 +2,7 @@
  "ticker": "FDHY",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2145,
+ "totalRows": 2149,
  "headers": [
   "Date",
   "Close",
@@ -879,6 +879,30 @@
    "Close": "47.264999",
    "Adj Close": "47.26",
    "Volume": "48500"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "Close": "47.259998",
+   "Adj Close": "47.26",
+   "Volume": "113800"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "Close": "47.259998",
+   "Adj Close": "47.26",
+   "Volume": "153400"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "Close": "46.970001",
+   "Adj Close": "46.97",
+   "Volume": "58800"
+  },
+  {
+   "Date": "Dec 31 2026",
+   "Close": "46.540001",
+   "Adj Close": "46.54",
+   "Volume": "85300"
   }
  ]
 }

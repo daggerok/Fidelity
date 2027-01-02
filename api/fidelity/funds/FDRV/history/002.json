@@ -2,7 +2,7 @@
  "ticker": "FDRV",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1310,
+ "totalRows": 1314,
  "headers": [
   "Date",
   "Close",
@@ -1869,6 +1869,30 @@
    "Close": "14.09",
    "Adj Close": "14.09",
    "Volume": "2300"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "Close": "13.888",
+   "Adj Close": "13.89",
+   "Volume": "4700"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "Close": "13.853",
+   "Adj Close": "13.85",
+   "Volume": "10200"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "Close": "13.79",
+   "Adj Close": "13.79",
+   "Volume": "7400"
+  },
+  {
+   "Date": "Dec 31 2026",
+   "Close": "13.76",
+   "Adj Close": "13.76",
+   "Volume": "10400"
   }
  ]
 }

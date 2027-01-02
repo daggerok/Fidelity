@@ -2,7 +2,7 @@
  "ticker": "FDVV",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2584,
+ "totalRows": 2588,
  "headers": [
   "Date",
   "Close",
@@ -3513,6 +3513,30 @@
    "Close": "60.299999",
    "Adj Close": "60.3",
    "Volume": "438100"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "Close": "60.169998",
+   "Adj Close": "60.17",
+   "Volume": "730400"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "Close": "60.040001",
+   "Adj Close": "60.04",
+   "Volume": "993300"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "Close": "59.43",
+   "Adj Close": "59.43",
+   "Volume": "619100"
+  },
+  {
+   "Date": "Dec 31 2026",
+   "Close": "58.950001",
+   "Adj Close": "58.95",
+   "Volume": "1056200"
   }
  ]
 }
